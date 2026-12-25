@@ -705,7 +705,7 @@ custom-join-messages:
   skill_mimicry:
     subcategory: "special"
     permission: "fstpchat.jlmsg.skill.mimicry"
-    name: "<gradient:#55FF55:#8B0000>Mimic</gradient>"
+    name: "<gradient:#55FF55:#FFD166:#FF595E>Mimic</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has shifted forms and crept into the realm!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has split apart and vanished into the dark!"
 
@@ -810,7 +810,7 @@ custom-join-messages:
   skill_totemcraft:
     subcategory: "special"
     permission: "fstpchat.jlmsg.skill.totemcraft"
-    name: "<gradient:#FFD700:#2ECC71>Totemwright</gradient>"
+    name: "<gradient:#FFD700:#A3E635:#2ECC71>Totemwright</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has raised the war banner and arrived!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has retreated behind their totem wards!"
 
@@ -868,7 +868,7 @@ custom-chat-tags:
     subcategory: "rare"
     permission: "fstpchat.tag.bee"
     name: "<yellow>Bee"
-    tag: "<gradient:#FFD700:#000000>[ʙᴇᴇ] </gradient>"
+    tag: "<gradient:#FFD700:#F59E0B:#374151>[ʙᴇᴇ] </gradient>"
     price: 100
 
   blessed:
@@ -931,14 +931,14 @@ custom-chat-tags:
     subcategory: "epic"
     permission: "fstpchat.tag.cursed"
     name: "<dark_purple>Cursed"
-    tag: "<gradient:#4B0082:#000000>[ᴄᴜʀsᴇᴅ] </gradient>"
+    tag: "<gradient:#9D4EDD:#5A189A:#240046>[ᴄᴜʀsᴇᴅ] </gradient>"
     price: 100
 
   dragon:
     subcategory: "epic"
     permission: "fstpchat.tag.dragon"
     name: "<dark_green>Dragon"
-    tag: "<gradient:#0B3D0B:#7CFC00>[ᴅʀᴀɢᴏɴ] </gradient>"
+    tag: "<gradient:#1B5E20:#4CAF50:#9CCC65>[ᴅʀᴀɢᴏɴ] </gradient>"
     price: 100
 
   duck:
@@ -972,22 +972,22 @@ custom-chat-tags:
   galaxy:
     subcategory: "epic"
     permission: "fstpchat.tag.galaxy"
-    name: "<gradient:#6E48AA:#00D2FF>Galaxy</gradient>"
-    tag: "<gradient:#6E48AA:#00D2FF>[ɢᴀʟᴀxʏ] </gradient>"
+    name: "<gradient:#3B2F63:#7B2CBF:#00BBF9>Galaxy</gradient>"
+    tag: "<gradient:#3B2F63:#7B2CBF:#00BBF9>[ɢᴀʟᴀxʏ] </gradient>"
     price: 150
 
   gamer:
     subcategory: "epic"
     permission: "fstpchat.tag.gamer"
     name: "<light_purple>Gamer"
-    tag: "<gradient:#39FF14:#FF073A>[ɢᴀᴍᴇʀ] </gradient>"
+    tag: "<gradient:#00FF87:#60EFFF:#FF007F>[ɢᴀᴍᴇʀ] </gradient>"
     price: 100
 
   glitch:
     subcategory: "epic"
     permission: "fstpchat.tag.glitch"
     name: "<dark_gray>Glitch"
-    tag: "<gradient:#00FF00:#FF00FF>[ɢʟɪᴛᴄʜ] </gradient>"
+    tag: "<gradient:#00FF87:#00FFFF:#FF00FF>[ɢʟɪᴛᴄʜ] </gradient>"
     price: 100
 
   goblin:
@@ -1036,7 +1036,7 @@ custom-chat-tags:
     subcategory: "rare"
     permission: "fstpchat.tag.lucky"
     name: "<green>Lucky"
-    tag: "<gradient:#00FF00:#FFD700>[ʟᴜᴄᴋʏ] </gradient>"
+    tag: "<gradient:#2ECC71:#A3E635:#FFD700>[ʟᴜᴄᴋʏ] </gradient>"
     price: 100
 
   menace:
@@ -1122,6 +1122,13 @@ custom-chat-tags:
     name: "<gold>Potato"
     tag: "<gold>[ᴘᴏᴛᴀᴛᴏ] "
 
+  pride:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.pride"
+    name: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>Pride</gradient>"
+    tag: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>[ᴘʀɪᴅᴇ] </gradient>"
+    price: 100
+
   pro:
     subcategory: "rare"
     permission: "fstpchat.tag.pro"
@@ -1133,7 +1140,7 @@ custom-chat-tags:
     subcategory: "epic"
     permission: "fstpchat.tag.queen"
     name: "<light_purple>Queen"
-    tag: "<gradient:#FF69B4:#FFD700>[ǫᴜᴇᴇɴ] </gradient>"
+    tag: "<gradient:#FF69B4:#FF9F68:#FFD700>[ǫᴜᴇᴇɴ] </gradient>"
     price: 100
 
   ranger:
@@ -1194,15 +1201,15 @@ custom-chat-tags:
   starlight:
     subcategory: "epic"
     permission: "fstpchat.tag.starlight"
-    name: "<gradient:#FFF8DC:#9D50BB>Starlight</gradient>"
-    tag: "<gradient:#FFF8DC:#9D50BB>[sᴛᴀʀʟɪɢʜᴛ] </gradient>"
+    name: "<gradient:#FFF8DC:#E0AAFF:#9D50BB>Starlight</gradient>"
+    tag: "<gradient:#FFF8DC:#E0AAFF:#9D50BB>[sᴛᴀʀʟɪɢʜᴛ] </gradient>"
     price: 150
 
   titan:
     subcategory: "epic"
     permission: "fstpchat.tag.titan"
     name: "<dark_gray>Titan"
-    tag: "<gradient:#4B4B4B:#000000>[ᴛɪᴛᴀɴ] </gradient>"
+    tag: "<gradient:#ADB5BD:#6C757D:#343A40>[ᴛɪᴛᴀɴ] </gradient>"
     price: 100
 
   unhinged:
@@ -1259,7 +1266,7 @@ custom-chat-tags:
     subcategory: "legendary"
     permission: "fstpchat.tag.spring"
     name: "<light_purple>Spring"
-    tag: "<gradient:#FFC0CB:#98FB98>[ʙʟᴏssᴏᴍ] </gradient>"
+    tag: "<gradient:#FFB7C5:#FFF5D6:#98FB98>[ʙʟᴏssᴏᴍ] </gradient>"
 
   summer:
     subcategory: "legendary"
@@ -1271,7 +1278,7 @@ custom-chat-tags:
     subcategory: "legendary"
     permission: "fstpchat.tag.autumn"
     name: "<gold>Autumn"
-    tag: "<gradient:#FF8C00:#8B4513>[ᴀᴜᴛᴜᴍɴ] </gradient>"
+    tag: "<gradient:#FF8C00:#D97706:#8B4513>[ᴀᴜᴛᴜᴍɴ] </gradient>"
 
   autumn_leaffall:
     subcategory: "legendary"
@@ -1331,13 +1338,13 @@ custom-chat-tags:
     subcategory: "legendary"
     permission: "fstpchat.tag.halloween"
     name: "<gold>Halloween"
-    tag: "<gradient:#FF8C00:#4B0082>[sᴘᴏᴏᴋʏ] </gradient>"
+    tag: "<gradient:#FF7518:#D90429:#7209B7>[sᴘᴏᴏᴋʏ] </gradient>"
 
   halloween2:
     subcategory: "legendary"
     permission: "fstpchat.tag.halloween2"
     name: "<dark_purple>Halloween II"
-    tag: "<gradient:#800080:#FF4500>[ʜᴀᴜɴᴛᴇᴅ] </gradient>"
+    tag: "<gradient:#7209B7:#D90429:#FF5400>[ʜᴀᴜɴᴛᴇᴅ] </gradient>"
 
   ghost:
     subcategory: "epic"
@@ -1356,25 +1363,25 @@ custom-chat-tags:
     subcategory: "legendary"
     permission: "fstpchat.tag.christmas"
     name: "<red>Christmas"
-    tag: "<gradient:#FF0000:#00FF00>[ꜰᴇsᴛɪᴠᴇ] </gradient>"
+    tag: "<gradient:#D62828:#FFD166:#2A9D8F>[ꜰᴇsᴛɪᴠᴇ] </gradient>"
 
   santa:
     subcategory: "legendary"
     permission: "fstpchat.tag.santa"
     name: "<red>Santa"
-    tag: "<gradient:#FF2400:#FFFFFF>[sᴀɴᴛᴀ] </gradient>"
+    tag: "<gradient:#FF2400:#FF8FA3:#FFFFFF>[sᴀɴᴛᴀ] </gradient>"
 
   elf:
     subcategory: "legendary"
     permission: "fstpchat.tag.elf"
     name: "<green>Elf"
-    tag: "<gradient:#228B22:#FF2400>[ᴇʟꜰ] </gradient>"
+    tag: "<gradient:#2A9D8F:#FFD166:#E63946>[ᴇʟꜰ] </gradient>"
 
   reindeer:
     subcategory: "legendary"
     permission: "fstpchat.tag.reindeer"
     name: "<gold>Reindeer"
-    tag: "<gradient:#8B4513:#FF0000>[ʀᴇɪɴᴅᴇᴇʀ] </gradient>"
+    tag: "<gradient:#D97706:#F59E0B:#EF4444>[ʀᴇɪɴᴅᴇᴇʀ] </gradient>"
 
   snowman:
     subcategory: "legendary"
@@ -1415,8 +1422,8 @@ custom-chat-tags:
   midnight:
     subcategory: "legendary"
     permission: "fstpchat.tag.midnight"
-    name: "<gradient:#5B8CFF:#FFD700>Midnight</gradient>"
-    tag: "<gradient:#5B8CFF:#FFD700>[ᴍɪᴅɴɪɢʜᴛ] </gradient>"
+    name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight</gradient>"
+    tag: "<gradient:#5B8CFF:#A5B4FC:#FFD700>[ᴍɪᴅɴɪɢʜᴛ] </gradient>"
 
   sparkler:
     subcategory: "legendary"
@@ -1427,17 +1434,8 @@ custom-chat-tags:
   celebration:
     subcategory: "legendary"
     permission: "fstpchat.tag.celebration"
-    name: "<gradient:#FF69B4:#FFD700>Celebration</gradient>"
-    tag: "<gradient:#FF69B4:#FFD700>[ᴄᴇʟᴇʙʀᴀᴛᴇ] </gradient>"
-
-
-  # ---------- Special ----------
-  pride:
-    subcategory: "legendary"
-    permission: "fstpchat.tag.pride"
-    name: "<gradient:#E50000:#770088>Pride"
-    tag: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>[ᴘʀɪᴅᴇ] </gradient>"
-    price: 100
+    name: "<gradient:#FF69B4:#FF9F68:#FFD700>Celebration</gradient>"
+    tag: "<gradient:#FF69B4:#FF9F68:#FFD700>[ᴄᴇʟᴇʙʀᴀᴛᴇ] </gradient>"
 
 
   # ---------- Skill Prestige Tags (Prestige 1 & 2 - 42 Skills) ----------
@@ -1510,8 +1508,8 @@ custom-chat-tags:
   astromancy_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.astromancy.p2"
-    name: "<gradient:#8A2BE2:#00FFFF>Celestial Archon"
-    tag: "<gradient:#8A2BE2:#00FFFF>[ᴄᴇʟᴇsᴛɪᴀʟ ᴀʀᴄʜᴏɴ] </gradient>"
+    name: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>Celestial Archon"
+    tag: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>[ᴄᴇʟᴇsᴛɪᴀʟ ᴀʀᴄʜᴏɴ] </gradient>"
 
   axe_p1:
     subcategory: "rare"
@@ -1582,8 +1580,8 @@ custom-chat-tags:
   chronos_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.chronos.p2"
-    name: "<gradient:#FFD700:#8A2BE2>Chronowarp"
-    tag: "<gradient:#FFD700:#8A2BE2>[ᴄʜʀᴏɴᴏᴡᴀʀᴘ] </gradient>"
+    name: "<gradient:#FFD700:#FF6B6B:#9D4EDD>Chronowarp"
+    tag: "<gradient:#FFD700:#FF6B6B:#9D4EDD>[ᴄʜʀᴏɴᴏᴡᴀʀᴘ] </gradient>"
 
   crafting_p1:
     subcategory: "rare"
@@ -1642,8 +1640,8 @@ custom-chat-tags:
   dungeoneering_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.dungeoneering.p2"
-    name: "<gradient:#4B0082:#FF0055>Catacomb Lord"
-    tag: "<gradient:#4B0082:#FF0055>[ᴄᴀᴛᴀᴄᴏᴍʙ ʟᴏʀᴅ] </gradient>"
+    name: "<gradient:#6A0DAD:#B5179E:#FF0055>Catacomb Lord"
+    tag: "<gradient:#6A0DAD:#B5179E:#FF0055>[ᴄᴀᴛᴀᴄᴏᴍʙ ʟᴏʀᴅ] </gradient>"
 
   enchanting_p1:
     subcategory: "rare"
@@ -1714,8 +1712,8 @@ custom-chat-tags:
   kinetics_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.kinetics.p2"
-    name: "<gradient:#00FFFF:#39FF14>Velocity Prime"
-    tag: "<gradient:#00FFFF:#39FF14>[ᴠᴇʟᴏᴄɪᴛʏ ᴘʀɪᴍᴇ] </gradient>"
+    name: "<gradient:#00FFFF:#00F5D4:#39FF14>Velocity Prime"
+    tag: "<gradient:#00FFFF:#00F5D4:#39FF14>[ᴠᴇʟᴏᴄɪᴛʏ ᴘʀɪᴍᴇ] </gradient>"
 
   magic_p1:
     subcategory: "rare"
@@ -1738,8 +1736,8 @@ custom-chat-tags:
   mimicry_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.mimicry.p2"
-    name: "<gradient:#55FF55:#8B0000>Mimic</gradient>"
-    tag: "<gradient:#55FF55:#8B0000>[ᴍɪᴍɪᴄ] </gradient>"
+    name: "<gradient:#55FF55:#FFD166:#FF595E>Mimic</gradient>"
+    tag: "<gradient:#55FF55:#FFD166:#FF595E>[ᴍɪᴍɪᴄ] </gradient>"
 
   mycology_p1:
     subcategory: "rare"
@@ -1774,8 +1772,8 @@ custom-chat-tags:
   pickaxe_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.pickaxe.p2"
-    name: "<gradient:#00FFFF:#FFD700>Diamond Driller"
-    tag: "<gradient:#00FFFF:#FFD700>[ᴅɪᴀᴍᴏɴᴅ ᴅʀɪʟʟᴇʀ] </gradient>"
+    name: "<gradient:#00FFFF:#A8F9FF:#FFD700>Diamond Driller"
+    tag: "<gradient:#00FFFF:#A8F9FF:#FFD700>[ᴅɪᴀᴍᴏɴᴅ ᴅʀɪʟʟᴇʀ] </gradient>"
 
   poltergeist_p1:
     subcategory: "rare"
@@ -1858,8 +1856,8 @@ custom-chat-tags:
   stealth_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.stealth.p2"
-    name: "<gradient:#4B4B4B:#000000>Phantom"
-    tag: "<gradient:#4B4B4B:#000000>[ᴘʜᴀɴᴛᴏᴍ] </gradient>"
+    name: "<gradient:#ADB5BD:#6C757D:#343A40>Phantom"
+    tag: "<gradient:#ADB5BD:#6C757D:#343A40>[ᴘʜᴀɴᴛᴏᴍ] </gradient>"
 
   survivalism_p1:
     subcategory: "rare"
@@ -1870,8 +1868,8 @@ custom-chat-tags:
   survivalism_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.survivalism.p2"
-    name: "<gradient:#EDC9AF:#0B6623>Wilderness Legend"
-    tag: "<gradient:#EDC9AF:#0B6623>[ᴡɪʟᴅᴇʀɴᴇss ʟᴇɢᴇɴᴅ] </gradient>"
+    name: "<gradient:#E9C46A:#52B788:#1B4332>Wilderness Legend"
+    tag: "<gradient:#E9C46A:#52B788:#1B4332>[ᴡɪʟᴅᴇʀɴᴇss ʟᴇɢᴇɴᴅ] </gradient>"
 
   sword_p1:
     subcategory: "rare"
@@ -1894,8 +1892,8 @@ custom-chat-tags:
   taming_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.taming.p2"
-    name: "<gradient:#FFD700:#0B6623>Pack Alpha"
-    tag: "<gradient:#FFD700:#0B6623>[ᴘᴀᴄᴋ ᴀʟᴘʜᴀ] </gradient>"
+    name: "<gradient:#F4D03F:#52BE80:#1E8449>Pack Alpha"
+    tag: "<gradient:#F4D03F:#52BE80:#1E8449>[ᴘᴀᴄᴋ ᴀʟᴘʜᴀ] </gradient>"
 
   tinkering_p1:
     subcategory: "rare"
@@ -1918,8 +1916,8 @@ custom-chat-tags:
   totemcraft_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.totemcraft.p2"
-    name: "<gradient:#FFD700:#2ECC71>Totemwright</gradient>"
-    tag: "<gradient:#FFD700:#2ECC71>[ᴛᴏᴛᴇᴍᴡʀɪɢʜᴛ] </gradient>"
+    name: "<gradient:#FFD700:#A3E635:#2ECC71>Totemwright</gradient>"
+    tag: "<gradient:#FFD700:#A3E635:#2ECC71>[ᴛᴏᴛᴇᴍᴡʀɪɢʜᴛ] </gradient>"
 
   unarmed_p1:
     subcategory: "rare"
@@ -1953,6 +1951,32 @@ custom-chat-colors:
     color: "<white>"
 
 
+  # ---------- Ranks ----------
+  vip:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.vip"
+    name: "<gradient:#9fce50:#74a131>VIP</gradient>"
+    color: "<gradient:#9fce50:#74a131>"
+
+  mvp:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.mvp"
+    name: "<gradient:#df47ea:#b626c0>MVP</gradient>"
+    color: "<gradient:#df47ea:#b626c0>"
+
+  delve:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.delve"
+    name: "<#54baf6>Delve"
+    color: "<#54baf6>"
+
+  patron:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.patron"
+    name: "<#da9b36>Patron"
+    color: "<#da9b36>"
+
+
   # ---------- Generic Solid Colours ----------
   red:
     subcategory: "basic"
@@ -1960,6 +1984,20 @@ custom-chat-colors:
     name: "<red>Red"
     color: "<red>"
     price: 50
+
+  crimson:
+    subcategory: "basic"
+    permission: "fstpchat.colour.crimson"
+    name: "<#DC143C>Crimson"
+    color: "<#DC143C>"
+    price: 75
+
+  coral:
+    subcategory: "basic"
+    permission: "fstpchat.colour.coral"
+    name: "<#FF7F50>Coral"
+    color: "<#FF7F50>"
+    price: 75
 
   orange:
     subcategory: "basic"
@@ -1996,18 +2034,18 @@ custom-chat-colors:
     color: "<#50C878>"
     price: 75
 
-  aqua:
-    subcategory: "basic"
-    permission: "fstpchat.colour.aqua"
-    name: "<aqua>Aqua"
-    color: "<aqua>"
-    price: 50
-
   dark_aqua:
     subcategory: "basic"
     permission: "fstpchat.colour.dark_aqua"
     name: "<dark_aqua>Teal"
     color: "<dark_aqua>"
+    price: 50
+
+  aqua:
+    subcategory: "basic"
+    permission: "fstpchat.colour.aqua"
+    name: "<aqua>Aqua"
+    color: "<aqua>"
     price: 50
 
   blue:
@@ -2024,13 +2062,6 @@ custom-chat-colors:
     color: "<dark_purple>"
     price: 50
 
-  pink:
-    subcategory: "basic"
-    permission: "fstpchat.colour.pink"
-    name: "<light_purple>Pink"
-    color: "<light_purple>"
-    price: 50
-
   lavender:
     subcategory: "basic"
     permission: "fstpchat.colour.lavender"
@@ -2038,19 +2069,12 @@ custom-chat-colors:
     color: "<#B57EDC>"
     price: 75
 
-  crimson:
+  pink:
     subcategory: "basic"
-    permission: "fstpchat.colour.crimson"
-    name: "<#DC143C>Crimson"
-    color: "<#DC143C>"
-    price: 75
-
-  coral:
-    subcategory: "basic"
-    permission: "fstpchat.colour.coral"
-    name: "<#FF7F50>Coral"
-    color: "<#FF7F50>"
-    price: 75
+    permission: "fstpchat.colour.pink"
+    name: "<light_purple>Pink"
+    color: "<light_purple>"
+    price: 50
 
   gray:
     subcategory: "basic"
@@ -2078,8 +2102,8 @@ custom-chat-colors:
   celestial:
     subcategory: "gradient"
     permission: "fstpchat.colour.celestial"
-    name: "<gradient:#8A2BE2:#00FFFF>Celestial</gradient>"
-    color: "<gradient:#8A2BE2:#00FFFF>"
+    name: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>Celestial</gradient>"
+    color: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>"
     price: 125
 
   earth:
@@ -2113,8 +2137,8 @@ custom-chat-colors:
   neon:
     subcategory: "gradient"
     permission: "fstpchat.colour.neon"
-    name: "<gradient:#39FF14:#00FFFF>Neon</gradient>"
-    color: "<gradient:#39FF14:#00FFFF>"
+    name: "<gradient:#39FF14:#00F5D4:#00FFFF>Neon</gradient>"
+    color: "<gradient:#39FF14:#00F5D4:#00FFFF>"
     price: 125
 
   ocean:
@@ -2124,11 +2148,18 @@ custom-chat-colors:
     color: "<gradient:#00B4DB:#0083B0>"
     price: 100
 
+  pride:
+    subcategory: "special"
+    permission: "fstpchat.colour.pride"
+    name: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>Pride</gradient>"
+    color: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>"
+    price: 100
+
   sunrise:
     subcategory: "gradient"
     permission: "fstpchat.colour.sunrise"
-    name: "<gradient:#FFD700:#FF69B4>Sunrise</gradient>"
-    color: "<gradient:#FFD700:#FF69B4>"
+    name: "<gradient:#FFD700:#FF9F68:#FF69B4>Sunrise</gradient>"
+    color: "<gradient:#FFD700:#FF9F68:#FF69B4>"
     price: 100
 
   sunset:
@@ -2175,8 +2206,8 @@ custom-chat-colors:
   easter:
     subcategory: "holiday"
     permission: "fstpchat.colour.easter"
-    name: "<gradient:#FFF6B7:#C9A0FF>Easter"
-    color: "<gradient:#FFF6B7:#C9A0FF>"
+    name: "<gradient:#FFF6B7:#FAD2E1:#C9A0FF>Easter</gradient>"
+    color: "<gradient:#FFF6B7:#FAD2E1:#C9A0FF>"
 
   halloween:
     subcategory: "holiday"
@@ -2193,8 +2224,8 @@ custom-chat-colors:
   christmas:
     subcategory: "holiday"
     permission: "fstpchat.colour.christmas"
-    name: "<gradient:#C41E3A:#165B33>Christmas"
-    color: "<gradient:#C41E3A:#165B33>"
+    name: "<gradient:#D62828:#FFD166:#2A9D8F>Christmas</gradient>"
+    color: "<gradient:#D62828:#FFD166:#2A9D8F>"
 
   newyear:
     subcategory: "holiday"
@@ -2211,8 +2242,8 @@ custom-chat-colors:
   midnight_gold:
     subcategory: "holiday"
     permission: "fstpchat.colour.midnight_gold"
-    name: "<gradient:#5B8CFF:#FFD700>Midnight Gold</gradient>"
-    color: "<gradient:#5B8CFF:#FFD700>"
+    name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight Gold</gradient>"
+    color: "<gradient:#5B8CFF:#A5B4FC:#FFD700>"
 
   champagne:
     subcategory: "holiday"
@@ -2226,39 +2257,6 @@ custom-chat-colors:
     name: "<gradient:#FF0000:#FFD700>Chinese New Year"
     color: "<gradient:#FF0000:#FFD700>"
 
-
-  # ---------- Ranks / Special ----------
-  vip:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.vip"
-    name: "<gradient:#9fce50:#9fce50>VIP"
-    color: "<gradient:#9fce50:#74a131>"
-
-  mvp:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.mvp"
-    name: "<gradient:#df47ea:#b626c0>MVP"
-    color: "<gradient:#df47ea:#b626c0>"
-
-  delve:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.delve"
-    name: "<#54baf6>Delve"
-    color: "<#54baf6>"
-
-  patron:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.patron"
-    name: "<#da9b36>Patron"
-    color: "<#da9b36>"
-
-  pride:
-    subcategory: "special"
-    permission: "fstpchat.colour.pride"
-    name: "<gradient:#E50000:#770088>Pride"
-    color: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>"
-    price: 100
-
 # Custom name colours
 custom-name-colours:
   default:
@@ -2267,21 +2265,33 @@ custom-name-colours:
     colour: "<white>"
 
 
+  # ---------- Ranks ----------
+  vip:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.vip"
+    name: "<gradient:#9fce50:#74a131>VIP</gradient>"
+    colour: "<gradient:#9fce50:#74a131>"
+
+  mvp:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.mvp"
+    name: "<gradient:#df47ea:#b626c0>MVP</gradient>"
+    colour: "<gradient:#df47ea:#b626c0>"
+
+  delve:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.delve"
+    name: "<#54baf6>Delve"
+    colour: "<#54baf6>"
+
+  patron:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.patron"
+    name: "<#da9b36>Patron"
+    colour: "<#da9b36>"
+
+
   # ---------- Generic Solid Colours ----------
-  yellow:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.yellow"
-    name: "<yellow>Yellow"
-    colour: "<yellow>"
-    price: 50
-
-  orange:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.orange"
-    name: "<gold>Orange"
-    colour: "<gold>"
-    price: 50
-
   red:
     subcategory: "basic"
     permission: "fstpchat.namecolour.red"
@@ -2296,12 +2306,12 @@ custom-name-colours:
     colour: "<#DC143C>"
     price: 75
 
-  pink:
+  maroon:
     subcategory: "basic"
-    permission: "fstpchat.namecolour.pink"
-    name: "<light_purple>Pink"
-    colour: "<light_purple>"
-    price: 50
+    permission: "fstpchat.namecolour.maroon"
+    name: "<#800000>Maroon"
+    colour: "<#800000>"
+    price: 75
 
   coral:
     subcategory: "basic"
@@ -2310,39 +2320,46 @@ custom-name-colours:
     colour: "<#FF7F50>"
     price: 75
 
-  purple:
+  orange:
     subcategory: "basic"
-    permission: "fstpchat.namecolour.purple"
-    name: "<dark_purple>Purple"
-    colour: "<dark_purple>"
+    permission: "fstpchat.namecolour.orange"
+    name: "<gold>Orange"
+    colour: "<gold>"
     price: 50
 
-  lavender:
+  amber:
     subcategory: "basic"
-    permission: "fstpchat.namecolour.lavender"
-    name: "<#B57EDC>Lavender"
-    colour: "<#B57EDC>"
+    permission: "fstpchat.namecolour.amber"
+    name: "<#FFBF00>Amber"
+    colour: "<#FFBF00>"
     price: 75
 
-  blue:
+  peach:
     subcategory: "basic"
-    permission: "fstpchat.namecolour.darkblue"
-    name: "<dark_blue>Blue"
-    colour: "<dark_blue>"
+    permission: "fstpchat.namecolour.peach"
+    name: "<#FFCBA4>Peach"
+    colour: "<#FFCBA4>"
+    price: 75
+
+  gold:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.gold"
+    name: "<#FFD700>Gold"
+    colour: "<#FFD700>"
+    price: 75
+
+  yellow:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.yellow"
+    name: "<yellow>Yellow"
+    colour: "<yellow>"
     price: 50
 
-  aqua:
+  lime:
     subcategory: "basic"
-    permission: "fstpchat.namecolour.aqua"
-    name: "<aqua>Aqua"
-    colour: "<aqua>"
-    price: 50
-
-  dark_aqua:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.dark_aqua"
-    name: "<dark_aqua>Teal"
-    colour: "<dark_aqua>"
+    permission: "fstpchat.namecolour.lime"
+    name: "<#32CD32>Lime"
+    colour: "<#32CD32>"
     price: 50
 
   green:
@@ -2366,39 +2383,18 @@ custom-name-colours:
     colour: "<#98FF98>"
     price: 75
 
-  gold:
+  dark_aqua:
     subcategory: "basic"
-    permission: "fstpchat.namecolour.gold"
-    name: "<#FFD700>Gold"
-    colour: "<#FFD700>"
-    price: 75
+    permission: "fstpchat.namecolour.dark_aqua"
+    name: "<dark_aqua>Teal"
+    colour: "<dark_aqua>"
+    price: 50
 
-  rose:
+  aqua:
     subcategory: "basic"
-    permission: "fstpchat.namecolour.rose"
-    name: "<#FF007F>Rose"
-    colour: "<#FF007F>"
-    price: 75
-
-  peach:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.peach"
-    name: "<#FFCBA4>Peach"
-    colour: "<#FFCBA4>"
-    price: 75
-
-  amber:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.amber"
-    name: "<#FFBF00>Amber"
-    colour: "<#FFBF00>"
-    price: 75
-
-  lime:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.lime"
-    name: "<#32CD32>Lime"
-    colour: "<#32CD32>"
+    permission: "fstpchat.namecolour.aqua"
+    name: "<aqua>Aqua"
+    colour: "<aqua>"
     price: 50
 
   cyan:
@@ -2415,6 +2411,13 @@ custom-name-colours:
     colour: "<#87CEEB>"
     price: 75
 
+  blue:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.darkblue"
+    name: "<dark_blue>Blue"
+    colour: "<dark_blue>"
+    price: 50
+
   indigo:
     subcategory: "basic"
     permission: "fstpchat.namecolour.indigo"
@@ -2422,11 +2425,39 @@ custom-name-colours:
     colour: "<#4B0082>"
     price: 75
 
+  purple:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.purple"
+    name: "<dark_purple>Purple"
+    colour: "<dark_purple>"
+    price: 50
+
   violet:
     subcategory: "basic"
     permission: "fstpchat.namecolour.violet"
     name: "<#8F00FF>Violet"
     colour: "<#8F00FF>"
+    price: 75
+
+  lavender:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.lavender"
+    name: "<#B57EDC>Lavender"
+    colour: "<#B57EDC>"
+    price: 75
+
+  pink:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.pink"
+    name: "<light_purple>Pink"
+    colour: "<light_purple>"
+    price: 50
+
+  rose:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.rose"
+    name: "<#FF007F>Rose"
+    colour: "<#FF007F>"
     price: 75
 
   magenta:
@@ -2443,15 +2474,15 @@ custom-name-colours:
     colour: "<#C0C0C0>"
     price: 75
 
-  maroon:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.maroon"
-    name: "<#800000>Maroon"
-    colour: "<#800000>"
-    price: 75
-
 
   # ---------- Generic Gradients ----------
+  abyss:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.abyss"
+    name: "<gradient:#240046:#5A189A:#9D4EDD>Abyss</gradient>"
+    colour: "<gradient:#240046:#5A189A:#9D4EDD>"
+    price: 125
+
   amethyst:
     subcategory: "special"
     permission: "fstpchat.namecolour.amethyst"
@@ -2462,15 +2493,43 @@ custom-name-colours:
   celestial:
     subcategory: "special"
     permission: "fstpchat.namecolour.celestial"
-    name: "<gradient:#8A2BE2:#00FFFF>Celestial"
-    colour: "<gradient:#8A2BE2:#00FFFF>"
+    name: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>Celestial</gradient>"
+    colour: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>"
     price: 100
+
+  cherry:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cherry"
+    name: "<gradient:#D31027:#EA384D>Cherry</gradient>"
+    colour: "<gradient:#D31027:#EA384D>"
+    price: 100
+
+  cotton_candy:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cotton_candy"
+    name: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>Cotton Candy</gradient>"
+    colour: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>"
+    price: 125
+
+  crimson_flame:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.crimson_flame"
+    name: "<gradient:#8B0000:#D90429:#FF4500>Crimson Flame</gradient>"
+    colour: "<gradient:#8B0000:#D90429:#FF4500>"
+    price: 125
+
+  cyberpunk:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cyberpunk"
+    name: "<gradient:#FF00FF:#9D8CFF:#00FFFF>Cyberpunk</gradient>"
+    colour: "<gradient:#FF00FF:#9D8CFF:#00FFFF>"
+    price: 150
 
   deepsea:
     subcategory: "special"
     permission: "fstpchat.namecolour.deepsea"
-    name: "<gradient:#00CFFF:#001F3F>Deep Sea"
-    colour: "<gradient:#00CFFF:#001F3F>"
+    name: "<gradient:#00CFFF:#0077B6:#001F3F>Deep Sea</gradient>"
+    colour: "<gradient:#00CFFF:#0077B6:#001F3F>"
     price: 100
 
   desert:
@@ -2483,8 +2542,8 @@ custom-name-colours:
   eclipse:
     subcategory: "special"
     permission: "fstpchat.namecolour.eclipse"
-    name: "<gradient:#4B0082:#FF007F>Eclipse</gradient>"
-    colour: "<gradient:#4B0082:#FF007F>"
+    name: "<gradient:#4B0082:#9D0208:#FF007F>Eclipse</gradient>"
+    colour: "<gradient:#4B0082:#9D0208:#FF007F>"
     price: 125
 
   ember:
@@ -2494,6 +2553,13 @@ custom-name-colours:
     colour: "<gradient:#FF512F:#F09819>"
     price: 100
 
+  emerald_isle:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.emerald_isle"
+    name: "<gradient:#11998E:#38EF7D>Emerald Isle</gradient>"
+    colour: "<gradient:#11998E:#38EF7D>"
+    price: 125
+
   frost:
     subcategory: "special"
     permission: "fstpchat.namecolour.frost"
@@ -2501,11 +2567,32 @@ custom-name-colours:
     colour: "<gradient:#E0FFFF:#5DADE2>"
     price: 100
 
+  galaxy:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.galaxy"
+    name: "<gradient:#3B2F63:#7B2CBF:#00BBF9>Galaxy</gradient>"
+    colour: "<gradient:#3B2F63:#7B2CBF:#00BBF9>"
+    price: 175
+
+  golden_hour:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.golden_hour"
+    name: "<gradient:#F7971E:#FFD200>Golden Hour</gradient>"
+    colour: "<gradient:#F7971E:#FFD200>"
+    price: 125
+
   inferno:
     subcategory: "special"
     permission: "fstpchat.namecolour.inferno"
-    name: "<gradient:#FF4500:#FFD700>Inferno</gradient>"
-    colour: "<gradient:#FF4500:#FFD700>"
+    name: "<gradient:#FF4500:#FF8C00:#FFD700>Inferno</gradient>"
+    colour: "<gradient:#FF4500:#FF8C00:#FFD700>"
+    price: 125
+
+  lavender_mist:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.lavender_mist"
+    name: "<gradient:#B57EDC:#E6E6FA>Lavender Mist</gradient>"
+    colour: "<gradient:#B57EDC:#E6E6FA>"
     price: 125
 
   magma:
@@ -2515,18 +2602,25 @@ custom-name-colours:
     colour: "<gradient:#FF0000:#d9770e>"
     price: 100
 
+  midnight:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.midnight"
+    name: "<gradient:#1D3557:#457B9D:#A8DADC>Midnight</gradient>"
+    colour: "<gradient:#1D3557:#457B9D:#A8DADC>"
+    price: 125
+
   nebula:
     subcategory: "special"
     permission: "fstpchat.namecolour.nebula"
-    name: "<gradient:#6E48AA:#00D2FF>Nebula</gradient>"
-    colour: "<gradient:#6E48AA:#00D2FF>"
+    name: "<gradient:#6E48AA:#7B68EE:#00D2FF>Nebula</gradient>"
+    colour: "<gradient:#6E48AA:#7B68EE:#00D2FF>"
     price: 150
 
   neon:
     subcategory: "special"
     permission: "fstpchat.namecolour.neon"
-    name: "<gradient:#39FF14:#00FFFF>Neon</gradient>"
-    colour: "<gradient:#39FF14:#00FFFF>"
+    name: "<gradient:#39FF14:#00F5D4:#00FFFF>Neon</gradient>"
+    colour: "<gradient:#39FF14:#00F5D4:#00FFFF>"
     price: 125
 
   ocean:
@@ -2535,6 +2629,27 @@ custom-name-colours:
     name: "<gradient:#00B4DB:#0083B0>Ocean</gradient>"
     colour: "<gradient:#00B4DB:#0083B0>"
     price: 100
+
+  phoenix:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.phoenix"
+    name: "<gradient:#FF0000:#FF8C00:#FFD700>Phoenix</gradient>"
+    colour: "<gradient:#FF0000:#FF8C00:#FFD700>"
+    price: 150
+
+  pride:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.pride"
+    name: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>Pride</gradient>"
+    colour: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>"
+    price: 100
+
+  prismarine:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.prismarine"
+    name: "<gradient:#00CED1:#2E8B57>Prismarine</gradient>"
+    colour: "<gradient:#00CED1:#2E8B57>"
+    price: 125
 
   rainbow:
     subcategory: "special"
@@ -2553,8 +2668,8 @@ custom-name-colours:
   sunrise:
     subcategory: "special"
     permission: "fstpchat.namecolour.sunrise"
-    name: "<gradient:#FFD700:#FF69B4>Sunrise"
-    colour: "<gradient:#FFD700:#FF69B4>"
+    name: "<gradient:#FFD700:#FF9F68:#FF69B4>Sunrise</gradient>"
+    colour: "<gradient:#FFD700:#FF9F68:#FF69B4>"
     price: 100
 
   sunset:
@@ -2571,97 +2686,13 @@ custom-name-colours:
     colour: "<gradient:#55FF55:#00AA00>"
     price: 100
 
-  abyss:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.abyss"
-    name: "<gradient:#1A0033:#6A0DAD>Abyss</gradient>"
-    colour: "<gradient:#1A0033:#6A0DAD>"
-    price: 125
-
-  cherry:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.cherry"
-    name: "<gradient:#D31027:#EA384D>Cherry</gradient>"
-    colour: "<gradient:#D31027:#EA384D>"
-    price: 100
-
-  cotton_candy:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.cotton_candy"
-    name: "<gradient:#FFB6C1:#87CEFA>Cotton Candy</gradient>"
-    colour: "<gradient:#FFB6C1:#87CEFA>"
-    price: 125
-
-  crimson_flame:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.crimson_flame"
-    name: "<gradient:#8B0000:#FF4500>Crimson Flame</gradient>"
-    colour: "<gradient:#8B0000:#FF4500>"
-    price: 125
-
-  cyberpunk:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.cyberpunk"
-    name: "<gradient:#FF00FF:#00FFFF>Cyberpunk</gradient>"
-    colour: "<gradient:#FF00FF:#00FFFF>"
-    price: 150
-
-  emerald_isle:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.emerald_isle"
-    name: "<gradient:#11998E:#38EF7D>Emerald Isle</gradient>"
-    colour: "<gradient:#11998E:#38EF7D>"
-    price: 125
-
-  galaxy:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.galaxy"
-    name: "<gradient:#2C3E50:#9D50BB:#00D2FF>Galaxy</gradient>"
-    colour: "<gradient:#2C3E50:#9D50BB:#00D2FF>"
-    price: 175
-
-  golden_hour:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.golden_hour"
-    name: "<gradient:#F7971E:#FFD200>Golden Hour</gradient>"
-    colour: "<gradient:#F7971E:#FFD200>"
-    price: 125
-
-  lavender_mist:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.lavender_mist"
-    name: "<gradient:#B57EDC:#E6E6FA>Lavender Mist</gradient>"
-    colour: "<gradient:#B57EDC:#E6E6FA>"
-    price: 125
-
-  midnight:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.midnight"
-    name: "<gradient:#0F2027:#2C5364>Midnight</gradient>"
-    colour: "<gradient:#0F2027:#2C5364>"
-    price: 125
-
-  phoenix:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.phoenix"
-    name: "<gradient:#FF0000:#FF8C00:#FFD700>Phoenix</gradient>"
-    colour: "<gradient:#FF0000:#FF8C00:#FFD700>"
-    price: 150
-
-  prismarine:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.prismarine"
-    name: "<gradient:#00CED1:#2E8B57>Prismarine</gradient>"
-    colour: "<gradient:#00CED1:#2E8B57>"
-    price: 125
-
 
   # ---------- Seasonal ----------
   spring:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.spring"
-    name: "<gradient:#FFC0CB:#98FB98>Spring</gradient>"
-    colour: "<gradient:#FFC0CB:#98FB98>"
+    name: "<gradient:#FFB7C5:#FFF5D6:#98FB98>Spring</gradient>"
+    colour: "<gradient:#FFB7C5:#FFF5D6:#98FB98>"
 
   summer:
     subcategory: "holiday"
@@ -2672,8 +2703,8 @@ custom-name-colours:
   autumn:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.autumn"
-    name: "<gradient:#FF8C00:#8B4513>Autumn</gradient>"
-    colour: "<gradient:#FF8C00:#8B4513>"
+    name: "<gradient:#FF8C00:#D97706:#8B4513>Autumn</gradient>"
+    colour: "<gradient:#FF8C00:#D97706:#8B4513>"
 
   winter:
     subcategory: "holiday"
@@ -2684,8 +2715,14 @@ custom-name-colours:
   blizzard:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.blizzard"
-    name: "<gradient:#00E5FF:#FFFFFF>Blizzard</gradient>"
-    colour: "<gradient:#00E5FF:#FFFFFF>"
+    name: "<gradient:#00E5FF:#B8F2FF:#FFFFFF>Blizzard</gradient>"
+    colour: "<gradient:#00E5FF:#B8F2FF:#FFFFFF>"
+
+  aurora:
+    subcategory: "holiday"
+    permission: "fstpchat.namecolour.aurora"
+    name: "<gradient:#00FFAA:#00D4FF:#7B68EE>Aurora</gradient>"
+    colour: "<gradient:#00FFAA:#00D4FF:#7B68EE>"
 
   valentines:
     subcategory: "holiday"
@@ -2702,50 +2739,50 @@ custom-name-colours:
   easter:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.easter"
-    name: "<gradient:#FFF6B7:#C9A0FF>Easter</gradient>"
-    colour: "<gradient:#FFF6B7:#C9A0FF>"
+    name: "<gradient:#FFF6B7:#FAD2E1:#C9A0FF>Easter</gradient>"
+    colour: "<gradient:#FFF6B7:#FAD2E1:#C9A0FF>"
 
   halloween:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.halloween"
-    name: "<gradient:#FF7518:#4B0082>Halloween</gradient>"
-    colour: "<gradient:#FF7518:#4B0082>"
+    name: "<gradient:#FF7518:#D90429:#7209B7>Halloween</gradient>"
+    colour: "<gradient:#FF7518:#D90429:#7209B7>"
 
   haunted:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.haunted"
-    name: "<gradient:#800080:#FF4500>Haunted</gradient>"
-    colour: "<gradient:#800080:#FF4500>"
+    name: "<gradient:#7209B7:#D90429:#FF5400>Haunted</gradient>"
+    colour: "<gradient:#7209B7:#D90429:#FF5400>"
 
   bonfirenight:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.bonfirenight"
-    name: "<gradient:#FF4500:#FFD700>Bonfire Night</gradient>"
-    colour: "<gradient:#FF4500:#FFD700>"
+    name: "<gradient:#FF4500:#FFA500:#FFD700>Bonfire Night</gradient>"
+    colour: "<gradient:#FF4500:#FFA500:#FFD700>"
 
   christmas:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.christmas"
-    name: "<gradient:#C41E3A:#165B33>Christmas</gradient>"
-    colour: "<gradient:#C41E3A:#165B33>"
+    name: "<gradient:#D62828:#FFD166:#2A9D8F>Christmas</gradient>"
+    colour: "<gradient:#D62828:#FFD166:#2A9D8F>"
 
   santa:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.santa"
-    name: "<gradient:#FF2400:#FFFFFF>Santa</gradient>"
-    colour: "<gradient:#FF2400:#FFFFFF>"
+    name: "<gradient:#FF2400:#FF8FA3:#FFFFFF>Santa</gradient>"
+    colour: "<gradient:#FF2400:#FF8FA3:#FFFFFF>"
 
   newyear:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.newyear"
-    name: "<gradient:#FFD700:#C0C0C0>New Year</gradient>"
-    colour: "<gradient:#FFD700:#C0C0C0>"
+    name: "<gradient:#FFD700:#F8FAFC:#C0C0C0>New Year</gradient>"
+    colour: "<gradient:#FFD700:#F8FAFC:#C0C0C0>"
 
   midnight_gold:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.midnight_gold"
-    name: "<gradient:#5B8CFF:#FFD700>Midnight Gold</gradient>"
-    colour: "<gradient:#5B8CFF:#FFD700>"
+    name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight Gold</gradient>"
+    colour: "<gradient:#5B8CFF:#A5B4FC:#FFD700>"
 
   champagne:
     subcategory: "holiday"
@@ -2756,47 +2793,8 @@ custom-name-colours:
   chinesenewyear:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.chinesenewyear"
-    name: "<gradient:#FF0000:#FFD700>Chinese New Year</gradient>"
-    colour: "<gradient:#FF0000:#FFD700>"
-
-  aurora:
-    subcategory: "holiday"
-    permission: "fstpchat.namecolour.aurora"
-    name: "<gradient:#00FFAA:#7B68EE>Aurora</gradient>"
-    colour: "<gradient:#00FFAA:#7B68EE>"
-
-
-  # ---------- Ranks / Special ----------
-  vip:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.vip"
-    name: "<gradient:#9fce50:#74a131>VIP"
-    colour: "<gradient:#9fce50:#74a131>"
-
-  mvp:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.mvp"
-    name: "<gradient:#df47ea:#b626c0>MVP"
-    colour: "<gradient:#df47ea:#b626c0>"
-
-  delve:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.delve"
-    name: "<#54baf6>Delve"
-    colour: "<#54baf6>"
-
-  patron:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.patron"
-    name: "<#da9b36>Patron"
-    colour: "<#da9b36>"
-
-  pride:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.pride"
-    name: "<gradient:#E50000:#770088>Pride"
-    colour: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>"
-    price: 100
+    name: "<gradient:#FF0000:#FF6B00:#FFD700>Chinese New Year</gradient>"
+    colour: "<gradient:#FF0000:#FF6B00:#FFD700>"
 
 # Custom arrow trail cosmetics
 custom-arrow-effects:
@@ -2901,14 +2899,14 @@ custom-arrow-effects:
 
   starlight_arrows:
     permission: "fstpchat.arroweffect.starlight_arrows"
-    name: "<gradient:#FFF8DC:#9D50BB>Starlight Arrows</gradient>"
+    name: "<gradient:#FFF8DC:#E0AAFF:#9D50BB>Starlight Arrows</gradient>"
     icon: "NETHER_STAR"
     description: "Leaves a shimmering trail of starlight and radiant twilight dust."
     price: 600
 
   void_arrows:
     permission: "fstpchat.arroweffect.void_arrows"
-    name: "<gradient:#4B0082:#000000>Void Arrows</gradient>"
+    name: "<gradient:#9D4EDD:#5A189A:#240046>Void Arrows</gradient>"
     icon: "ENDER_PEARL"
     description: "Tears through the air with reverse-portal distortion and ender breath."
     price: 550
@@ -2943,14 +2941,14 @@ custom-arrow-effects:
 
   lightning_arrows:
     permission: "fstpchat.arroweffect.lightning_arrows"
-    name: "<gradient:#FFFF55:#00FFFF>Lightning Arrows</gradient>"
+    name: "<gradient:#FFFF55:#CCFFFF:#00FFFF>Lightning Arrows</gradient>"
     icon: "LIGHTNING_ROD"
     description: "Crackles with electricity and strikes a lightning bolt on impact."
     price: 900
 
   plasma_arrows:
     permission: "fstpchat.arroweffect.plasma_arrows"
-    name: "<gradient:#00FFFF:#FF00FF>Plasma Arrows</gradient>"
+    name: "<gradient:#00FFFF:#80BFFF:#FF00FF>Plasma Arrows</gradient>"
     icon: "END_CRYSTAL"
     description: "Pulses with neon cyan and magenta electric energy."
     price: 700
@@ -2978,7 +2976,7 @@ custom-arrow-effects:
 
   totem_arrows:
     permission: "fstpchat.arroweffect.totem_arrows"
-    name: "<gradient:#FFD700:#55FF55>Totem Arrows</gradient>"
+    name: "<gradient:#FFD700:#A3E635:#55FF55>Totem Arrows</gradient>"
     icon: "TOTEM_OF_UNDYING"
     description: "Trails radiant gold and emerald sparks of immortality."
     price: 800
@@ -3018,7 +3016,7 @@ custom-arrow-effects:
 
   holly_arrows:
     permission: "fstpchat.arroweffect.holly_arrows"
-    name: "<gradient:#C41E3A:#165B33>Holly Arrows</gradient>"
+    name: "<gradient:#D62828:#FFD166:#2A9D8F>Holly Arrows</gradient>"
     icon: "SWEET_BERRIES"
     description: "Leaves a festive trail of holly red, evergreen, and golden sparkles."
 
@@ -3030,7 +3028,7 @@ custom-arrow-effects:
 
   aurora_arrows:
     permission: "fstpchat.arroweffect.aurora_arrows"
-    name: "<gradient:#00FFAA:#7B68EE>Aurora Arrows</gradient>"
+    name: "<gradient:#00FFAA:#00D4FF:#7B68EE>Aurora Arrows</gradient>"
     icon: "AMETHYST_SHARD"
     description: "Paints the sky with shimmering northern lights and starlit glints on impact."
 
@@ -3042,7 +3040,7 @@ custom-arrow-effects:
 
   midnight_sparkler_arrows:
     permission: "fstpchat.arroweffect.midnight_sparkler_arrows"
-    name: "<gradient:#5B8CFF:#FFD700>Midnight Sparkler Arrows</gradient>"
+    name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight Sparkler Arrows</gradient>"
     icon: "GLOWSTONE_DUST"
     description: "Trails midnight blue and gold sparkler embers with a starlit chime."
 
@@ -3149,7 +3147,7 @@ custom-death-effects:
 
   void_implosion:
     permission: "fstpchat.deatheffect.void_implosion"
-    name: "<gradient:#4B0082:#000000>Void Implosion</gradient>"
+    name: "<gradient:#9D4EDD:#5A189A:#240046>Void Implosion</gradient>"
     icon: "ENDER_EYE"
     description: "Collapses inward in a dark burst of ender energy and void rift particles."
     price: 750
@@ -3198,7 +3196,7 @@ custom-death-effects:
 
   meteor_strike:
     permission: "fstpchat.deatheffect.meteor_strike"
-    name: "<gradient:#FF4500:#555555>Meteor Strike</gradient>"
+    name: "<gradient:#FF4500:#FF8C00:#7A7A7A>Meteor Strike</gradient>"
     icon: "MAGMA_BLOCK"
     description: "Calls down a blazing meteor from the sky in an explosive finale."
     price: 1200
@@ -3226,7 +3224,7 @@ custom-death-effects:
 
   totem_pop:
     permission: "fstpchat.deatheffect.totem_pop"
-    name: "<gradient:#FFD700:#55FF55>Totem Pop</gradient>"
+    name: "<gradient:#FFD700:#A3E635:#55FF55>Totem Pop</gradient>"
     icon: "TOTEM_OF_UNDYING"
     description: "Erupts in an iconic golden-green Totem of Undying explosion."
     price: 1000
@@ -3278,7 +3276,7 @@ custom-death-effects:
 
   aurora_farewell:
     permission: "fstpchat.deatheffect.aurora_farewell"
-    name: "<gradient:#00FFAA:#7B68EE>Aurora Farewell</gradient>"
+    name: "<gradient:#00FFAA:#00D4FF:#7B68EE>Aurora Farewell</gradient>"
     icon: "AMETHYST_CLUSTER"
     description: "Ascends into the night sky in a glowing ribbon of northern lights."
 
@@ -3445,7 +3443,7 @@ custom-particle-effects:
 
   party_time:
     permission: "fstpchat.particle.party_time"
-    name: "<gradient:#FF1493:#00FFFF>Party Time</gradient>"
+    name: "<gradient:#FF1493:#9D8CFF:#00FFFF>Party Time</gradient>"
     icon: "PURPLE_DYE"
     description: "Turns every step into a dynamic vibrant dance party."
     price: 1000
@@ -3466,7 +3464,7 @@ custom-particle-effects:
 
   rainbow_wings:
     permission: "fstpchat.particle.rainbow_wings"
-    name: "<gradient:#FF0000:#00FF00:#0000FF>Rainbow Wings</gradient>"
+    name: "<gradient:#FF4D4D:#FFD166:#06D6A0:#118AB2:#9D4EDD>Rainbow Wings</gradient>"
     icon: "YELLOW_DYE"
     description: "Displays radiant iridescent multi-colored chromatic wings."
     price: 2000
@@ -3515,7 +3513,7 @@ custom-particle-effects:
 
   void_embers:
     permission: "fstpchat.particle.void_embers"
-    name: "<gradient:#4B0082:#000000>Void Embers</gradient>"
+    name: "<gradient:#9D4EDD:#5A189A:#240046>Void Embers</gradient>"
     icon: "CRYING_OBSIDIAN"
     description: "Surrounds you in drifting dark portal distortion and abyssal sparks."
     price: 1000
@@ -3550,7 +3548,7 @@ custom-particle-effects:
 
   cyber_rings:
     permission: "fstpchat.particle.cyber_rings"
-    name: "<gradient:#00FFFF:#FF00FF>Cyber Rings</gradient>"
+    name: "<gradient:#00FFFF:#9D8CFF:#FF00FF>Cyber Rings</gradient>"
     icon: "REDSTONE_TORCH"
     description: "Spins counter-rotating neon cyan and magenta gyroscopic rings."
     price: 1200
@@ -3564,21 +3562,21 @@ custom-particle-effects:
 
   emerald_crown:
     permission: "fstpchat.particle.emerald_crown"
-    name: "<gradient:#50C878:#FFD700>Emerald Crown</gradient>"
+    name: "<gradient:#50C878:#A3E635:#FFD700>Emerald Crown</gradient>"
     icon: "EMERALD"
     description: "Floats a jeweled royal crown of emerald and gold over your head."
     price: 1400
 
   frost_wings:
     permission: "fstpchat.particle.frost_wings"
-    name: "<gradient:#00E5FF:#FFFFFF>Frost Wings</gradient>"
+    name: "<gradient:#00E5FF:#B8F2FF:#FFFFFF>Frost Wings</gradient>"
     icon: "BLUE_ICE"
     description: "Unfurls crystalline wings of glacial ice with drifting snowflakes."
     price: 2000
 
   galaxy_swirl:
     permission: "fstpchat.particle.galaxy_swirl"
-    name: "<gradient:#6E48AA:#00D2FF>Galaxy Swirl</gradient>"
+    name: "<gradient:#3B2F63:#7B2CBF:#00BBF9>Galaxy Swirl</gradient>"
     icon: "AMETHYST_CLUSTER"
     description: "Surrounds you with tilted cosmic spiral arms and starlight."
     price: 1600
@@ -3606,7 +3604,7 @@ custom-particle-effects:
 
   totem_blessing:
     permission: "fstpchat.particle.totem_blessing"
-    name: "<gradient:#FFD700:#55FF55>Totem Blessing</gradient>"
+    name: "<gradient:#FFD700:#A3E635:#55FF55>Totem Blessing</gradient>"
     icon: "TOTEM_OF_UNDYING"
     description: "Encircles you with a protective helix of gold and emerald sparks."
     price: 1450
@@ -3669,7 +3667,7 @@ custom-particle-effects:
 
   midnight_countdown:
     permission: "fstpchat.particle.midnight_countdown"
-    name: "<gradient:#5B8CFF:#FFD700>Midnight Countdown</gradient>"
+    name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight Countdown</gradient>"
     icon: "CLOCK"
     description: "Spins a glowing midnight clock halo of royal blue and gold above your head."
 
