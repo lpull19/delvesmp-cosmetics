@@ -1,0 +1,2882 @@
+# ==============================================================================
+# FSTPChat Data-Driven Particle, Arrow & Death Effect Library (effects.yml)
+# Can be synced remotely across all servers via remote-sync (URL or MySQL)
+# without rebuilding or updating the plugin JAR.
+# ==============================================================================
+
+arrow-effects:
+  bloody_arrows:
+    permission: "fstpchat.arroweffect.bloody_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#C80000"]
+        dust-size: 1.0
+        count: 1
+    hit:
+      - particle: "DUST"
+        colors: ["#C80000"]
+        dust-size: 1.5
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+
+  candy_cane_arrows:
+    permission: "fstpchat.arroweffect.candy_cane_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#FF1414", "#FFFFFF"]
+        alternate-tick: true
+        dust-size: 1.2
+        count: 1
+    hit:
+      - type: "dust-scatter"
+        colors: ["#FF1414", "#FFFFFF"]
+        dust-size: 1.2
+        count: 20
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+
+  confetti_arrows:
+    permission: "fstpchat.arroweffect.confetti_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["random"]
+        dust-size: 1.0
+        count: 2
+        spread-x: 0.1
+        spread-y: 0.1
+        spread-z: 0.1
+    hit:
+      - type: "dust-scatter"
+        colors: ["random"]
+        dust-size: 1.2
+        count: 30
+        spread-x: 0.6
+        spread-y: 0.6
+        spread-z: 0.6
+
+  emerald_arrows:
+    permission: "fstpchat.arroweffect.emerald_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#50C878"]
+        dust-size: 1.2
+        count: 2
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+      - particle: "HAPPY_VILLAGER"
+        count: 1
+        spread-x: 0.06
+        spread-y: 0.06
+        spread-z: 0.06
+    hit:
+      - particle: "HAPPY_VILLAGER"
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+      - particle: "END_ROD"
+        count: 12
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.04
+      - type: "sound"
+        sound: "BLOCK_AMETHYST_BLOCK_CHIME"
+        volume: 0.9
+        pitch: 1.5
+
+  enchanted_arrows:
+    permission: "fstpchat.arroweffect.enchanted_arrows"
+    trail:
+      - particle: "ENCHANT"
+        count: 3
+        spread-x: 0.1
+        spread-y: 0.1
+        spread-z: 0.1
+        speed: 0.5
+    hit:
+      - particle: "ENCHANT"
+        count: 40
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 1.0
+
+  flame_arrows:
+    permission: "fstpchat.arroweffect.flame_arrows"
+    trail:
+      - particle: "FLAME"
+        count: 1
+        speed: 0.01
+    hit:
+      - particle: "LAVA"
+        count: 3
+      - particle: "FLAME"
+        count: 30
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.1
+
+  frost_lord_arrows:
+    permission: "fstpchat.arroweffect.frost_lord_arrows"
+    trail:
+      - particle: "SNOWFLAKE"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.01
+    hit:
+      - particle: "SNOWFLAKE"
+        count: 30
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.1
+      - particle: "ITEM"
+        item-material: "SNOWBALL"
+        count: 15
+        spread-x: 0.3
+        spread-y: 0.3
+        spread-z: 0.3
+        speed: 0.1
+
+  green_arrows:
+    permission: "fstpchat.arroweffect.green_arrows"
+    trail:
+      - particle: "HAPPY_VILLAGER"
+        count: 1
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+    hit:
+      - particle: "HAPPY_VILLAGER"
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+
+  lava_arrows:
+    permission: "fstpchat.arroweffect.lava_arrows"
+    trail:
+      - particle: "DRIPPING_LAVA"
+        count: 1
+    hit:
+      - particle: "LAVA"
+        count: 8
+        spread-x: 0.3
+        spread-y: 0.3
+        spread-z: 0.3
+
+  love_arrows:
+    permission: "fstpchat.arroweffect.love_arrows"
+    trail:
+      - particle: "HEART"
+        count: 1
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+    hit:
+      - particle: "HEART"
+        count: 15
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+
+  magical_arrows:
+    permission: "fstpchat.arroweffect.magical_arrows"
+    trail:
+      - particle: "WITCH"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.02
+    hit:
+      - particle: "WITCH"
+        count: 30
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.1
+
+  music_arrows:
+    permission: "fstpchat.arroweffect.music_arrows"
+    trail:
+      - particle: "NOTE"
+        count: 1
+    hit:
+      - particle: "NOTE"
+        count: 20
+
+  rain_arrows:
+    permission: "fstpchat.arroweffect.rain_arrows"
+    trail:
+      - particle: "DRIPPING_WATER"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+      - particle: "SPLASH"
+        count: 1
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+    hit:
+      - particle: "SPLASH"
+        count: 30
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.1
+
+  shadow_arrows:
+    permission: "fstpchat.arroweffect.shadow_arrows"
+    trail:
+      - particle: "SMOKE"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.01
+      - particle: "SQUID_INK"
+        count: 1
+    hit:
+      - particle: "LARGE_SMOKE"
+        count: 20
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.05
+      - particle: "SQUID_INK"
+        count: 10
+        spread-x: 0.3
+        spread-y: 0.3
+        spread-z: 0.3
+        speed: 0.05
+
+  sparkly_arrows:
+    permission: "fstpchat.arroweffect.sparkly_arrows"
+    trail:
+      - particle: "FIREWORK"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.02
+    hit:
+      - particle: "FIREWORK"
+        count: 35
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.1
+
+  starlight_arrows:
+    permission: "fstpchat.arroweffect.starlight_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#FFF5BE", "#A569E1"]
+        alternate-tick: true
+        dust-size: 1.2
+        count: 1
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+      - particle: "END_ROD"
+        count: 1
+        spread-x: 0.03
+        spread-y: 0.03
+        spread-z: 0.03
+        speed: 0.01
+    hit:
+      - type: "dust-scatter"
+        colors: ["#FFF5BE", "#A569E1"]
+        dust-size: 1.3
+        count: 24
+        spread-x: 0.5
+        spread-y: 0.6
+        spread-z: 0.5
+      - particle: "END_ROD"
+        count: 20
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.06
+      - type: "sound"
+        sound: "ENTITY_FIREWORK_ROCKET_TWINKLE"
+        volume: 1.0
+        pitch: 1.3
+
+  void_arrows:
+    permission: "fstpchat.arroweffect.void_arrows"
+    trail:
+      - particle: "REVERSE_PORTAL"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.01
+      - particle: "DUST"
+        colors: ["#5F1991"]
+        dust-size: 1.2
+        count: 1
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+    hit:
+      - particle: "REVERSE_PORTAL"
+        count: 35
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.15
+      - particle: "DRAGON_BREATH"
+        count: 15
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.04
+      - type: "sound"
+        sound: "ENTITY_ENDERMAN_TELEPORT"
+        volume: 0.7
+        pitch: 0.7
+
+  # New Generic Arrow Effects
+  lightning_arrows:
+    permission: "fstpchat.arroweffect.lightning_arrows"
+    trail:
+      - particle: "ELECTRIC_SPARK"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.03
+      - particle: "DUST"
+        colors: ["#FFFF55", "#00FFFF"]
+        alternate-tick: true
+        dust-size: 1.15
+        count: 1
+    hit:
+      - type: "lightning"
+      - particle: "ELECTRIC_SPARK"
+        count: 30
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.15
+
+  dragon_arrows:
+    permission: "fstpchat.arroweffect.dragon_arrows"
+    trail:
+      - particle: "DRAGON_BREATH"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.01
+      - particle: "DUST"
+        colors: ["#9D50BB", "#FF00FF"]
+        alternate-tick: true
+        dust-size: 1.25
+        count: 1
+    hit:
+      - particle: "DRAGON_BREATH"
+        count: 35
+        spread-x: 0.55
+        spread-y: 0.55
+        spread-z: 0.55
+        speed: 0.06
+      - type: "dust-scatter"
+        colors: ["#9D50BB", "#FF00FF"]
+        dust-size: 1.35
+        count: 24
+        spread-x: 0.6
+        spread-y: 0.6
+        spread-z: 0.6
+      - type: "sound"
+        sound: "ENTITY_ENDER_DRAGON_FLAP"
+        volume: 0.7
+        pitch: 1.4
+
+  sculk_arrows:
+    permission: "fstpchat.arroweffect.sculk_arrows"
+    trail:
+      - particle: "SCULK_CHARGE_POP"
+        count: 1
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+        speed: 0.01
+      - particle: "DUST"
+        colors: ["#008B8B", "#00E5FF"]
+        alternate-tick: true
+        dust-size: 1.2
+        count: 1
+    hit:
+      - particle: "SCULK_SOUL"
+        count: 18
+        spread-x: 0.45
+        spread-y: 0.45
+        spread-z: 0.45
+        speed: 0.05
+      - particle: "SCULK_CHARGE_POP"
+        count: 15
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.05
+      - type: "sound"
+        sound: "BLOCK_SCULK_SENSOR_CLICKING"
+        volume: 0.9
+        pitch: 1.2
+
+  cherry_arrows:
+    permission: "fstpchat.arroweffect.cherry_arrows"
+    trail:
+      - particle: "CHERRY_LEAVES"
+        count: 2
+        spread-x: 0.08
+        spread-y: 0.08
+        spread-z: 0.08
+      - particle: "DUST"
+        colors: ["#FFB7C5", "#FF69B4"]
+        alternate-tick: true
+        dust-size: 1.15
+        count: 1
+    hit:
+      - particle: "CHERRY_LEAVES"
+        count: 35
+        spread-x: 0.55
+        spread-y: 0.55
+        spread-z: 0.55
+        speed: 0.05
+      - type: "dust-scatter"
+        colors: ["#FFB7C5", "#FF69B4"]
+        dust-size: 1.25
+        count: 22
+        spread-x: 0.5
+        spread-y: 0.55
+        spread-z: 0.5
+      - type: "sound"
+        sound: "BLOCK_CHERRY_LEAVES_BREAK"
+        volume: 0.9
+        pitch: 1.1
+
+  gold_arrows:
+    permission: "fstpchat.arroweffect.gold_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#FFD700", "#FFA500"]
+        alternate-tick: true
+        dust-size: 1.2
+        count: 2
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+      - particle: "END_ROD"
+        count: 1
+        every-ticks: 2
+    hit:
+      - particle: "ITEM"
+        item-material: "GOLD_NUGGET"
+        count: 18
+        spread-x: 0.45
+        spread-y: 0.45
+        spread-z: 0.45
+        speed: 0.12
+      - type: "dust-scatter"
+        colors: ["#FFD700", "#FFF3B0"]
+        dust-size: 1.35
+        count: 24
+        spread-x: 0.5
+        spread-y: 0.6
+        spread-z: 0.5
+      - type: "sound"
+        sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+        volume: 0.9
+        pitch: 1.5
+
+  slime_arrows:
+    permission: "fstpchat.arroweffect.slime_arrows"
+    trail:
+      - particle: "ITEM_SLIME"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+      - particle: "DUST"
+        colors: ["#55FF55"]
+        dust-size: 1.2
+        count: 1
+    hit:
+      - particle: "ITEM_SLIME"
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.1
+      - type: "sound"
+        sound: "ENTITY_SLIME_SQUISH"
+        volume: 0.9
+        pitch: 1.1
+
+  totem_arrows:
+    permission: "fstpchat.arroweffect.totem_arrows"
+    trail:
+      - particle: "TOTEM_OF_UNDYING"
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.05
+    hit:
+      - particle: "TOTEM_OF_UNDYING"
+        count: 35
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.18
+      - type: "sound"
+        sound: "BLOCK_AMETHYST_BLOCK_CHIME"
+        volume: 1.0
+        pitch: 1.6
+
+  plasma_arrows:
+    permission: "fstpchat.arroweffect.plasma_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#00FFFF", "#FF00FF"]
+        alternate-tick: true
+        dust-size: 1.3
+        count: 2
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+      - particle: "ELECTRIC_SPARK"
+        count: 1
+        every-ticks: 2
+    hit:
+      - type: "dust-scatter"
+        colors: ["#00FFFF", "#FF00FF", "#FFFFFF"]
+        dust-size: 1.4
+        count: 32
+        spread-x: 0.6
+        spread-y: 0.65
+        spread-z: 0.6
+      - particle: "ELECTRIC_SPARK"
+        count: 20
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.12
+
+  crimson_spore_arrows:
+    permission: "fstpchat.arroweffect.crimson_spore_arrows"
+    trail:
+      - particle: "CRIMSON_SPORE"
+        count: 3
+        spread-x: 0.06
+        spread-y: 0.06
+        spread-z: 0.06
+      - particle: "DUST"
+        colors: ["#DC143C"]
+        dust-size: 1.15
+        count: 1
+    hit:
+      - particle: "CRIMSON_SPORE"
+        count: 45
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.05
+      - type: "sound"
+        sound: "BLOCK_FUNGUS_BREAK"
+        volume: 0.9
+        pitch: 0.9
+
+  sonic_arrows:
+    permission: "fstpchat.arroweffect.sonic_arrows"
+    trail:
+      - particle: "SCULK_SOUL"
+        count: 1
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+        speed: 0.01
+      - particle: "DUST"
+        colors: ["#00E5FF", "#1B4965"]
+        alternate-tick: true
+        dust-size: 1.25
+        count: 1
+    hit:
+      - particle: "SONIC_BOOM"
+        count: 1
+      - type: "dust-scatter"
+        colors: ["#00E5FF", "#1B4965"]
+        dust-size: 1.35
+        count: 24
+        spread-x: 0.55
+        spread-y: 0.55
+        spread-z: 0.55
+      - type: "sound"
+        sound: "ENTITY_WARDEN_SONIC_BOOM"
+        volume: 0.45
+        pitch: 1.5
+
+  # Seasonal Arrow Effects
+  foragers_arrows:
+    aliases: ["autumn_forager", "autumn_forager_arrows", "forager_arrows"]
+    permission: "fstpchat.arroweffect.foragers_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#D22D19", "#EB961E", "#874B1E", "#698C41"]
+        alternate-tick: true
+        dust-size: 1.25
+        count: 1
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+      - particle: "SPORE_BLOSSOM_AIR"
+        count: 1
+        every-ticks: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+      - particle: "COMPOSTER"
+        count: 1
+        every-ticks: 4
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+    hit:
+      - type: "dust-scatter"
+        colors: ["#D72819", "#F0A023", "#8C5023", "#699146", "#FAF0DC"]
+        dust-size: 1.3
+        count: 28
+        spread-x: 0.55
+        spread-y: 0.65
+        spread-z: 0.55
+      - particle: "SPORE_BLOSSOM_AIR"
+        count: 20
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.05
+      - particle: "FALLING_SPORE_BLOSSOM"
+        count: 12
+        spread-x: 0.3
+        spread-y: 0.3
+        spread-z: 0.3
+        speed: 0.05
+      - particle: "COMPOSTER"
+        count: 10
+        spread-x: 0.3
+        spread-y: 0.3
+        spread-z: 0.3
+        speed: 0.05
+      - type: "sound"
+        sound: "BLOCK_CHERRY_LEAVES_BREAK"
+        volume: 0.9
+        pitch: 0.9
+      - type: "sound"
+        sound: "BLOCK_FUNGUS_BREAK"
+        volume: 0.8
+        pitch: 1.2
+
+  pumpkin_arrows:
+    permission: "fstpchat.arroweffect.pumpkin_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#FF7518", "#321900"]
+        alternate-tick: true
+        dust-size: 1.2
+        count: 1
+      - particle: "FLAME"
+        count: 1
+        speed: 0.01
+    hit:
+      - type: "dust-scatter"
+        colors: ["#FF7518", "#321900"]
+        dust-size: 1.3
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.6
+        spread-z: 0.5
+      - particle: "FLAME"
+        count: 15
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.05
+      - particle: "SMOKE"
+        count: 10
+        spread-x: 0.3
+        spread-y: 0.3
+        spread-z: 0.3
+        speed: 0.03
+      - type: "sound"
+        sound: "BLOCK_PUMPKIN_CARVE"
+        volume: 0.8
+        pitch: 1.2
+
+  blizzard_arrows:
+    permission: "fstpchat.arroweffect.blizzard_arrows"
+    trail:
+      - particle: "SNOWFLAKE"
+        count: 2
+        spread-x: 0.08
+        spread-y: 0.08
+        spread-z: 0.08
+        speed: 0.02
+      - particle: "DUST"
+        colors: ["#A0EBFF", "#F0FCFF"]
+        alternate-tick: true
+        dust-size: 1.2
+        count: 1
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+    hit:
+      - particle: "SNOWFLAKE"
+        count: 40
+        spread-x: 0.6
+        spread-y: 0.6
+        spread-z: 0.6
+        speed: 0.12
+      - particle: "ITEM"
+        item-material: "SNOWBALL"
+        count: 20
+        spread-x: 0.45
+        spread-y: 0.45
+        spread-z: 0.45
+        speed: 0.1
+      - type: "dust-scatter"
+        colors: ["#78DCFF", "#FFFFFF"]
+        dust-size: 1.3
+        count: 20
+        spread-x: 0.6
+        spread-y: 0.7
+        spread-z: 0.6
+      - type: "sound"
+        sound: "BLOCK_POWDER_SNOW_BREAK"
+        volume: 1.0
+        pitch: 1.2
+
+  holly_arrows:
+    permission: "fstpchat.arroweffect.holly_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#C41E3A", "#167337", "#FFD700"]
+        alternate-tick: true
+        dust-size: 1.25
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+    hit:
+      - type: "dust-scatter"
+        colors: ["#C41E3A", "#167337", "#FFD700", "#FFFFFF"]
+        dust-size: 1.3
+        count: 30
+        spread-x: 0.55
+        spread-y: 0.65
+        spread-z: 0.55
+      - particle: "FIREWORK"
+        count: 12
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.05
+      - type: "sound"
+        sound: "BLOCK_NOTE_BLOCK_CHIME"
+        volume: 0.9
+        pitch: 1.4
+
+  sleigh_bell_arrows:
+    permission: "fstpchat.arroweffect.sleigh_bell_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#FFD700"]
+        dust-size: 1.15
+        count: 1
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+      - particle: "NOTE"
+        every-ticks: 3
+        count: 1
+      - particle: "SNOWFLAKE"
+        count: 1
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+        speed: 0.01
+    hit:
+      - particle: "NOTE"
+        count: 14
+      - particle: "SNOWFLAKE"
+        count: 20
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.08
+      - type: "dust-scatter"
+        colors: ["#FFD700", "#FF3B30"]
+        dust-size: 1.25
+        count: 16
+        spread-x: 0.5
+        spread-y: 0.6
+        spread-z: 0.5
+      - type: "sound"
+        sound: "BLOCK_NOTE_BLOCK_BELL"
+        volume: 1.0
+        pitch: 1.5
+
+  aurora_arrows:
+    permission: "fstpchat.arroweffect.aurora_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#00FFAA", "#00D2FF", "#7B68EE", "#B4FFF0"]
+        alternate-tick: true
+        dust-size: 1.2
+        count: 2
+        spread-x: 0.06
+        spread-y: 0.06
+        spread-z: 0.06
+      - particle: "END_ROD"
+        every-ticks: 2
+        count: 1
+        spread-x: 0.03
+        spread-y: 0.03
+        spread-z: 0.03
+        speed: 0.01
+    hit:
+      - type: "dust-scatter"
+        colors: ["#00FFAA", "#00D2FF", "#7B68EE", "#B4FFF0"]
+        dust-size: 1.35
+        count: 32
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+      - particle: "END_ROD"
+        count: 16
+        spread-x: 0.45
+        spread-y: 0.55
+        spread-z: 0.45
+        speed: 0.05
+      - type: "sound"
+        sound: "BLOCK_AMETHYST_BLOCK_CHIME"
+        volume: 1.0
+        pitch: 1.3
+
+  new_year_arrows:
+    permission: "fstpchat.arroweffect.new_year_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#FFD700", "#E6EBF5"]
+        alternate-tick: true
+        dust-size: 1.25
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+      - particle: "FIREWORK"
+        every-ticks: 2
+        count: 1
+        spread-x: 0.04
+        spread-y: 0.04
+        spread-z: 0.04
+        speed: 0.02
+    hit:
+      - type: "dust-scatter"
+        colors: ["#FFD700", "#FFFFFF", "#C0C0D2"]
+        dust-size: 1.35
+        count: 30
+        spread-x: 0.6
+        spread-y: 0.7
+        spread-z: 0.6
+      - particle: "FIREWORK"
+        count: 24
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.12
+      - type: "sound"
+        sound: "ENTITY_FIREWORK_ROCKET_BLAST"
+        volume: 1.0
+        pitch: 1.2
+
+  midnight_sparkler_arrows:
+    permission: "fstpchat.arroweffect.midnight_sparkler_arrows"
+    trail:
+      - particle: "DUST"
+        colors: ["#5B8CFF", "#FFD700"]
+        alternate-tick: true
+        dust-size: 1.2
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+      - particle: "END_ROD"
+        count: 1
+        spread-x: 0.03
+        spread-y: 0.03
+        spread-z: 0.03
+        speed: 0.01
+    hit:
+      - type: "dust-scatter"
+        colors: ["#5B8CFF", "#FFD700"]
+        dust-size: 1.3
+        count: 28
+        spread-x: 0.55
+        spread-y: 0.65
+        spread-z: 0.55
+      - particle: "END_ROD"
+        count: 18
+        spread-x: 0.45
+        spread-y: 0.5
+        spread-z: 0.45
+        speed: 0.06
+      - particle: "FIREWORK"
+        count: 14
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.08
+      - type: "sound"
+        sound: "BLOCK_NOTE_BLOCK_CHIME"
+        volume: 1.0
+        pitch: 1.6
+
+death-effects:
+  bloody_death:
+    permission: "fstpchat.deatheffect.bloody_death"
+    steps:
+      - particle: "DUST"
+        y-offset: 1.0
+        colors: ["#B40000"]
+        dust-size: 1.5
+        count: 40
+        spread-x: 0.4
+        spread-y: 0.6
+        spread-z: 0.4
+      - type: "sound"
+        sound: "ENTITY_PLAYER_HURT"
+        volume: 1.0
+        pitch: 0.8
+
+  candy_cane_remains:
+    permission: "fstpchat.deatheffect.candy_cane_remains"
+    steps:
+      - type: "dust-scatter"
+        y-offset: 1.0
+        colors: ["#FF0000", "#FFFFFF"]
+        dust-size: 1.3
+        count: 40
+        spread-x: 0.8
+        spread-y: 1.2
+        spread-z: 0.8
+      - type: "sound"
+        sound: "BLOCK_NOTE_BLOCK_CHIME"
+        volume: 1.0
+        pitch: 1.5
+
+  confetti_death:
+    permission: "fstpchat.deatheffect.confetti_death"
+    steps:
+      - type: "dust-scatter"
+        y-offset: 1.0
+        colors: ["random"]
+        dust-size: 1.2
+        count: 50
+        spread-x: 1.0
+        spread-y: 1.5
+        spread-z: 1.0
+      - type: "sound"
+        sound: "ENTITY_FIREWORK_ROCKET_BLAST"
+        volume: 1.0
+        pitch: 1.2
+
+  crystal_shatter:
+    permission: "fstpchat.deatheffect.crystal_shatter"
+    steps:
+      - type: "dust-scatter"
+        y-offset: 1.0
+        colors: ["#9D50BB", "#E0AAFF", "#FFFFFF"]
+        dust-size: 1.4
+        count: 45
+        spread-x: 0.8
+        spread-y: 1.3
+        spread-z: 0.8
+      - particle: "END_ROD"
+        y-offset: 1.0
+        count: 20
+        spread-x: 0.5
+        spread-y: 0.7
+        spread-z: 0.5
+        speed: 0.08
+      - type: "sound"
+        sound: "BLOCK_AMETHYST_BLOCK_BREAK"
+        volume: 1.0
+        pitch: 1.0
+      - type: "sound"
+        sound: "BLOCK_AMETHYST_BLOCK_CHIME"
+        volume: 1.0
+        pitch: 1.4
+
+  enchanted_death:
+    permission: "fstpchat.deatheffect.enchanted_death"
+    steps:
+      - particle: "ENCHANT"
+        y-offset: 1.0
+        count: 60
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 1.0
+      - type: "sound"
+        sound: "BLOCK_ENCHANTMENT_TABLE_USE"
+        volume: 1.0
+        pitch: 1.0
+
+  fall_of_the_frost_lord:
+    permission: "fstpchat.deatheffect.fall_of_the_frost_lord"
+    steps:
+      - particle: "SNOWFLAKE"
+        y-offset: 1.0
+        count: 40
+        spread-x: 0.7
+        spread-y: 0.9
+        spread-z: 0.7
+        speed: 0.1
+      - particle: "ITEM"
+        item-material: "SNOWBALL"
+        y-offset: 1.0
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.1
+      - type: "sound"
+        sound: "BLOCK_GLASS_BREAK"
+        volume: 1.0
+        pitch: 0.8
+
+  flame_death:
+    permission: "fstpchat.deatheffect.flame_death"
+    steps:
+      - particle: "LAVA"
+        y-offset: 1.0
+        count: 5
+      - particle: "FLAME"
+        y-offset: 1.0
+        count: 45
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.1
+      - type: "sound"
+        sound: "ENTITY_BLAZE_DEATH"
+        volume: 1.0
+        pitch: 1.0
+
+  last_love:
+    permission: "fstpchat.deatheffect.last_love"
+    steps:
+      - particle: "HEART"
+        y-offset: 1.0
+        count: 20
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.1
+      - type: "sound"
+        sound: "ENTITY_PLAYER_LEVELUP"
+        volume: 1.0
+        pitch: 1.8
+
+  lightning_death:
+    permission: "fstpchat.deatheffect.lightning_death"
+    steps:
+      - type: "lightning"
+      - particle: "ELECTRIC_SPARK"
+        y-offset: 1.0
+        count: 30
+        spread-x: 0.5
+        spread-y: 0.8
+        spread-z: 0.5
+        speed: 0.2
+
+  lava_death:
+    permission: "fstpchat.deatheffect.lava_death"
+    steps:
+      - particle: "LAVA"
+        y-offset: 1.0
+        count: 15
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+      - type: "sound"
+        sound: "BLOCK_LAVA_EXTINGUISH"
+        volume: 1.0
+        pitch: 1.0
+
+  magical_death:
+    permission: "fstpchat.deatheffect.magical_death"
+    steps:
+      - particle: "WITCH"
+        y-offset: 1.0
+        count: 45
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.1
+      - type: "sound"
+        sound: "ENTITY_EVOKER_CAST_SPELL"
+        volume: 1.0
+        pitch: 1.2
+
+  musical_death:
+    permission: "fstpchat.deatheffect.musical_death"
+    steps:
+      - particle: "NOTE"
+        y-offset: 1.0
+        count: 30
+      - type: "sound"
+        sound: "BLOCK_NOTE_BLOCK_BELL"
+        volume: 1.0
+        pitch: 1.2
+
+  shadow_death:
+    permission: "fstpchat.deatheffect.shadow_death"
+    steps:
+      - particle: "LARGE_SMOKE"
+        y-offset: 1.0
+        count: 30
+        spread-x: 0.5
+        spread-y: 0.7
+        spread-z: 0.5
+        speed: 0.05
+      - particle: "SQUID_INK"
+        y-offset: 1.0
+        count: 20
+        spread-x: 0.4
+        spread-y: 0.6
+        spread-z: 0.4
+        speed: 0.05
+      - type: "sound"
+        sound: "ENTITY_WITHER_SHOOT"
+        volume: 0.8
+        pitch: 0.5
+
+  soul_ascension:
+    permission: "fstpchat.deatheffect.soul_ascension"
+    steps:
+      - type: "spiral"
+        y-offset: 0.2
+        points: 36
+        angle-step-deg: 30.0
+        height-step: 0.07
+        radius-start: 0.65
+        radius-step: 0.0
+        particle: "SOUL_FIRE_FLAME"
+        extra-particle: "SCULK_SOUL"
+        extra-every: 3
+      - type: "sound"
+        sound: "PARTICLE_SOUL_ESCAPE"
+        volume: 1.2
+        pitch: 0.9
+
+  sparkly_death:
+    permission: "fstpchat.deatheffect.sparkly_death"
+    steps:
+      - particle: "FIREWORK"
+        y-offset: 1.0
+        count: 50
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.1
+      - type: "sound"
+        sound: "ENTITY_FIREWORK_ROCKET_TWINKLE"
+        volume: 1.0
+        pitch: 1.0
+
+  void_implosion:
+    permission: "fstpchat.deatheffect.void_implosion"
+    steps:
+      - particle: "REVERSE_PORTAL"
+        y-offset: 1.0
+        count: 55
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.2
+      - particle: "DRAGON_BREATH"
+        y-offset: 1.0
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.6
+        spread-z: 0.5
+        speed: 0.05
+      - type: "dust-scatter"
+        y-offset: 1.0
+        colors: ["#4B0082", "#14141E"]
+        dust-size: 1.4
+        count: 20
+        spread-x: 0.7
+        spread-y: 1.1
+        spread-z: 0.7
+      - type: "sound"
+        sound: "ENTITY_ENDERMAN_TELEPORT"
+        volume: 1.0
+        pitch: 0.6
+
+  wet_death:
+    permission: "fstpchat.deatheffect.wet_death"
+    steps:
+      - particle: "SPLASH"
+        y-offset: 1.0
+        count: 50
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.2
+      - type: "sound"
+        sound: "ENTITY_PLAYER_SPLASH_HIGH_SPEED"
+        volume: 1.0
+        pitch: 1.0
+
+  # New Generic Death Effects
+  dragon_roar:
+    permission: "fstpchat.deatheffect.dragon_roar"
+    steps:
+      - type: "ring"
+        y-offset: 0.5
+        points: 24
+        radius: 1.2
+        particle: "DRAGON_BREATH"
+        count: 2
+        speed: 0.04
+      - particle: "END_ROD"
+        y-offset: 1.2
+        count: 35
+        spread-x: 0.7
+        spread-y: 0.9
+        spread-z: 0.7
+        speed: 0.1
+      - type: "dust-scatter"
+        y-offset: 0.8
+        colors: ["#9D50BB", "#FF00FF"]
+        dust-size: 1.5
+        count: 30
+        spread-x: 0.9
+        spread-y: 1.2
+        spread-z: 0.9
+      - type: "sound"
+        sound: "ENTITY_ENDER_DRAGON_GROWL"
+        volume: 0.8
+        pitch: 1.1
+
+  meteor_strike:
+    permission: "fstpchat.deatheffect.meteor_strike"
+    steps:
+      - type: "meteor"
+        height: 8.0
+        points: 24
+        particle: "FLAME"
+        count: 3
+        spread-x: 0.15
+        spread-y: 0.15
+        spread-z: 0.15
+        speed: 0.02
+      - particle: "LARGE_SMOKE"
+        y-offset: 0.6
+        count: 35
+        spread-x: 0.8
+        spread-y: 0.8
+        spread-z: 0.8
+        speed: 0.08
+      - particle: "LAVA"
+        y-offset: 0.5
+        count: 20
+        spread-x: 0.7
+        spread-y: 0.6
+        spread-z: 0.7
+      - type: "sound"
+        sound: "ENTITY_GENERIC_EXPLODE"
+        volume: 1.0
+        pitch: 0.9
+
+  sculk_bloom:
+    permission: "fstpchat.deatheffect.sculk_bloom"
+    steps:
+      - type: "ring"
+        y-offset: 0.3
+        points: 20
+        radius: 1.1
+        particle: "SCULK_CHARGE_POP"
+        count: 2
+      - particle: "SCULK_SOUL"
+        y-offset: 1.0
+        count: 25
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.06
+      - type: "dust-scatter"
+        y-offset: 0.6
+        colors: ["#008B8B", "#00E5FF"]
+        dust-size: 1.4
+        count: 30
+        spread-x: 0.8
+        spread-y: 1.1
+        spread-z: 0.8
+      - type: "sound"
+        sound: "BLOCK_SCULK_SHRIEKER_SHRIEK"
+        volume: 0.7
+        pitch: 1.2
+
+  totem_pop:
+    permission: "fstpchat.deatheffect.totem_pop"
+    steps:
+      - particle: "TOTEM_OF_UNDYING"
+        y-offset: 1.1
+        count: 75
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.25
+      - type: "sound"
+        sound: "ITEM_TOTEM_USE"
+        volume: 0.8
+        pitch: 1.1
+
+  sonic_boom:
+    permission: "fstpchat.deatheffect.sonic_boom"
+    steps:
+      - particle: "SONIC_BOOM"
+        y-offset: 1.0
+        count: 1
+      - type: "ring"
+        y-offset: 1.0
+        points: 24
+        radius: 1.3
+        particle: "DUST"
+        colors: ["#00FFFF", "#0B4F6C"]
+        dust-size: 1.4
+      - type: "sound"
+        sound: "ENTITY_WARDEN_SONIC_BOOM"
+        volume: 0.7
+        pitch: 1.3
+
+  cherry_scatter:
+    permission: "fstpchat.deatheffect.cherry_scatter"
+    steps:
+      - particle: "CHERRY_LEAVES"
+        y-offset: 1.2
+        count: 60
+        spread-x: 0.8
+        spread-y: 0.9
+        spread-z: 0.8
+        speed: 0.06
+      - type: "dust-scatter"
+        y-offset: 0.8
+        colors: ["#FFB7C5", "#FF69B4", "#FFFFFF"]
+        dust-size: 1.3
+        count: 30
+        spread-x: 0.7
+        spread-y: 1.2
+        spread-z: 0.7
+      - type: "sound"
+        sound: "BLOCK_CHERRY_LEAVES_BREAK"
+        volume: 1.0
+        pitch: 1.0
+
+  golden_shower:
+    permission: "fstpchat.deatheffect.golden_shower"
+    steps:
+      - particle: "ITEM"
+        item-material: "GOLD_NUGGET"
+        y-offset: 1.2
+        count: 35
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.16
+      - type: "dust-scatter"
+        y-offset: 0.9
+        colors: ["#FFD700", "#FFF3B0", "#FFA500"]
+        dust-size: 1.4
+        count: 30
+        spread-x: 0.7
+        spread-y: 1.2
+        spread-z: 0.7
+      - type: "sound"
+        sound: "ENTITY_PLAYER_LEVELUP"
+        volume: 0.9
+        pitch: 1.4
+
+  emerald_jackpot:
+    permission: "fstpchat.deatheffect.emerald_jackpot"
+    steps:
+      - particle: "ITEM"
+        item-material: "EMERALD"
+        y-offset: 1.2
+        count: 30
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.16
+      - particle: "HAPPY_VILLAGER"
+        y-offset: 1.0
+        count: 35
+        spread-x: 0.7
+        spread-y: 0.8
+        spread-z: 0.7
+      - type: "sound"
+        sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+        volume: 1.0
+        pitch: 1.2
+
+  frostbite_nova:
+    permission: "fstpchat.deatheffect.frostbite_nova"
+    steps:
+      - type: "ring"
+        y-offset: 0.4
+        points: 24
+        radius: 1.2
+        particle: "DUST"
+        colors: ["#00FFFF", "#0055FF"]
+        dust-size: 1.4
+      - particle: "SNOWFLAKE"
+        y-offset: 1.1
+        count: 45
+        spread-x: 0.7
+        spread-y: 0.9
+        spread-z: 0.7
+        speed: 0.12
+      - type: "sound"
+        sound: "BLOCK_GLASS_BREAK"
+        volume: 1.0
+        pitch: 1.2
+
+  nether_portal:
+    permission: "fstpchat.deatheffect.nether_portal"
+    steps:
+      - type: "spiral"
+        y-offset: 0.2
+        points: 36
+        angle-step-deg: 30.0
+        height-step: 0.06
+        radius-start: 0.7
+        particle: "PORTAL"
+        extra-particle: "REVERSE_PORTAL"
+        extra-every: 2
+      - type: "dust-scatter"
+        y-offset: 0.8
+        colors: ["#8A2BE2", "#4B0082"]
+        dust-size: 1.35
+        count: 25
+        spread-x: 0.6
+        spread-y: 1.1
+        spread-z: 0.6
+      - type: "sound"
+        sound: "BLOCK_PORTAL_TRAVEL"
+        volume: 0.5
+        pitch: 1.3
+
+  # Seasonal Death Effects
+  foragers_death:
+    aliases: ["autumn_forager", "autumn_forager_death", "forager_death"]
+    permission: "fstpchat.deatheffect.foragers_death"
+    steps:
+      - type: "dust-scatter"
+        y-offset: 1.0
+        colors: ["#CD2D19", "#EB8C14", "#D7AF28", "#82461E", "#698C41", "#F5EBD7"]
+        dust-size: 1.35
+        count: 45
+        spread-x: 0.9
+        spread-y: 1.4
+        spread-z: 0.9
+      - particle: "SPORE_BLOSSOM_AIR"
+        y-offset: 1.0
+        count: 35
+        spread-x: 0.7
+        spread-y: 0.9
+        spread-z: 0.7
+        speed: 0.05
+      - particle: "FALLING_SPORE_BLOSSOM"
+        y-offset: 1.0
+        count: 25
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.05
+      - particle: "COMPOSTER"
+        y-offset: 1.0
+        count: 20
+        spread-x: 0.5
+        spread-y: 0.7
+        spread-z: 0.5
+        speed: 0.05
+      - particle: "CHERRY_LEAVES"
+        y-offset: 1.0
+        count: 15
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.05
+      - type: "ring"
+        y-offset: 0.2
+        points: 6
+        radius: 0.8
+        particle: "DUST"
+        colors: ["#D72319", "#F5EBD7"]
+        dust-size: 1.2
+      - type: "sound"
+        sound: "BLOCK_CHERRY_LEAVES_BREAK"
+        volume: 1.0
+        pitch: 0.85
+      - type: "sound"
+        sound: "BLOCK_FUNGUS_BREAK"
+        volume: 1.0
+        pitch: 1.1
+
+  pumpkin_death:
+    permission: "fstpchat.deatheffect.pumpkin_death"
+    steps:
+      - type: "dust-scatter"
+        y-offset: 1.0
+        colors: ["#FF7518", "#281400"]
+        dust-size: 1.4
+        count: 40
+        spread-x: 0.8
+        spread-y: 1.2
+        spread-z: 0.8
+      - particle: "FLAME"
+        y-offset: 1.0
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.7
+        spread-z: 0.5
+        speed: 0.05
+      - particle: "SMOKE"
+        y-offset: 1.0
+        count: 20
+        spread-x: 0.5
+        spread-y: 0.7
+        spread-z: 0.5
+        speed: 0.05
+      - type: "sound"
+        sound: "BLOCK_PUMPKIN_CARVE"
+        volume: 1.0
+        pitch: 0.8
+      - type: "sound"
+        sound: "ENTITY_GHAST_WARN"
+        volume: 0.8
+        pitch: 0.7
+
+  blizzard_vortex:
+    permission: "fstpchat.deatheffect.blizzard_vortex"
+    steps:
+      - type: "spiral"
+        y-offset: 0.2
+        points: 36
+        angle-step-deg: 30.0
+        height-step: 0.06
+        radius-start: 0.4
+        radius-step: 0.025
+        particle: "DUST"
+        colors: ["#82E1FF", "#F5FCFF"]
+        dust-size: 1.35
+        extra-particle: "SNOWFLAKE"
+        extra-every: 2
+      - particle: "ITEM"
+        item-material: "SNOWBALL"
+        y-offset: 1.2
+        count: 30
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.15
+      - type: "sound"
+        sound: "BLOCK_POWDER_SNOW_BREAK"
+        volume: 1.0
+        pitch: 0.9
+
+  santas_gift_burst:
+    permission: "fstpchat.deatheffect.santas_gift_burst"
+    steps:
+      - type: "dust-scatter"
+        y-offset: 1.0
+        colors: ["#DC192D", "#19873C", "#FFD700", "#FFFFFF"]
+        dust-size: 1.4
+        count: 50
+        spread-x: 0.9
+        spread-y: 1.4
+        spread-z: 0.9
+      - particle: "FIREWORK"
+        y-offset: 1.0
+        count: 30
+        spread-x: 0.6
+        spread-y: 0.8
+        spread-z: 0.6
+        speed: 0.12
+      - particle: "SNOWFLAKE"
+        y-offset: 1.0
+        count: 25
+        spread-x: 0.7
+        spread-y: 0.8
+        spread-z: 0.7
+        speed: 0.08
+      - type: "sound"
+        sound: "ENTITY_FIREWORK_ROCKET_TWINKLE"
+        volume: 1.0
+        pitch: 1.1
+
+  aurora_farewell:
+    permission: "fstpchat.deatheffect.aurora_farewell"
+    steps:
+      - type: "spiral"
+        y-offset: 0.2
+        points: 48
+        angle-step-deg: 22.5
+        height-step: 0.055
+        radius-start: 0.75
+        particle: "DUST"
+        colors: ["#00FFAA", "#00D2FF", "#7B68EE", "#B4FFF0"]
+        dust-size: 1.4
+        extra-particle: "END_ROD"
+        extra-every: 3
+      - type: "sound"
+        sound: "BLOCK_AMETHYST_BLOCK_CHIME"
+        volume: 1.0
+        pitch: 1.2
+
+  snowman_collapse:
+    permission: "fstpchat.deatheffect.snowman_collapse"
+    steps:
+      - particle: "ITEM"
+        item-material: "SNOWBALL"
+        y-offset: 0.9
+        count: 45
+        spread-x: 0.6
+        spread-y: 0.7
+        spread-z: 0.6
+        speed: 0.14
+      - particle: "SNOWFLAKE"
+        y-offset: 0.9
+        count: 35
+        spread-x: 0.7
+        spread-y: 0.8
+        spread-z: 0.7
+        speed: 0.08
+      - type: "dust-scatter"
+        y-offset: 0.7
+        colors: ["#FF8214", "#232323"]
+        dust-size: 1.3
+        count: 16
+        spread-x: 0.5
+        spread-y: 0.8
+        spread-z: 0.5
+      - type: "sound"
+        sound: "ENTITY_SNOW_GOLEM_DEATH"
+        volume: 1.0
+        pitch: 1.0
+
+  new_year_countdown:
+    permission: "fstpchat.deatheffect.new_year_countdown"
+    steps:
+      - type: "spiral"
+        y-offset: 0.2
+        points: 42
+        angle-step-deg: 25.7
+        height-step: 0.055
+        radius-start: 0.5
+        radius-step: 0.015
+        particle: "DUST"
+        colors: ["#FFD700", "#FFFFFF", "#C0C0D2"]
+        dust-size: 1.4
+      - particle: "FIREWORK"
+        y-offset: 1.2
+        count: 40
+        spread-x: 0.7
+        spread-y: 0.9
+        spread-z: 0.7
+        speed: 0.15
+      - type: "sound"
+        sound: "ENTITY_FIREWORK_ROCKET_BLAST"
+        volume: 1.0
+        pitch: 1.1
+
+  champagne_explosion:
+    permission: "fstpchat.deatheffect.champagne_explosion"
+    steps:
+      - type: "dust-scatter"
+        y-offset: 1.0
+        colors: ["#FFF3B0", "#DAA520", "#FFFFF0"]
+        dust-size: 1.35
+        count: 48
+        spread-x: 0.7
+        spread-y: 1.5
+        spread-z: 0.7
+      - particle: "FIREWORK"
+        y-offset: 1.0
+        count: 25
+        spread-x: 0.5
+        spread-y: 0.8
+        spread-z: 0.5
+        speed: 0.12
+      - particle: "END_ROD"
+        y-offset: 1.0
+        count: 20
+        spread-x: 0.4
+        spread-y: 0.8
+        spread-z: 0.4
+        speed: 0.08
+      - type: "sound"
+        sound: "ENTITY_FIREWORK_ROCKET_TWINKLE"
+        volume: 1.0
+        pitch: 1.3
+
+particle-effects:
+  angel_wings:
+    permission: "fstpchat.particle.angel_wings"
+    layers:
+      - pattern: "pixel-grid"
+        anchor: "back"
+        spacing: 0.15
+        height-offset: 0.7
+        distance-behind: 0.35
+        palette:
+          1: "#FFFFFF"
+        rows:
+          - "0 1 1 1 1 0 0 0 0 0 0 0 1 1 1 1 0"
+          - "0 0 1 1 1 1 1 0 0 0 1 1 1 1 1 0 0"
+          - "0 0 0 1 1 1 1 1 1 1 1 1 1 1 0 0 0"
+          - "0 0 0 0 1 1 1 1 1 1 1 1 1 0 0 0 0"
+          - "0 0 0 0 1 1 1 1 0 1 1 1 1 0 0 0 0"
+          - "0 0 0 0 0 1 1 1 0 1 1 1 0 0 0 0 0"
+          - "0 0 0 0 0 1 1 0 0 0 1 1 0 0 0 0 0"
+          - "0 0 0 0 1 1 0 0 0 0 0 1 1 0 0 0 0"
+
+  rainbow_wings:
+    permission: "fstpchat.particle.rainbow_wings"
+    layers:
+      - pattern: "pixel-grid"
+        anchor: "back"
+        spacing: 0.15
+        height-offset: 0.7
+        distance-behind: 0.35
+        palette:
+          1: "hue:10"
+        rows:
+          - "0 1 1 1 1 0 0 0 0 0 0 0 1 1 1 1 0"
+          - "0 0 1 1 1 1 1 0 0 0 1 1 1 1 1 0 0"
+          - "0 0 0 1 1 1 1 1 1 1 1 1 1 1 0 0 0"
+          - "0 0 0 0 1 1 1 1 1 1 1 1 1 0 0 0 0"
+          - "0 0 0 0 1 1 1 1 0 1 1 1 1 0 0 0 0"
+          - "0 0 0 0 0 1 1 1 0 1 1 1 0 0 0 0 0"
+
+  vampire_wings:
+    permission: "fstpchat.particle.vampire_wings"
+    layers:
+      - pattern: "pixel-grid"
+        anchor: "back"
+        spacing: 0.15
+        height-offset: 0.7
+        distance-behind: 0.35
+        palette:
+          1: "#960000"
+        rows:
+          - "1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 1 1"
+          - "1 1 1 1 1 0 0 0 0 0 0 0 1 1 1 1 1"
+          - "0 1 1 1 1 1 1 0 0 0 1 1 1 1 1 1 0"
+          - "0 0 1 1 1 1 1 1 0 1 1 1 1 1 1 0 0"
+          - "0 0 0 1 1 0 1 1 0 1 1 0 1 1 0 0 0"
+          - "0 0 0 0 1 0 0 1 0 1 0 0 1 0 0 0 0"
+
+  phoenix_wings:
+    permission: "fstpchat.particle.phoenix_wings"
+    layers:
+      - pattern: "pixel-grid"
+        anchor: "back"
+        spacing: 0.15
+        height-offset: 0.7
+        distance-behind: 0.35
+        palette:
+          1: "#FF4500"
+          2: "#FF8C00"
+          3: "#FFD700"
+        rows:
+          - "0 1 1 2 2 0 0 0 0 0 0 0 2 2 1 1 0"
+          - "0 0 1 2 2 3 3 0 0 0 3 3 2 2 1 0 0"
+          - "0 0 0 1 2 3 3 3 3 3 3 3 2 1 0 0 0"
+          - "0 0 0 0 1 2 2 3 3 3 2 2 1 0 0 0 0"
+          - "0 0 0 0 1 1 2 2 0 2 2 1 1 0 0 0 0"
+          - "0 0 0 0 0 1 1 2 0 2 1 1 0 0 0 0 0"
+          - "0 0 0 0 1 1 0 0 0 0 0 1 1 0 0 0 0"
+      - pattern: "scatter"
+        every-ticks: 2
+        particle: "FLAME"
+        height-offset: 1.3
+        count: 2
+        spread-x: 0.45
+        spread-y: 0.35
+        spread-z: 0.45
+        speed: 0.02
+
+  frost_wings:
+    permission: "fstpchat.particle.frost_wings"
+    layers:
+      - pattern: "pixel-grid"
+        anchor: "back"
+        spacing: 0.15
+        height-offset: 0.7
+        distance-behind: 0.35
+        palette:
+          1: "#00E5FF"
+          2: "#87CEEB"
+          3: "#FFFFFF"
+        rows:
+          - "0 1 1 2 3 0 0 0 0 0 0 0 3 2 1 1 0"
+          - "0 0 1 2 2 3 3 0 0 0 3 3 2 2 1 0 0"
+          - "0 0 0 1 2 2 3 3 3 3 3 2 2 1 0 0 0"
+          - "0 0 0 0 1 2 2 2 2 2 2 2 1 0 0 0 0"
+          - "0 0 0 0 1 1 2 3 0 3 2 1 1 0 0 0 0"
+          - "0 0 0 0 0 1 2 2 0 2 2 1 0 0 0 0 0"
+          - "0 0 0 0 1 1 0 0 0 0 0 1 1 0 0 0 0"
+      - pattern: "scatter"
+        every-ticks: 2
+        particle: "SNOWFLAKE"
+        height-offset: 1.3
+        count: 2
+        spread-x: 0.45
+        spread-y: 0.35
+        spread-z: 0.45
+        speed: 0.01
+
+  aura_of_flame:
+    permission: "fstpchat.particle.aura_of_flame"
+    layers:
+      - pattern: "orbit"
+        particle: "FLAME"
+        points: 2
+        radius: 0.8
+        height-offset: 0.3
+        height-wave-amplitude: 0.2
+        height-wave-speed: 0.1
+        angle-speed: 15.0
+        count: 0
+
+  big_heart:
+    permission: "fstpchat.particle.big_heart"
+    layers:
+      - pattern: "heart"
+        particle: "DUST"
+        colors: ["#FF69B4"]
+        dust-size: 1.0
+        height-offset: 2.2
+        scale: 0.05
+        angle-speed: 10.0
+
+  black_hole:
+    permission: "fstpchat.particle.black_hole"
+    layers:
+      - pattern: "orbit"
+        particle: "SQUID_INK"
+        points: 4
+        radius: 0.9
+        height-offset: 1.2
+        angle-speed: 20.0
+        speed: 0.02
+      - pattern: "orbit"
+        particle: "DRAGON_BREATH"
+        points: 4
+        radius: 0.5
+        height-offset: 1.4
+        angle-speed: -20.0
+        speed: 0.01
+
+  blood_helix:
+    permission: "fstpchat.particle.blood_helix"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#FF0000"]
+        dust-size: 1.0
+        layers-count: 14
+        points: 1
+        radius: 1.0
+        radius-step: -0.05
+        height-offset: 0.0
+        height-step: 0.15
+        angle-speed: 10.0
+        layer-angle-step: 25.714
+
+  bunny:
+    permission: "fstpchat.particle.bunny"
+    layers:
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["#FFFFFF"]
+        dust-size: 1.2
+        height-offset: 2.3
+        count: 2
+        spread-x: 0.1
+        spread-y: 0.1
+        spread-z: 0.1
+      - pattern: "scatter"
+        particle: "HEART"
+        height-offset: 2.6
+        count: 1
+
+  christmas_tree:
+    permission: "fstpchat.particle.christmas_tree"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#00FF00"]
+        dust-size: 1.2
+        layers-count: 6
+        radius: 1.2
+        radius-step: -0.2
+        height-offset: 0.0
+        height-step: 0.4
+        angle-speed: 8.0
+        layer-angle-step: 30.0
+      - pattern: "orbit"
+        every-ticks: 2
+        particle: "DUST"
+        colors: ["#FF0000"]
+        dust-size: 1.2
+        layers-count: 3
+        radius: 1.0
+        radius-step: -0.25
+        height-offset: 0.3
+        height-step: 0.65
+        angle-speed: -8.0
+        layer-angle-step: 45.0
+
+  colorful_trail:
+    permission: "fstpchat.particle.colorful_trail"
+    layers:
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["hue:15"]
+        dust-size: 1.2
+        height-offset: 0.1
+        count: 2
+        spread-x: 0.2
+        spread-y: 0.1
+        spread-z: 0.2
+
+  confetti:
+    permission: "fstpchat.particle.confetti"
+    layers:
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["random"]
+        dust-size: 1.0
+        height-offset: 2.0
+        count: 3
+        spread-x: 0.4
+        spread-y: 0.2
+        spread-z: 0.4
+
+  crushed_candy_cane:
+    permission: "fstpchat.particle.crushed_candy_cane"
+    layers:
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["#FF0000", "#FFFFFF"]
+        dust-size: 1.2
+        height-offset: 0.1
+        count: 2
+        spread-x: 0.3
+        spread-y: 0.1
+        spread-z: 0.3
+
+  demon_twist:
+    permission: "fstpchat.particle.demon_twist"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#000000"]
+        dust-size: 1.2
+        radius: 0.8
+        height-offset: 0.0
+        y-rise-speed: 0.05
+        y-cycle: 2.0
+        angle-speed: 15.0
+      - pattern: "orbit"
+        particle: "FLAME"
+        radius: 0.8
+        height-offset: 0.0
+        y-rise-speed: 0.05
+        y-cycle: 2.0
+        angle-speed: 15.0
+        layer-angle-step: 180.0
+        count: 0
+
+  emerald_twirl:
+    permission: "fstpchat.particle.emerald_twirl"
+    layers:
+      - pattern: "orbit"
+        particle: "HAPPY_VILLAGER"
+        radius: 0.8
+        height-offset: 0.0
+        y-rise-speed: 0.1
+        y-cycle: 2.0
+        angle-speed: 20.0
+
+  enchanted:
+    permission: "fstpchat.particle.enchanted"
+    layers:
+      - pattern: "scatter"
+        particle: "ENCHANT"
+        height-offset: 1.0
+        count: 5
+        spread-x: 0.5
+        spread-y: 0.5
+        spread-z: 0.5
+        speed: 0.5
+
+  flame_fairy:
+    permission: "fstpchat.particle.flame_fairy"
+    layers:
+      - pattern: "orbit"
+        particle: "FLAME"
+        radius: 1.2
+        height-offset: 1.5
+        height-wave-amplitude: 0.4
+        height-wave-speed: 0.2
+        angle-speed: 12.0
+        count: 2
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.01
+
+  flame_of_magic:
+    permission: "fstpchat.particle.flame_of_magic"
+    layers:
+      - pattern: "scatter"
+        particle: "SOUL_FIRE_FLAME"
+        height-offset: 0.2
+        count: 2
+        spread-x: 0.3
+        spread-y: 0.1
+        spread-z: 0.3
+        speed: 0.02
+      - pattern: "scatter"
+        particle: "WITCH"
+        height-offset: 0.2
+        count: 1
+        spread-x: 0.2
+        spread-y: 0.1
+        spread-z: 0.2
+        speed: 0.02
+
+  flame_of_the_demons:
+    permission: "fstpchat.particle.flame_of_the_demons"
+    layers:
+      - pattern: "scatter"
+        particle: "FLAME"
+        height-offset: 0.2
+        count: 3
+        spread-x: 0.3
+        spread-y: 0.1
+        spread-z: 0.3
+        speed: 0.02
+      - pattern: "scatter"
+        particle: "LARGE_SMOKE"
+        height-offset: 0.2
+        count: 1
+        spread-x: 0.2
+        spread-y: 0.1
+        spread-z: 0.2
+        speed: 0.01
+
+  flame_rings:
+    permission: "fstpchat.particle.flame_rings"
+    layers:
+      - pattern: "orbit"
+        particle: "FLAME"
+        points: 3
+        radius: 1.0
+        height-offset: 1.0
+        vertical-circle: true
+        angle-speed: 15.0
+        count: 0
+
+  frost_lord:
+    permission: "fstpchat.particle.frost_lord"
+    layers:
+      - pattern: "scatter"
+        particle: "SNOWFLAKE"
+        height-offset: 0.1
+        count: 3
+        spread-x: 0.4
+        spread-y: 0.1
+        spread-z: 0.4
+        speed: 0.02
+      - pattern: "scatter"
+        particle: "ITEM"
+        item-material: "SNOWBALL"
+        height-offset: 0.1
+        count: 1
+        spread-x: 0.2
+        spread-y: 0.1
+        spread-z: 0.2
+        speed: 0.01
+
+  in_love:
+    permission: "fstpchat.particle.in_love"
+    layers:
+      - pattern: "scatter"
+        particle: "HEART"
+        height-offset: 2.2
+        count: 1
+        spread-x: 0.3
+        spread-y: 0.1
+        spread-z: 0.3
+
+  jack_o_lantern:
+    permission: "fstpchat.particle.jack_o_lantern"
+    layers:
+      - pattern: "pixel-grid"
+        anchor: "head"
+        spacing: 0.075
+        height-offset: 2.3
+        curve-depth: 0.07
+        bob-amplitude: 0.08
+        bob-speed: 0.15
+        sway-amplitude: 0.12
+        sway-speed: 0.1
+        dust-size: 0.88
+        palette:
+          1: "#FF7800"
+          2: "#C84600"
+          3: "#2D8C23"
+          4: "#50BE32"
+          5: "#FFE619"
+          6: "#FFAF0A"
+        rows:
+          - "0 0 0 0 4 3 0 0 0 0 0"
+          - "0 0 2 1 1 3 1 1 2 0 0"
+          - "0 2 1 5 1 2 1 5 1 2 0"
+          - "2 1 5 5 1 5 1 5 5 1 2"
+          - "2 1 1 1 1 2 1 1 1 1 2"
+          - "2 1 6 1 1 1 1 1 6 1 2"
+          - "2 6 6 1 6 6 6 1 6 6 2"
+          - "0 2 6 6 1 6 1 6 6 2 0"
+          - "0 0 2 1 1 2 1 1 2 0 0"
+        accents:
+          - x: 0.0
+            y: -0.15
+            z: 0.02
+            particle: "FLAME"
+            count: 1
+            spread-x: 0.02
+            spread-y: 0.02
+            spread-z: 0.02
+            speed: 0.005
+          - x: -0.035
+            y: 0.35
+            z: 0.04
+            particle: "FLAME"
+            count: 1
+            every-ticks: 3
+            spread-x: 0.02
+            spread-y: 0.04
+            spread-z: 0.02
+            speed: 0.01
+          - x: -0.035
+            y: 0.35
+            z: 0.04
+            particle: "SMOKE"
+            count: 1
+            every-ticks: 6
+            spread-x: 0.02
+            spread-y: 0.03
+            spread-z: 0.02
+            speed: 0.005
+
+  legendary_aura:
+    permission: "fstpchat.particle.legendary_aura"
+    layers:
+      - pattern: "orbit"
+        particle: "END_ROD"
+        radius: 0.9
+        height-offset: 0.3
+        angle-speed: 20.0
+        spread-y: 0.05
+        speed: 0.01
+      - pattern: "scatter"
+        particle: "TOTEM_OF_UNDYING"
+        height-offset: 1.0
+        count: 2
+        spread-x: 0.3
+        spread-y: 0.5
+        spread-z: 0.3
+        speed: 0.1
+
+  music:
+    permission: "fstpchat.particle.music"
+    layers:
+      - pattern: "scatter"
+        particle: "NOTE"
+        height-offset: 2.1
+        count: 1
+
+  party_time:
+    permission: "fstpchat.particle.party_time"
+    layers:
+      - pattern: "scatter"
+        particle: "FIREWORK"
+        height-offset: 2.2
+        count: 2
+        spread-x: 0.3
+        spread-y: 0.1
+        spread-z: 0.3
+        speed: 0.02
+      - pattern: "scatter"
+        particle: "NOTE"
+        height-offset: 2.2
+        count: 1
+
+  protective_shield:
+    permission: "fstpchat.particle.protective_shield"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#00C8FF"]
+        dust-size: 1.2
+        points: 4
+        radius: 1.0
+        height-offset: 1.0
+        height-wave-amplitude: 0.4
+        height-wave-speed: 0.1
+        angle-speed: 10.0
+
+  rain_cloud:
+    permission: "fstpchat.particle.rain_cloud"
+    layers:
+      - pattern: "scatter"
+        particle: "CLOUD"
+        height-offset: 2.6
+        count: 4
+        spread-x: 0.4
+        spread-y: 0.1
+        spread-z: 0.4
+      - pattern: "scatter"
+        particle: "DRIPPING_WATER"
+        height-offset: 2.5
+        ring-radius: 0.3
+        count: 2
+
+  santa:
+    permission: "fstpchat.particle.santa"
+    layers:
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["#FF0000"]
+        dust-size: 1.2
+        height-offset: 2.3
+        count: 2
+        spread-x: 0.2
+        spread-y: 0.1
+        spread-z: 0.2
+      - pattern: "scatter"
+        particle: "SNOWFLAKE"
+        height-offset: 2.3
+        count: 1
+        spread-x: 0.2
+        spread-y: 0.1
+        spread-z: 0.2
+        speed: 0.01
+
+  shadow_walk:
+    permission: "fstpchat.particle.shadow_walk"
+    layers:
+      - pattern: "scatter"
+        particle: "SMOKE"
+        height-offset: 0.1
+        count: 3
+        spread-x: 0.3
+        spread-y: 0.05
+        spread-z: 0.3
+        speed: 0.01
+      - pattern: "scatter"
+        particle: "SQUID_INK"
+        height-offset: 0.1
+        count: 1
+        spread-x: 0.2
+        spread-y: 0.05
+        spread-z: 0.2
+
+  skull:
+    permission: "fstpchat.particle.skull"
+    layers:
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["#DCDCDC"]
+        dust-size: 1.2
+        height-offset: 2.3
+        count: 2
+        spread-x: 0.15
+        spread-y: 0.15
+        spread-z: 0.15
+      - pattern: "scatter"
+        particle: "SMOKE"
+        height-offset: 2.3
+        count: 1
+        spread-x: 0.05
+        spread-y: 0.05
+        spread-z: 0.05
+        speed: 0.01
+
+  snow_cloud:
+    permission: "fstpchat.particle.snow_cloud"
+    layers:
+      - pattern: "scatter"
+        particle: "CLOUD"
+        height-offset: 2.6
+        count: 4
+        spread-x: 0.4
+        spread-y: 0.1
+        spread-z: 0.4
+      - pattern: "scatter"
+        particle: "SNOWFLAKE"
+        height-offset: 2.5
+        ring-radius: 0.3
+        count: 2
+        speed: 0.01
+
+  snowflake:
+    permission: "fstpchat.particle.snowflake"
+    layers:
+      - pattern: "orbit"
+        particle: "SNOWFLAKE"
+        points: 6
+        radius: 0.9
+        height-offset: 1.2
+        angle-speed: 8.0
+        speed: 0.01
+
+  star:
+    permission: "fstpchat.particle.star"
+    layers:
+      - pattern: "scatter"
+        particle: "FIREWORK"
+        height-offset: 2.3
+        count: 1
+        spread-x: 0.1
+        spread-y: 0.1
+        spread-z: 0.1
+        speed: 0.01
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["#FFFF00"]
+        dust-size: 1.2
+        height-offset: 2.3
+        count: 2
+        spread-x: 0.15
+        spread-y: 0.15
+        spread-z: 0.15
+
+  tornado:
+    permission: "fstpchat.particle.tornado"
+    layers:
+      - pattern: "orbit"
+        particle: "CLOUD"
+        layers-count: 6
+        radius: 0.2
+        radius-step: 0.2
+        height-offset: 0.0
+        height-step: 0.4
+        angle-speed: 20.0
+        layer-angle-step: 40.0
+        speed: 0.01
+
+  umbrella:
+    permission: "fstpchat.particle.umbrella"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#FF0000", "#FFFF00"]
+        dust-size: 1.2
+        points: 8
+        radius: 0.7
+        height-offset: 2.4
+        angle-speed: 0.0
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["#000000"]
+        dust-size: 1.0
+        height-offset: 2.6
+        count: 1
+
+  yin_and_yang:
+    permission: "fstpchat.particle.yin_and_yang"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#FFFFFF", "#000000"]
+        dust-size: 1.3
+        points: 2
+        radius: 0.8
+        height-offset: 0.2
+        angle-speed: 15.0
+
+  autumn_forager:
+    aliases: ["cottagecore", "forager"]
+    permission: "fstpchat.particle.autumn_forager"
+    layers:
+      - pattern: "pixel-grid"
+        anchor: "head"
+        spacing: 0.065
+        height-offset: 2.3
+        curve-depth: 0.06
+        bob-amplitude: 0.07
+        bob-speed: 0.12
+        sway-amplitude: 0.12
+        sway-speed: 0.08
+        dust-size: 0.85
+        palette:
+          1: "#D72819"
+          2: "#FFFAF0"
+          3: "#E6D2B4"
+          4: "#F5EBD7"
+          5: "#739650"
+          6: "#5A3219"
+          7: "#824B23"
+          8: "#C3873C"
+          9: "#6E3C19"
+        rows:
+          - "0 0 1 1 1 0 0 0 0 0 0 0"
+          - "0 1 2 1 1 1 0 0 0 6 0 0"
+          - "1 1 1 1 2 1 1 0 7 7 7 0"
+          - "1 2 1 1 1 1 2 7 7 7 7 7"
+          - "0 3 3 4 4 3 3 0 8 8 8 0"
+          - "0 0 0 4 4 0 0 0 8 8 8 0"
+          - "0 0 0 4 4 0 0 0 0 8 0 0"
+          - "0 0 5 4 4 5 0 0 0 9 0 0"
+          - "0 5 5 5 5 5 5 5 5 5 5 0"
+        accents:
+          - x: -0.08
+            y: 0.35
+            z: 0.0
+            particle: "SPORE_BLOSSOM_AIR"
+            count: 1
+            every-ticks: 2
+            random-x: 0.18
+            random-z: 0.1
+            spread-x: 0.02
+            spread-y: 0.04
+            spread-z: 0.02
+            speed: 0.0
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#C32D19", "#E69B1E", "#9B5023", "#6E9146"]
+        dust-size: 1.1
+        radius: 0.85
+        radius-wave-amplitude: 0.15
+        radius-wave-speed: 0.1
+        height-offset: 0.3
+        y-rise-speed: 0.05
+        y-cycle: 1.8
+        angle-speed: 9.0
+      - pattern: "scatter"
+        every-ticks: 5
+        particle: "COMPOSTER"
+        height-offset: 0.05
+        ring-radius: 0.25
+        count: 1
+        spread-x: 0.05
+        spread-y: 0.02
+        spread-z: 0.05
+
+  new_year_fireworks:
+    permission: "fstpchat.particle.new_year_fireworks"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#FFD700", "#EBF0FF"]
+        dust-size: 1.15
+        points: 2
+        radius: 0.85
+        height-offset: 0.3
+        y-rise-speed: 0.08
+        y-cycle: 1.8
+        angle-speed: 16.0
+      - pattern: "scatter"
+        every-ticks: 4
+        particle: "FIREWORK"
+        height-offset: 2.35
+        count: 3
+        spread-x: 0.35
+        spread-y: 0.15
+        spread-z: 0.35
+        speed: 0.04
+      - pattern: "scatter"
+        every-ticks: 3
+        particle: "END_ROD"
+        height-offset: 2.2
+        count: 1
+        spread-x: 0.3
+        spread-y: 0.1
+        spread-z: 0.3
+        speed: 0.02
+
+  midnight_countdown:
+    permission: "fstpchat.particle.midnight_countdown"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#FFD700", "#5B8CFF"]
+        dust-size: 1.05
+        points: 8
+        radius: 0.7
+        height-offset: 2.35
+        angle-speed: 6.0
+      - pattern: "orbit"
+        particle: "END_ROD"
+        radius: 0.45
+        height-offset: 2.4
+        angle-speed: 24.0
+        speed: 0.01
+
+  champagne_pop:
+    permission: "fstpchat.particle.champagne_pop"
+    layers:
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["#FFF3B0", "#DAA520", "#FFFFF0"]
+        dust-size: 1.1
+        height-offset: 1.1
+        ring-radius: 0.75
+        count: 2
+        spread-y: 1.0
+      - pattern: "scatter"
+        every-ticks: 2
+        particle: "END_ROD"
+        height-offset: 1.4
+        count: 1
+        spread-x: 0.35
+        spread-y: 0.5
+        spread-z: 0.35
+        speed: 0.03
+
+  amethyst_orbit:
+    permission: "fstpchat.particle.amethyst_orbit"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#9D50BB", "#E0AAFF"]
+        dust-size: 1.2
+        points: 3
+        radius: 0.9
+        height-offset: 1.0
+        height-wave-amplitude: 0.45
+        height-wave-speed: 0.14
+        height-wave-phase-step: 2.094
+        angle-speed: 12.0
+      - pattern: "scatter"
+        every-ticks: 4
+        particle: "END_ROD"
+        height-offset: 1.0
+        count: 1
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.01
+
+  void_embers:
+    permission: "fstpchat.particle.void_embers"
+    layers:
+      - pattern: "scatter"
+        particle: "REVERSE_PORTAL"
+        height-offset: 0.6
+        count: 2
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.03
+      - pattern: "scatter"
+        particle: "DUST"
+        colors: ["#641EA5", "#190A28"]
+        dust-size: 1.2
+        height-offset: 0.6
+        count: 1
+        spread-x: 0.35
+        spread-y: 0.4
+        spread-z: 0.35
+
+  cherry_blossom:
+    permission: "fstpchat.particle.cherry_blossom"
+    layers:
+      - pattern: "scatter"
+        particle: "CHERRY_LEAVES"
+        height-offset: 2.2
+        count: 2
+        spread-x: 0.55
+        spread-y: 0.25
+        spread-z: 0.55
+        speed: 0.02
+      - pattern: "scatter"
+        every-ticks: 2
+        particle: "DUST"
+        colors: ["#FFB7C5"]
+        dust-size: 1.0
+        height-offset: 1.8
+        count: 1
+        spread-x: 0.6
+        spread-y: 0.2
+        spread-z: 0.6
+
+  # New Particle Effects
+  angelic_halo:
+    permission: "fstpchat.particle.angelic_halo"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#FFF8DC", "#FFD700"]
+        dust-size: 1.05
+        points: 10
+        radius: 0.42
+        height-offset: 2.38
+        height-wave-amplitude: 0.04
+        height-wave-speed: 0.12
+        angle-speed: 6.0
+      - pattern: "orbit"
+        every-ticks: 3
+        particle: "END_ROD"
+        points: 2
+        radius: 0.42
+        height-offset: 2.4
+        angle-speed: 12.0
+        speed: 0.005
+
+  cyber_rings:
+    permission: "fstpchat.particle.cyber_rings"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#00FFFF"]
+        dust-size: 1.15
+        points: 6
+        radius: 0.95
+        height-offset: 1.05
+        tilt-x: 35.0
+        tilt-z: 20.0
+        angle-speed: 14.0
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#FF00FF"]
+        dust-size: 1.15
+        points: 6
+        radius: 0.95
+        height-offset: 1.05
+        tilt-x: -35.0
+        tilt-z: -20.0
+        angle-speed: -14.0
+
+  dragon_aura:
+    permission: "fstpchat.particle.dragon_aura"
+    layers:
+      - pattern: "orbit"
+        particle: "DRAGON_BREATH"
+        points: 2
+        radius: 0.85
+        height-offset: 0.3
+        y-rise-speed: 0.07
+        y-cycle: 1.9
+        angle-speed: 14.0
+        speed: 0.01
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#9D50BB", "#FF00FF"]
+        dust-size: 1.2
+        points: 2
+        radius: 0.85
+        height-offset: 0.3
+        y-rise-speed: 0.07
+        y-cycle: 1.9
+        angle-speed: 14.0
+        layer-angle-step: 90.0
+
+  sculk_echo:
+    permission: "fstpchat.particle.sculk_echo"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#008B8B", "#00E5FF"]
+        dust-size: 1.2
+        points: 4
+        radius: 0.9
+        height-offset: 0.25
+        height-wave-amplitude: 0.2
+        height-wave-speed: 0.14
+        angle-speed: 10.0
+      - pattern: "scatter"
+        every-ticks: 3
+        particle: "SCULK_SOUL"
+        height-offset: 1.1
+        count: 1
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+        speed: 0.02
+      - pattern: "scatter"
+        every-ticks: 4
+        particle: "SCULK_CHARGE_POP"
+        height-offset: 0.3
+        count: 1
+        spread-x: 0.35
+        spread-y: 0.1
+        spread-z: 0.35
+        speed: 0.01
+
+  galaxy_swirl:
+    permission: "fstpchat.particle.galaxy_swirl"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#2C3E50", "#6E48AA", "#00D2FF"]
+        dust-size: 1.15
+        layers-count: 4
+        points: 2
+        radius: 0.45
+        radius-step: 0.2
+        height-offset: 1.15
+        tilt-x: 20.0
+        angle-speed: 14.0
+        layer-angle-step: 28.0
+      - pattern: "scatter"
+        every-ticks: 2
+        particle: "END_ROD"
+        height-offset: 2.1
+        count: 1
+        spread-x: 0.45
+        spread-y: 0.2
+        spread-z: 0.45
+        speed: 0.01
+
+  blood_moon:
+    permission: "fstpchat.particle.blood_moon"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#8B0000", "#FF2400"]
+        dust-size: 1.3
+        points: 3
+        radius: 0.85
+        height-offset: 1.2
+        height-wave-amplitude: 0.35
+        height-wave-speed: 0.1
+        angle-speed: 11.0
+      - pattern: "scatter"
+        every-ticks: 2
+        particle: "CRIMSON_SPORE"
+        height-offset: 0.3
+        count: 2
+        spread-x: 0.45
+        spread-y: 0.2
+        spread-z: 0.45
+        speed: 0.02
+
+  emerald_crown:
+    permission: "fstpchat.particle.emerald_crown"
+    layers:
+      - pattern: "crown"
+        particle: "DUST"
+        colors: ["#50C878", "#FFD700"]
+        dust-size: 1.05
+        radius: 0.42
+        height-offset: 2.25
+        spikes: 5
+        spike-height: 0.2
+        points: 12
+        angle-speed: 5.0
+      - pattern: "scatter"
+        every-ticks: 4
+        particle: "HAPPY_VILLAGER"
+        height-offset: 2.35
+        count: 1
+        spread-x: 0.25
+        spread-y: 0.1
+        spread-z: 0.25
+
+  bubble_stream:
+    permission: "fstpchat.particle.bubble_stream"
+    layers:
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#00CED1", "#87CEEB", "#FFFFFF"]
+        dust-size: 1.1
+        points: 2
+        radius: 0.65
+        height-offset: 0.2
+        y-rise-speed: 0.09
+        y-cycle: 2.0
+        angle-speed: 15.0
+      - pattern: "scatter"
+        every-ticks: 2
+        particle: "SPLASH"
+        height-offset: 0.4
+        count: 2
+        spread-x: 0.35
+        spread-y: 0.2
+        spread-z: 0.35
+        speed: 0.05
+
+  lava_fountain:
+    permission: "fstpchat.particle.lava_fountain"
+    layers:
+      - pattern: "orbit"
+        particle: "FLAME"
+        points: 2
+        radius: 0.65
+        height-offset: 0.15
+        y-rise-speed: 0.08
+        y-cycle: 1.7
+        angle-speed: 16.0
+        speed: 0.01
+      - pattern: "scatter"
+        every-ticks: 3
+        particle: "DRIPPING_LAVA"
+        height-offset: 1.2
+        count: 2
+        spread-x: 0.4
+        spread-y: 0.4
+        spread-z: 0.4
+
+  totem_blessing:
+    permission: "fstpchat.particle.totem_blessing"
+    layers:
+      - pattern: "orbit"
+        particle: "TOTEM_OF_UNDYING"
+        points: 2
+        radius: 0.85
+        height-offset: 0.4
+        height-wave-amplitude: 0.4
+        height-wave-speed: 0.12
+        angle-speed: 12.0
+        speed: 0.03
+      - pattern: "orbit"
+        particle: "DUST"
+        colors: ["#FFD700", "#55FF55"]
+        dust-size: 1.15
+        points: 2
+        radius: 0.85
+        height-offset: 1.2
+        angle-speed: -10.0
