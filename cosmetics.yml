@@ -3882,3 +3882,787 @@ custom-gadgets:
     icon: "WITHER_SKELETON_SKULL"
     description: "Launches a terrifying explosive wither skull projectile."
     price: 2000
+
+# Custom LocoEmotes cosmetics
+custom-emotes:
+
+  # ---------- Social ----------
+  angry:
+    subcategory: "social"
+    permission: "locoemotes.emote.angry"
+    name: "<red>Angry"
+    icon: "REDSTONE"
+    description: "GRRRR!"
+    lore:
+      - "<gray>GRRRR!"
+    price: 200
+
+  arms_cross:
+    subcategory: "social"
+    permission: "locoemotes.emote.arms_cross"
+    name: "<dark_gray>Arms Cross"
+    icon: "SHIELD"
+    description: "Not impressed."
+    lore:
+      - "<gray>Not impressed."
+    price: 200
+
+  bless:
+    subcategory: "social"
+    permission: "locoemotes.emote.bless"
+    name: "<gold>Bless"
+    icon: "GOLDEN_APPLE"
+    description: "Spread some blessings."
+    lore:
+      - "<gray>Spread some blessings."
+    price: 300
+
+  bow:
+    subcategory: "social"
+    permission: "locoemotes.emote.bow"
+    name: "<gold>Bow"
+    icon: "GOLDEN_SWORD"
+    description: "A respectful bow."
+    lore:
+      - "<gray>A respectful bow."
+    price: 225
+
+  bye:
+    subcategory: "social"
+    permission: "locoemotes.emote.bye"
+    name: "<white>Bye"
+    icon: "OAK_SIGN"
+    description: "Wave goodbye."
+    lore:
+      - "<gray>Wave goodbye."
+    price: 150
+
+  clap:
+    subcategory: "social"
+    permission: "locoemotes.emote.clap"
+    name: "<yellow>Clap"
+    icon: "SLIME_BALL"
+    description: "Show your appreciation!"
+    lore:
+      - "<gray>Show your appreciation!"
+    price: 150
+
+  confused:
+    subcategory: "social"
+    permission: "locoemotes.emote.confused"
+    name: "<yellow>Confused"
+    icon: "COMPARATOR"
+    description: "Huh? What just happened?"
+    lore:
+      - "<gray>Huh? What just happened?"
+    price: 200
+
+  cry:
+    subcategory: "social"
+    permission: "locoemotes.emote.cry"
+    name: "<blue>Cry"
+    icon: "LIGHT_BLUE_DYE"
+    description: "Those are just rain drops..."
+    lore:
+      - "<gray>Those are just rain drops..."
+    price: 200
+
+  disappointed:
+    subcategory: "social"
+    permission: "locoemotes.emote.disappointed"
+    name: "<dark_gray>Disappointed"
+    icon: "GRAVEL"
+    description: "I expected more..."
+    lore:
+      - "<gray>I expected more..."
+    price: 200
+
+  elbow_wave:
+    subcategory: "social"
+    permission: "locoemotes.emote.elbow_wave"
+    name: "<green>Elbow Wave"
+    icon: "END_ROD"
+    description: "Wave with a proper elbow bend."
+    lore:
+      - "<gray>Wave with a proper elbow bend."
+    price: 225
+
+  idk:
+    subcategory: "social"
+    permission: "locoemotes.emote.idk"
+    name: "<yellow>I Don't Know"
+    icon: "PAPER"
+    description: "Just a big shrug."
+    lore:
+      - "<gray>Just a big shrug."
+    price: 175
+
+  kiss:
+    subcategory: "social"
+    permission: "locoemotes.emote.kiss"
+    name: "<light_purple>Kiss"
+    icon: "PINK_DYE"
+    description: "Blow a kiss!"
+    lore:
+      - "<gray>Blow a kiss!"
+    price: 350
+
+  laugh:
+    subcategory: "social"
+    permission: "locoemotes.emote.laugh"
+    name: "<yellow>Laugh"
+    icon: "PUMPKIN"
+    description: "Ha ha ha!"
+    lore:
+      - "<gray>Ha ha ha!"
+    price: 225
+
+  nod:
+    subcategory: "social"
+    permission: "locoemotes.emote.nod"
+    name: "<green>Nod"
+    icon: "GREEN_DYE"
+    description: "Yes, I agree!"
+    lore:
+      - "<gray>Yes, I agree!"
+    price: 150
+
+  point_forward:
+    subcategory: "social"
+    permission: "locoemotes.emote.point_forward"
+    name: "<yellow>Point Forward"
+    icon: "STICK"
+    description: "That way!"
+    lore:
+      - "<gray>That way!"
+    price: 150
+
+  point_up:
+    subcategory: "social"
+    permission: "locoemotes.emote.point_up"
+    name: "<yellow>Point Up"
+    icon: "END_ROD"
+    description: "Check that out!"
+    lore:
+      - "<gray>Check that out!"
+    price: 150
+
+  poll:
+    subcategory: "social"
+    permission: "locoemotes.emote.poll"
+    name: "<green>Poll"
+    icon: "COMPARATOR"
+    description: "Raise your hand to vote."
+    lore:
+      - "<gray>Raise your hand to vote."
+    price: 175
+
+  propose:
+    subcategory: "social"
+    permission: "locoemotes.emote.propose"
+    name: "<light_purple>Propose"
+    icon: "DIAMOND"
+    description: "Down on one knee... will they say yes?"
+    lore:
+      - "<gray>Down on one knee... will they say yes?"
+    price: 500
+
+  salute:
+    subcategory: "social"
+    permission: "locoemotes.emote.salute"
+    name: "<aqua>Salute"
+    icon: "CHAIN"
+    description: "Sir, yes sir!"
+    lore:
+      - "<gray>Sir, yes sir!"
+    price: 300
+
+  shake_no:
+    subcategory: "social"
+    permission: "locoemotes.emote.shake_no"
+    name: "<red>Shake No"
+    icon: "RED_DYE"
+    description: "Absolutely not."
+    lore:
+      - "<gray>Absolutely not."
+    price: 150
+
+  shrug:
+    subcategory: "social"
+    permission: "locoemotes.emote.shrug"
+    name: "<yellow>Shrug"
+    icon: "PAPER"
+    description: "¯\\_(ツ)_/¯"
+    lore:
+      - "<gray>¯\\_(ツ)_/¯"
+    price: 175
+
+  sing:
+    subcategory: "social"
+    permission: "locoemotes.emote.sing"
+    name: "<light_purple>Sing"
+    icon: "END_ROD"
+    description: "Take the mic and perform."
+    lore:
+      - "<gray>Take the mic and perform."
+    price: 450
+
+  think:
+    subcategory: "social"
+    permission: "locoemotes.emote.think"
+    name: "<light_purple>Think"
+    icon: "BRAIN_CORAL"
+    description: "Hmm... let me think about that."
+    lore:
+      - "<gray>Hmm... let me think about that."
+    price: 200
+
+  wave:
+    subcategory: "social"
+    permission: "locoemotes.emote.wave"
+    name: "<green>Wave"
+    icon: "OAK_SIGN"
+    description: "Give a friendly wave."
+    lore:
+      - "<gray>Give a friendly wave."
+    price: 150
+
+
+  # ---------- Relax ----------
+  big_stretch:
+    subcategory: "relax"
+    permission: "locoemotes.emote.big_stretch"
+    name: "<green>Big Stretch"
+    icon: "LEAD"
+    description: "A full-body reach to the sky."
+    lore:
+      - "<gray>A full-body reach to the sky."
+    price: 300
+
+  lean:
+    subcategory: "relax"
+    permission: "locoemotes.emote.lean"
+    name: "<yellow>Lean"
+    icon: "SMOOTH_STONE_SLAB"
+    description: "Just leaning around."
+    lore:
+      - "<gray>Just leaning around."
+    price: 250
+
+  meditacion:
+    subcategory: "relax"
+    permission: "locoemotes.emote.meditacion"
+    name: "<light_purple>Meditation"
+    icon: "AMETHYST_SHARD"
+    description: "Clear your mind and sit still."
+    lore:
+      - "<gray>Clear your mind and sit still."
+    price: 450
+
+  pray:
+    subcategory: "relax"
+    permission: "locoemotes.emote.pray"
+    name: "<gold>Pray"
+    icon: "ENCHANTED_BOOK"
+    description: "Hands together."
+    lore:
+      - "<gray>Hands together."
+    price: 350
+
+  relax:
+    subcategory: "relax"
+    permission: "locoemotes.emote.relax"
+    name: "<green>Relax"
+    icon: "PINK_BED"
+    description: "Just chill out."
+    lore:
+      - "<gray>Just chill out."
+    price: 250
+
+  sleep:
+    subcategory: "relax"
+    permission: "locoemotes.emote.sleep"
+    name: "<blue>Sleep"
+    icon: "BLUE_BED"
+    description: "Zzz..."
+    lore:
+      - "<gray>Zzz..."
+    price: 275
+
+  stretch:
+    subcategory: "relax"
+    permission: "locoemotes.emote.stretch"
+    name: "<green>Stretch"
+    icon: "LEAD"
+    description: "Ahh, that feels good."
+    lore:
+      - "<gray>Ahh, that feels good."
+    price: 250
+
+  yoga:
+    subcategory: "relax"
+    permission: "locoemotes.emote.yoga"
+    name: "<light_purple>Yoga"
+    icon: "AMETHYST_BLOCK"
+    description: "Find your inner peace."
+    lore:
+      - "<gray>Find your inner peace."
+    price: 475
+
+
+  # ---------- Fun ----------
+  balance_head_ball:
+    subcategory: "fun"
+    permission: "locoemotes.emote.balance_head_ball"
+    name: "<aqua>Balance Ball"
+    icon: "SNOWBALL"
+    description: "Balance it on your head."
+    lore:
+      - "<gray>Balance it on your head."
+    price: 400
+
+  cast_spell:
+    subcategory: "fun"
+    permission: "locoemotes.emote.cast_spell"
+    name: "<dark_purple>Cast Spell"
+    icon: "BLAZE_ROD"
+    description: "Weave a little magic."
+    lore:
+      - "<gray>Weave a little magic."
+    price: 550
+
+  facepalm:
+    subcategory: "fun"
+    permission: "locoemotes.emote.facepalm"
+    name: "<red>Facepalm"
+    icon: "DEAD_BRAIN_CORAL"
+    description: "Really? Just... really."
+    lore:
+      - "<gray>Really? Just... really."
+    price: 300
+
+  flex:
+    subcategory: "fun"
+    permission: "locoemotes.emote.flex"
+    name: "<gold>Flex"
+    icon: "IRON_CHESTPLATE"
+    description: "Show off those muscles."
+    lore:
+      - "<gray>Show off those muscles."
+    price: 325
+
+  flex_pose:
+    subcategory: "fun"
+    permission: "locoemotes.emote.flex_pose"
+    name: "<gold>Flex Pose"
+    icon: "IRON_CHESTPLATE"
+    description: "Curl those biceps."
+    lore:
+      - "<gray>Curl those biceps."
+    price: 325
+
+  hold_up_ball:
+    subcategory: "fun"
+    permission: "locoemotes.emote.hold_up_ball"
+    name: "<yellow>Hold It Up"
+    icon: "SLIME_BALL"
+    description: "Raise the ball overhead."
+    lore:
+      - "<gray>Raise the ball overhead."
+    price: 325
+
+  juggle:
+    subcategory: "fun"
+    permission: "locoemotes.emote.juggle"
+    name: "<yellow>Juggle"
+    icon: "SLIME_BALL"
+    description: "Keep three balls in the air!"
+    lore:
+      - "<gray>Keep three balls in the air!"
+    price: 525
+
+  juggle_pro:
+    subcategory: "fun"
+    permission: "locoemotes.emote.juggle_pro"
+    name: "<yellow>Juggle Pro"
+    icon: "SLIME_BALL"
+    description: "Three balls, arms tracking every catch."
+    lore:
+      - "<gray>Three balls, arms tracking every catch."
+    price: 650
+
+  naruto:
+    subcategory: "fun"
+    permission: "locoemotes.emote.naruto"
+    name: "<red>Ninja Run"
+    icon: "BLAZE_POWDER"
+    description: "Arms back, full speed."
+    lore:
+      - "<gray>Arms back, full speed."
+    price: 600
+
+  serve_platter:
+    subcategory: "fun"
+    permission: "locoemotes.emote.serve_platter"
+    name: "<white>Serve Platter"
+    icon: "SNOWBALL"
+    description: "Hold the tray high, waiter-style."
+    lore:
+      - "<gray>Hold the tray high, waiter-style."
+    price: 400
+
+  shakie:
+    subcategory: "fun"
+    permission: "locoemotes.emote.shakie"
+    name: "<green>Shakie"
+    icon: "SLIME_BALL"
+    description: "Shake it off!"
+    lore:
+      - "<gray>Shake it off!"
+    price: 350
+
+  spin_ball:
+    subcategory: "fun"
+    permission: "locoemotes.emote.spin_ball"
+    name: "<light_purple>Spin Ball"
+    icon: "FIREWORK_STAR"
+    description: "Spin it on one finger."
+    lore:
+      - "<gray>Spin it on one finger."
+    price: 475
+
+  throwhead:
+    subcategory: "fun"
+    permission: "locoemotes.emote.throwhead"
+    name: "<red>Throw Head"
+    icon: "SNOWBALL"
+    description: "Toss your head back dramatically."
+    lore:
+      - "<gray>Toss your head back dramatically."
+    price: 350
+
+  toss:
+    subcategory: "fun"
+    permission: "locoemotes.emote.toss"
+    name: "<aqua>Toss"
+    icon: "SNOWBALL"
+    description: "Flip a ball up and catch it."
+    lore:
+      - "<gray>Flip a ball up and catch it."
+    price: 375
+
+  tpose:
+    subcategory: "fun"
+    permission: "locoemotes.emote.tpose"
+    name: "<white>T-Pose"
+    icon: "ARMOR_STAND"
+    description: "Initializing..."
+    lore:
+      - "<gray>Initializing..."
+    price: 450
+
+
+  # ---------- Action ----------
+  backflip:
+    subcategory: "action"
+    permission: "locoemotes.emote.backflip"
+    name: "<aqua>Backflip"
+    icon: "FEATHER"
+    description: "Show off with a backflip."
+    lore:
+      - "<gray>Show off with a backflip."
+    price: 650
+
+  basketball_shot:
+    subcategory: "action"
+    permission: "locoemotes.emote.basketball_shot"
+    name: "<gold>Basketball Shot"
+    icon: "PUMPKIN"
+    description: "Set... and shoot!"
+    lore:
+      - "<gray>Set... and shoot!"
+    price: 575
+
+  bowling_roll:
+    subcategory: "action"
+    permission: "locoemotes.emote.bowling_roll"
+    name: "<yellow>Bowling Roll"
+    icon: "ENDER_PEARL"
+    description: "Line it up for a strike."
+    lore:
+      - "<gray>Line it up for a strike."
+    price: 450
+
+  boxing:
+    subcategory: "action"
+    permission: "locoemotes.emote.boxing"
+    name: "<red>Boxing"
+    icon: "IRON_SWORD"
+    description: "Put your dukes up!"
+    lore:
+      - "<gray>Put your dukes up!"
+    price: 475
+
+  death:
+    subcategory: "action"
+    permission: "locoemotes.emote.death"
+    name: "<dark_red>Death"
+    icon: "BONE"
+    description: "Fall dramatically to the ground."
+    lore:
+      - "<gray>Fall dramatically to the ground."
+    price: 350
+
+  football_shoot:
+    subcategory: "action"
+    permission: "locoemotes.emote.football_shoot"
+    name: "<green>Football Shoot"
+    icon: "SNOWBALL"
+    description: "Wind up and smash it into the net!"
+    lore:
+      - "<gray>Wind up and smash it into the net!"
+    price: 575
+
+  header:
+    subcategory: "action"
+    permission: "locoemotes.emote.header"
+    name: "<gold>Header"
+    icon: "LEATHER_HELMET"
+    description: "Bounce it off your head."
+    lore:
+      - "<gray>Bounce it off your head."
+    price: 450
+
+  keepie_uppie:
+    subcategory: "action"
+    permission: "locoemotes.emote.keepie_uppie"
+    name: "<green>Keepie Uppie"
+    icon: "SNOWBALL"
+    description: "Bounce the ball on your foot."
+    lore:
+      - "<gray>Bounce the ball on your foot."
+    price: 525
+
+  running:
+    subcategory: "action"
+    permission: "locoemotes.emote.running"
+    name: "<green>Running"
+    icon: "RABBIT_FOOT"
+    description: "Gotta go fast!"
+    lore:
+      - "<gray>Gotta go fast!"
+    price: 375
+
+  swim:
+    subcategory: "action"
+    permission: "locoemotes.emote.swim"
+    name: "<dark_aqua>Swim"
+    icon: "TROPICAL_FISH"
+    description: "Freestyle stroke."
+    lore:
+      - "<gray>Freestyle stroke."
+    price: 400
+
+  sword_slash:
+    subcategory: "action"
+    permission: "locoemotes.emote.sword_slash"
+    name: "<red>Sword Slash"
+    icon: "NETHERITE_SWORD"
+    description: "A clean overhead strike."
+    lore:
+      - "<gray>A clean overhead strike."
+    price: 700
+
+
+  # ---------- Celebrate ----------
+  booya:
+    subcategory: "celebrate"
+    permission: "locoemotes.emote.booya"
+    name: "<gold>Booya!"
+    icon: "FIREWORK_ROCKET"
+    description: "Celebrate with style."
+    lore:
+      - "<gray>Celebrate with style."
+    price: 525
+
+  booya2:
+    subcategory: "celebrate"
+    permission: "locoemotes.emote.booya2"
+    name: "<gold>Booya! <yellow>#2"
+    icon: "FIREWORK_STAR"
+    description: "Celebrate even harder."
+    lore:
+      - "<gray>Celebrate even harder."
+    price: 625
+
+  excited:
+    subcategory: "celebrate"
+    permission: "locoemotes.emote.excited"
+    name: "<yellow>Excited"
+    icon: "FIREWORK_ROCKET"
+    description: "OH MY GOSH!"
+    lore:
+      - "<gray>OH MY GOSH!"
+    price: 400
+
+  heel_click:
+    subcategory: "celebrate"
+    permission: "locoemotes.emote.heel_click"
+    name: "<yellow>Heel Click"
+    icon: "GOLDEN_BOOTS"
+    description: "Jump and click those heels!"
+    lore:
+      - "<gray>Jump and click those heels!"
+    price: 475
+
+  victory:
+    subcategory: "celebrate"
+    permission: "locoemotes.emote.victory"
+    name: "<gold>Victory"
+    icon: "GOLD_INGOT"
+    description: "We are the champions!"
+    lore:
+      - "<gray>We are the champions!"
+    price: 750
+
+
+  # ---------- Dance ----------
+  chicken:
+    subcategory: "dance"
+    permission: "locoemotes.emote.chicken"
+    name: "<yellow>Chicken Dance"
+    icon: "CHICKEN"
+    description: "Bawk bawk!"
+    lore:
+      - "<gray>Bawk bawk!"
+    price: 450
+
+  dance:
+    subcategory: "dance"
+    permission: "locoemotes.emote.dance"
+    name: "<aqua>Dance"
+    icon: "JUKEBOX"
+    description: "Hit the dance floor!"
+    lore:
+      - "<gray>Hit the dance floor!"
+    price: 650
+
+  dance_2:
+    subcategory: "dance"
+    permission: "locoemotes.emote.dance_2"
+    name: "<aqua>Dance <yellow>#2"
+    icon: "MUSIC_DISC_CAT"
+    description: "Another sick move."
+    lore:
+      - "<gray>Another sick move."
+    price: 725
+
+  dance_3:
+    subcategory: "dance"
+    permission: "locoemotes.emote.dance_3"
+    name: "<aqua>Dance <yellow>#3"
+    icon: "MUSIC_DISC_CHIRP"
+    description: "Keep the beat going."
+    lore:
+      - "<gray>Keep the beat going."
+    price: 800
+
+  disco_point:
+    subcategory: "dance"
+    permission: "locoemotes.emote.disco_point"
+    name: "<light_purple>Disco Point"
+    icon: "MUSIC_DISC_STRAD"
+    description: "Up, down, and twist!"
+    lore:
+      - "<gray>Up, down, and twist!"
+    price: 625
+
+  gangnam:
+    subcategory: "dance"
+    permission: "locoemotes.emote.gangnam"
+    name: "<gold>Horse Dance"
+    icon: "GOLD_NUGGET"
+    description: "Ride the invisible horse!"
+    lore:
+      - "<gray>Ride the invisible horse!"
+    price: 900
+
+  headbang:
+    subcategory: "dance"
+    permission: "locoemotes.emote.headbang"
+    name: "<dark_red>Headbang"
+    icon: "MUSIC_DISC_MALL"
+    description: "Feel the metal!"
+    lore:
+      - "<gray>Feel the metal!"
+    price: 700
+
+  loco_funk:
+    subcategory: "dance"
+    permission: "locoemotes.emote.loco_funk"
+    name: "<gold><bold>Loco Funk"
+    icon: "MUSIC_DISC_PIGSTEP"
+    description: "The signature LocoEmotes groove."
+    lore:
+      - "<gray>The signature LocoEmotes groove."
+    price: 1000
+
+  moonwalk:
+    subcategory: "dance"
+    permission: "locoemotes.emote.moonwalk"
+    name: "<white>Moonwalk"
+    icon: "BLACK_CONCRETE"
+    description: "Glide backwards. Smooth."
+    lore:
+      - "<gray>Glide backwards. Smooth."
+    price: 950
+
+  robot:
+    subcategory: "dance"
+    permission: "locoemotes.emote.robot"
+    name: "<gray>Robot"
+    icon: "IRON_BLOCK"
+    description: "Beep boop."
+    lore:
+      - "<gray>Beep boop."
+    price: 600
+
+  robot_arms:
+    subcategory: "dance"
+    permission: "locoemotes.emote.robot_arms"
+    name: "<gray>Robot Arms"
+    icon: "IRON_BLOCK"
+    description: "Stiff, segmented robot moves."
+    lore:
+      - "<gray>Stiff, segmented robot moves."
+    price: 625
+
+  shuffle:
+    subcategory: "dance"
+    permission: "locoemotes.emote.shuffle"
+    name: "<aqua>Shuffle"
+    icon: "MUSIC_DISC_STRAD"
+    description: "Party rock is in the house!"
+    lore:
+      - "<gray>Party rock is in the house!"
+    price: 800
+
+  the_twist:
+    subcategory: "dance"
+    permission: "locoemotes.emote.the_twist"
+    name: "<light_purple>The Twist"
+    icon: "MUSIC_DISC_WAIT"
+    description: "Twist low, twist high."
+    lore:
+      - "<gray>Twist low, twist high."
+    price: 550
+
+  worm:
+    subcategory: "dance"
+    permission: "locoemotes.emote.worm"
+    name: "<dark_green>Worm"
+    icon: "SLIME_BLOCK"
+    description: "Hit the floor!"
+    lore:
+      - "<gray>Hit the floor!"
+    price: 850
