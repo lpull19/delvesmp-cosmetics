@@ -2981,6 +2981,104 @@ custom-arrow-effects:
     description: "Trails radiant gold and emerald sparks of immortality."
     price: 800
 
+  amethyst_arrows:
+    permission: "fstpchat.arroweffect.amethyst_arrows"
+    name: "<gradient:#9D50BB:#E0AAFF>Amethyst Arrows</gradient>"
+    icon: "AMETHYST_SHARD"
+    description: "Glitters with crystal amethyst sparks and resonates with harmonic chimes."
+    price: 550
+
+  bee_arrows:
+    permission: "fstpchat.arroweffect.bee_arrows"
+    name: "<gradient:#FFD700:#F59E0B>Bumblebee Arrows</gradient>"
+    icon: "HONEYCOMB"
+    description: "Drips sweet golden nectar along a buzzing honeybee trail."
+    price: 450
+
+  bubble_arrows:
+    permission: "fstpchat.arroweffect.bubble_arrows"
+    name: "<gradient:#00CED1:#87CEEB>Bubble Arrows</gradient>"
+    icon: "HEART_OF_THE_SEA"
+    description: "Leaves an effervescent trail of seafoam droplets and splashing waves."
+    price: 450
+
+  comet_arrows:
+    permission: "fstpchat.arroweffect.comet_arrows"
+    name: "<gradient:#FF4500:#FF8C00:#FFD700>Comet Arrows</gradient>"
+    icon: "FIRE_CHARGE"
+    description: "Streaks like a blazing meteor with a fiery explosion on impact."
+    price: 750
+
+  cotton_candy_arrows:
+    permission: "fstpchat.arroweffect.cotton_candy_arrows"
+    name: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>Cotton Candy Arrows</gradient>"
+    icon: "PINK_DYE"
+    description: "Swirls in pastel pink, lavender, and sky-blue sugar clouds."
+    price: 500
+
+  cyber_arrows:
+    permission: "fstpchat.arroweffect.cyber_arrows"
+    name: "<gradient:#00FFFF:#9D8CFF:#FF00FF>Cyber Arrows</gradient>"
+    icon: "REDSTONE_TORCH"
+    description: "Pulses with neon cyan and magenta electric data streams."
+    price: 700
+
+  ember_arrows:
+    permission: "fstpchat.arroweffect.ember_arrows"
+    name: "<gradient:#FF512F:#F09819>Ember Arrows</gradient>"
+    icon: "MAGMA_CREAM"
+    description: "Scatters smoldering embers and drifting cinders through the air."
+    price: 500
+
+  honey_arrows:
+    permission: "fstpchat.arroweffect.honey_arrows"
+    name: "<gradient:#FBBF24:#D97706>Honey Arrows</gradient>"
+    icon: "HONEY_BOTTLE"
+    description: "Oozes golden droplets of pure wildflower honey as it flies."
+    price: 450
+
+  obsidian_arrows:
+    permission: "fstpchat.arroweffect.obsidian_arrows"
+    name: "<gradient:#7B2CBF:#240046>Obsidian Arrows</gradient>"
+    icon: "OBSIDIAN"
+    description: "Shatters into dark nether-crystal shards and portal energy."
+    price: 600
+
+  phoenix_arrows:
+    permission: "fstpchat.arroweffect.phoenix_arrows"
+    name: "<gradient:#FF0000:#FF8C00:#FFD700>Phoenix Arrows</gradient>"
+    icon: "FEATHER"
+    description: "Blazes in radiant phoenix feathers of flame and starlight."
+    price: 850
+
+  prismarine_arrows:
+    permission: "fstpchat.arroweffect.prismarine_arrows"
+    name: "<gradient:#00CED1:#2E8B57>Prismarine Arrows</gradient>"
+    icon: "PRISMARINE_SHARD"
+    description: "Channels ancient ocean-monument currents and sea-teal sparks."
+    price: 550
+
+  rainbow_arrows:
+    permission: "fstpchat.arroweffect.rainbow_arrows"
+    name: "<gradient:#FF0000:#FF7F00:#FFFF00:#00FF00:#0000FF:#8B00FF>Rainbow Arrows</gradient>"
+    icon: "MAGENTA_DYE"
+    description: "Cycles through every color of the prism in flight and bursts on hit."
+    price: 800
+
+  soul_arrows:
+    permission: "fstpchat.arroweffect.soul_arrows"
+    name: "<gradient:#00E5FF:#0B4F6C>Soul Fire Arrows</gradient>"
+    icon: "SOUL_LANTERN"
+    description: "Burns with eerie cyan soul-fire and ghostly wisps on impact."
+    price: 650
+
+  toxic_arrows:
+    permission: "fstpchat.arroweffect.toxic_arrows"
+    name: "<gradient:#55FF55:#00AA00>Toxic Arrows</gradient>"
+    icon: "FERMENTED_SPIDER_EYE"
+    description: "Splashes corrosive emerald slime and venomous vapor."
+    price: 500
+
 
   # ---------- Seasonal ----------
   foragers_arrows:
