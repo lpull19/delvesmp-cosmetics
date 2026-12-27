@@ -342,6 +342,97 @@ custom-join-messages:
     price: 100
 
 
+  # ---------- Gens / Tycoon ----------
+  tycoon:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.tycoon"
+    name: "<gradient:#FFD700:#F59E0B:#D97706>Tycoon</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> rolled into town with overflowing vaults!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> locked the vault for the night!"
+    price: 150
+    server-id: "gens"
+
+  millionaire:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.millionaire"
+    name: "<gradient:#22C55E:#4ADE80:#86EFAC>Millionaire</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> arrived counting fresh stacks!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> cashed out for the day!"
+    price: 200
+    server-id: "gens"
+
+  billionaire:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.billionaire"
+    name: "<gradient:#FFD700:#FEF08A:#34D399>Billionaire</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> just bought half the island!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> departed on their private yacht!"
+    price: 400
+    server-id: "gens"
+
+  gen_grinder:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.gen_grinder"
+    name: "<gradient:#38BDF8:#60A5FA:#818CF8>Gen Grinder</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> just spun up the generators!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> left the generators humming!"
+    price: 150
+    server-id: "gens"
+
+  rebirth_master:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.rebirth_master"
+    name: "<gradient:#A855F7:#D946EF:#EC4899>Rebirth Master</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> ascended back onto the island!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> vanished into the next rebirth!"
+    price: 300
+    server-id: "gens"
+
+  prestige_king:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.prestige_king"
+    name: "<gradient:#FB7185:#F43F5E:#E11D48>Prestige King</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> entered with an astronomical multiplier!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> stepped down from the golden throne!"
+    price: 350
+    server-id: "gens"
+
+  vault_keeper:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.vault_keeper"
+    name: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>Vault Keeper</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> unlocked the treasury doors!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> sealed the treasury behind them!"
+    price: 200
+    server-id: "gens"
+
+  stonks:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.stonks"
+    name: "<gradient:#10B981:#34D399:#6EE7B7>Stonks</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> sent the sell market skyrocketing!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> cashed out at peak stonks!"
+    price: 250
+    server-id: "gens"
+
+  multiplier_god:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.multiplier_god"
+    name: "<gradient:#F97316:#FB923C:#FACC15>Multiplier</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> dropped in with a massive sell boost!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> paused the multiplier clock!"
+    price: 450
+    server-id: "gens"
+
+  industrialist:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.industrialist"
+    name: "<gradient:#F59E0B:#B45309:#78716C>Industrialist</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> fired up the factory lines!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> powered down the factory floor!"
+    price: 250
+    server-id: "gens"
+
   # ---------- Seasonal ----------
   spring:
     subcategory: "seasonal"
@@ -349,6 +440,7 @@ custom-join-messages:
     name: "<light_purple>Spring"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has blossomed into the server!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has drifted away like petals in the wind!"
+    server-id: "SMP"
 
   summer:
     subcategory: "seasonal"
@@ -356,6 +448,7 @@ custom-join-messages:
     name: "<yellow>Summer"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived to catch some rays!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has left to go sunbathing!"
+    server-id: "SMP"
 
   autumn:
     subcategory: "seasonal"
@@ -363,6 +456,7 @@ custom-join-messages:
     name: "<gold>Autumn"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has fallen in with the leaves!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has blown away with the autumn wind!"
+    server-id: "SMP"
 
   acorn:
     subcategory: "seasonal"
@@ -370,6 +464,7 @@ custom-join-messages:
     name: "<color:#B5651D>Acorn"
     join-text: "<gray>[<green>+<gray>] <white>A tiny acorn marks the spot where <player_displayname> appears."
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> is carried away by a busy squirrel."
+    server-id: "SMP"
 
   harvest:
     subcategory: "seasonal"
@@ -377,6 +472,7 @@ custom-join-messages:
     name: "<gold>Harvest"
     join-text: "<gray>[<green>+<gray>] <white>The harvest moon welcomes <player_displayname> back to the field."
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> heads home with a bushel of bounty."
+    server-id: "SMP"
 
   scarecrow:
     subcategory: "seasonal"
@@ -384,6 +480,7 @@ custom-join-messages:
     name: "<yellow>Scarecrow"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> returns to watch over the autumn fields."
     quit-text: "<gray>[<red>-<gray>] <white>The crows return as <player_displayname> takes their leave."
+    server-id: "SMP"
 
   winter:
     subcategory: "seasonal"
@@ -391,6 +488,7 @@ custom-join-messages:
     name: "<aqua>Winter"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has wandered in from the snow!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone to warm up by the fire!"
+    server-id: "SMP"
 
   blizzard:
     subcategory: "seasonal"
@@ -398,6 +496,7 @@ custom-join-messages:
     name: "<aqua>Blizzard"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has swept in with a howling blizzard!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished into the whiteout!"
+    server-id: "SMP"
 
   valentines:
     subcategory: "seasonal"
@@ -405,6 +504,7 @@ custom-join-messages:
     name: "<light_purple>Valentine's"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived with love!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has left to spread the love elsewhere!"
+    server-id: "SMP"
 
   stpatricks:
     subcategory: "seasonal"
@@ -412,6 +512,7 @@ custom-join-messages:
     name: "<green>St. Patrick's"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived with the luck of the Irish!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has followed the rainbow away!"
+    server-id: "SMP"
 
   easter:
     subcategory: "seasonal"
@@ -419,6 +520,7 @@ custom-join-messages:
     name: "<yellow>Easter"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has hopped in for an egg hunt!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has hopped off to hide more eggs!"
+    server-id: "SMP"
 
   aprilfools:
     subcategory: "seasonal"
@@ -426,6 +528,7 @@ custom-join-messages:
     name: "<light_purple>April Fools'"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has pulled a prank on arrival!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished... or did they?"
+    server-id: "SMP"
 
   halloween:
     subcategory: "seasonal"
@@ -433,6 +536,7 @@ custom-join-messages:
     name: "<gold>Halloween"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has crept out of the pumpkin patch!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished into the fog..."
+    server-id: "SMP"
 
   halloween2:
     subcategory: "seasonal"
@@ -440,6 +544,7 @@ custom-join-messages:
     name: "<dark_purple>Halloween II"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has risen from the haunted crypt!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has returned to the shadows..."
+    server-id: "SMP"
 
   ghost:
     subcategory: "seasonal"
@@ -447,6 +552,7 @@ custom-join-messages:
     name: "<dark_gray>Spooky"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has materialized from the shadows..."
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished into the void..."
+    server-id: "SMP"
 
   bonfirenight:
     subcategory: "seasonal"
@@ -454,6 +560,7 @@ custom-join-messages:
     name: "<gold>Bonfire Night"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has lit the bonfire and joined!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone off to watch the fireworks!"
+    server-id: "SMP"
 
   christmas:
     subcategory: "seasonal"
@@ -461,6 +568,7 @@ custom-join-messages:
     name: "<red>Christmas"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived with presents!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone back to the North Pole!"
+    server-id: "SMP"
 
   santa:
     subcategory: "seasonal"
@@ -468,6 +576,7 @@ custom-join-messages:
     name: "<red>Santa"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has slid down the chimney!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has flown off on the sleigh!"
+    server-id: "SMP"
 
   elf:
     subcategory: "seasonal"
@@ -475,6 +584,7 @@ custom-join-messages:
     name: "<green>Workshop Elf"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has clocked in from Santa's workshop!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has headed back to wrap presents!"
+    server-id: "SMP"
 
   reindeer:
     subcategory: "seasonal"
@@ -482,6 +592,7 @@ custom-join-messages:
     name: "<gold>Reindeer"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has dashed in through the snow!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has bounded off into the winter sky!"
+    server-id: "SMP"
 
   snowman:
     subcategory: "seasonal"
@@ -489,6 +600,7 @@ custom-join-messages:
     name: "<white>Snowman"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has rolled in from the snowbank!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has melted away until next winter!"
+    server-id: "SMP"
 
   gingerbread:
     subcategory: "seasonal"
@@ -496,6 +608,7 @@ custom-join-messages:
     name: "<#C68642>Gingerbread"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has jumped straight off the baking tray!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has run away before anyone could catch them!"
+    server-id: "SMP"
 
   boxingday:
     subcategory: "seasonal"
@@ -503,6 +616,7 @@ custom-join-messages:
     name: "<red>Boxing Day"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived to hunt the sales!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone home to nap off Christmas dinner!"
+    server-id: "SMP"
 
   newyear:
     subcategory: "seasonal"
@@ -510,6 +624,7 @@ custom-join-messages:
     name: "<gold>New Year"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has rung in with a bang!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has counted down and left!"
+    server-id: "SMP"
 
   midnight_countdown:
     subcategory: "seasonal"
@@ -517,6 +632,7 @@ custom-join-messages:
     name: "<gradient:#FFD700:#FFFFFF>Midnight Countdown</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> rang in the midnight countdown!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> faded away as the clock struck twelve..."
+    server-id: "SMP"
 
   champagne_toast:
     subcategory: "seasonal"
@@ -524,6 +640,7 @@ custom-join-messages:
     name: "<gradient:#FFF3B0:#DAA520>Champagne Toast</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> popped the champagne and joined the party!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> raised one last toast and headed out!"
+    server-id: "SMP"
 
   fireworks_eve:
     subcategory: "seasonal"
@@ -531,6 +648,7 @@ custom-join-messages:
     name: "<gradient:#FF4500:#FFD700>Fireworks Eve</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> lit up the New Year sky on arrival!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> drifted off with the fading embers!"
+    server-id: "SMP"
 
 
   # ---------- Skill Prestige Join / Leave Messages (All 42 Skills) ----------
@@ -540,6 +658,7 @@ custom-join-messages:
     name: "<aqua>Windwalker"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has vaulted gracefully into the realm!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sprinted off like a gust of wind!"
+    server-id: "SMP"
 
   skill_angling:
     subcategory: "special"
@@ -547,6 +666,7 @@ custom-join-messages:
     name: "<blue>Abyssal Angler"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has reeled in an entrance from the deep!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has cast off into distant waters!"
+    server-id: "SMP"
 
   skill_apiculture:
     subcategory: "special"
@@ -554,6 +674,7 @@ custom-join-messages:
     name: "<yellow>Hive Monarch"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived surrounded by a loyal swarm!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has buzzed back to the hive!"
+    server-id: "SMP"
 
   skill_archaeology:
     subcategory: "special"
@@ -561,6 +682,7 @@ custom-join-messages:
     name: "<gold>Relic Hunter"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has unearthed an ancient entrance!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has headed off to excavate lost ruins!"
+    server-id: "SMP"
 
   skill_architect:
     subcategory: "special"
@@ -568,6 +690,7 @@ custom-join-messages:
     name: "<gold>Grand Architect"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has laid the foundation and arrived!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has packed away their blueprints!"
+    server-id: "SMP"
 
   skill_astromancy:
     subcategory: "special"
@@ -575,6 +698,7 @@ custom-join-messages:
     name: "<light_purple>Astromancer"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has descended from a constellation!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has returned to the stars!"
+    server-id: "SMP"
 
   skill_axe:
     subcategory: "special"
@@ -582,6 +706,7 @@ custom-join-messages:
     name: "<red>Berserker"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has cleaved an entrance into the world!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sheathed their battleaxe and departed!"
+    server-id: "SMP"
 
   skill_bardcraft:
     subcategory: "special"
@@ -589,6 +714,7 @@ custom-join-messages:
     name: "<yellow>Grand Maestro"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has struck a triumphant chord arriving!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has played a final melodic note and left!"
+    server-id: "SMP"
 
   skill_blocking:
     subcategory: "special"
@@ -596,6 +722,7 @@ custom-join-messages:
     name: "<dark_aqua>Aegis Vanguard"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has raised their impenetrable shield!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has lowered their shield and rested!"
+    server-id: "SMP"
 
   skill_brewing:
     subcategory: "special"
@@ -603,6 +730,7 @@ custom-join-messages:
     name: "<dark_green>Grand Alchemist"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has brewed up a mystical entrance!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has evaporated in a plume of steam!"
+    server-id: "SMP"
 
   skill_cartomancy:
     subcategory: "special"
@@ -610,6 +738,7 @@ custom-join-messages:
     name: "<gradient:#F5F5DC:#5DADE2>Cartomancer</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has glided down on folded parchment wings!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished in a burst of black ink and paper!"
+    server-id: "SMP"
 
   skill_chronos:
     subcategory: "special"
@@ -617,6 +746,7 @@ custom-join-messages:
     name: "<gold>Chronowalker"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has stepped through the timeline!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has rewound back through time!"
+    server-id: "SMP"
 
   skill_crafting:
     subcategory: "special"
@@ -624,6 +754,7 @@ custom-join-messages:
     name: "<gray>Master Crafter"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has assembled a masterwork and entered!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has cleaned off the crafting bench!"
+    server-id: "SMP"
 
   skill_cryomancy:
     subcategory: "special"
@@ -631,6 +762,7 @@ custom-join-messages:
     name: "<gradient:#00E5FF:#FFFFFF>Cryomancer</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has crystallized out of the glacial frost!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has shattered into drifting snowflakes..."
+    server-id: "SMP"
 
   skill_culinary:
     subcategory: "special"
@@ -638,6 +770,7 @@ custom-join-messages:
     name: "<yellow>Iron Chef"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has served up a gourmet entrance!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has hung up the chef apron for the day!"
+    server-id: "SMP"
 
   skill_discovery:
     subcategory: "special"
@@ -645,6 +778,7 @@ custom-join-messages:
     name: "<green>Realm Cartographer"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has charted a path into the realm!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has journeyed past the known horizon!"
+    server-id: "SMP"
 
   skill_dungeoneering:
     subcategory: "special"
@@ -652,6 +786,7 @@ custom-join-messages:
     name: "<dark_purple>Catacomb Delver"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has returned from the deepest catacombs!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has plunged back into the dungeon depths!"
+    server-id: "SMP"
 
   skill_enchanting:
     subcategory: "special"
@@ -659,6 +794,7 @@ custom-join-messages:
     name: "<light_purple>Mystic Enchanter"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has materialized in glowing runes!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has dissolved into enchanting dust!"
+    server-id: "SMP"
 
   skill_excavation:
     subcategory: "special"
@@ -666,6 +802,7 @@ custom-join-messages:
     name: "<gold>Terraformer"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has shifted the earth and arrived!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has dug deep underground!"
+    server-id: "SMP"
 
   skill_geomancy:
     subcategory: "special"
@@ -673,6 +810,7 @@ custom-join-messages:
     name: "<gradient:#9D50BB:#C77DFF>Geomancer</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has shaken the earth and emerged from the geode!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sunk back into the stone!"
+    server-id: "SMP"
 
   skill_herbalism:
     subcategory: "special"
@@ -680,6 +818,7 @@ custom-join-messages:
     name: "<green>Flora Warden"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has blossomed into the server!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has retreated back to the fields!"
+    server-id: "SMP"
 
   skill_hunter:
     subcategory: "special"
@@ -687,6 +826,7 @@ custom-join-messages:
     name: "<red>Apex Predator"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has tracked their prey into the world!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished into the hunting grounds!"
+    server-id: "SMP"
 
   skill_kinetics:
     subcategory: "special"
@@ -694,6 +834,7 @@ custom-join-messages:
     name: "<aqua>Velocity Prime"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has rocketed in at sonic speeds!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has boosted away into the distance!"
+    server-id: "SMP"
 
   skill_magic:
     subcategory: "special"
@@ -701,6 +842,7 @@ custom-join-messages:
     name: "<dark_purple>Grand Archmage"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has stepped through an arcane rift!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has teleported to another plane!"
+    server-id: "SMP"
 
   skill_mimicry:
     subcategory: "special"
@@ -708,6 +850,7 @@ custom-join-messages:
     name: "<gradient:#55FF55:#FFD166:#FF595E>Mimic</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has shifted forms and crept into the realm!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has split apart and vanished into the dark!"
+    server-id: "SMP"
 
   skill_mycology:
     subcategory: "special"
@@ -715,6 +858,7 @@ custom-join-messages:
     name: "<dark_red>Spore Warden"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has sprouted from the fungal grove!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has dissolved into a cloud of spores!"
+    server-id: "SMP"
 
   skill_nether:
     subcategory: "special"
@@ -722,6 +866,7 @@ custom-join-messages:
     name: "<red>Nether Overlord"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has emerged from the nether flame!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has retreated back into the lava!"
+    server-id: "SMP"
 
   skill_pickaxe:
     subcategory: "special"
@@ -729,6 +874,7 @@ custom-join-messages:
     name: "<gray>Diamond Driller"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has broken through bedrock and entered!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has struck the Mother Lode and left!"
+    server-id: "SMP"
 
   skill_poltergeist:
     subcategory: "special"
@@ -736,6 +882,7 @@ custom-join-messages:
     name: "<gradient:#7B68EE:#E0FFFF>Poltergeist</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has drifted through the walls in a spectral dash!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished into thin air, leaving objects floating..."
+    server-id: "SMP"
 
   skill_pvp:
     subcategory: "special"
@@ -743,6 +890,7 @@ custom-join-messages:
     name: "<red>Grand Gladiator"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has stepped into the arena!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has claimed victory and left the arena!"
+    server-id: "SMP"
 
   skill_pyromancy:
     subcategory: "special"
@@ -750,6 +898,7 @@ custom-join-messages:
     name: "<gradient:#FF4500:#FFD700>Pyromancer</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has erupted in a blaze of firebolts!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished behind a billowing smoke screen!"
+    server-id: "SMP"
 
   skill_ranged:
     subcategory: "special"
@@ -757,6 +906,7 @@ custom-join-messages:
     name: "<green>Deadeye"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has hit the bullseye and joined!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished from the sniper perch!"
+    server-id: "SMP"
 
   skill_rift:
     subcategory: "special"
@@ -764,6 +914,7 @@ custom-join-messages:
     name: "<dark_purple>Riftwalker"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has torn through a spatial rift!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has folded space and vanished!"
+    server-id: "SMP"
 
   skill_seaborne:
     subcategory: "special"
@@ -771,6 +922,7 @@ custom-join-messages:
     name: "<blue>Tideborn"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has surged in with the high tide!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has washed back out to sea!"
+    server-id: "SMP"
 
   skill_stealth:
     subcategory: "special"
@@ -778,6 +930,7 @@ custom-join-messages:
     name: "<dark_gray>Shadowalker"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has emerged unnoticed from the dark..."
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has dissolved back into shadow..."
+    server-id: "SMP"
 
   skill_survivalism:
     subcategory: "special"
@@ -785,6 +938,7 @@ custom-join-messages:
     name: "<gold>Wilderness Legend"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has triumphed over the wilderness!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has set up camp under the night sky!"
+    server-id: "SMP"
 
   skill_sword:
     subcategory: "special"
@@ -792,6 +946,7 @@ custom-join-messages:
     name: "<white>Grand Blademaster"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has drawn their blade and entered!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sheathed their blade and walked away!"
+    server-id: "SMP"
 
   skill_taming:
     subcategory: "special"
@@ -799,6 +954,7 @@ custom-join-messages:
     name: "<green>Pack Alpha"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived leading the alpha pack!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has wandered off with their companions!"
+    server-id: "SMP"
 
   skill_tinkering:
     subcategory: "special"
@@ -806,6 +962,7 @@ custom-join-messages:
     name: "<dark_red>Clockwork Genius"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has powered on the contraption!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has powered down the machine and left!"
+    server-id: "SMP"
 
   skill_totemcraft:
     subcategory: "special"
@@ -813,6 +970,7 @@ custom-join-messages:
     name: "<gradient:#FFD700:#A3E635:#2ECC71>Totemwright</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has raised the war banner and arrived!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has retreated behind their totem wards!"
+    server-id: "SMP"
 
   skill_unarmed:
     subcategory: "special"
@@ -820,6 +978,7 @@ custom-join-messages:
     name: "<gold>Grand Monk"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has entered with bare fists and inner focus!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has bowed gracefully and departed!"
+    server-id: "SMP"
 
   skill_venomancy:
     subcategory: "special"
@@ -827,6 +986,7 @@ custom-join-messages:
     name: "<gradient:#39FF14:#0B6623>Venomancer</gradient>"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has slithered in with venom-tipped blades!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has dissolved into a toxic mist!"
+    server-id: "SMP"
 
 # Custom chat tags (brackets shown before player names)
 custom-chat-tags:
@@ -1261,90 +1421,217 @@ custom-chat-tags:
     price: 100
 
 
+  # ---------- Gens / Tycoon ----------
+  tycoon:
+    subcategory: "epic"
+    permission: "fstpchat.tag.tycoon"
+    name: "<gradient:#FFD700:#FBBF24:#F59E0B>Tycoon</gradient>"
+    tag: "<gradient:#FFD700:#FBBF24:#F59E0B>[ᴛʏᴄᴏᴏɴ] </gradient>"
+    price: 200
+    server-id: "gens"
+
+  millionaire:
+    subcategory: "epic"
+    permission: "fstpchat.tag.millionaire"
+    name: "<gradient:#10B981:#34D399:#6EE7B7>Millionaire</gradient>"
+    tag: "<gradient:#10B981:#34D399:#6EE7B7>[ᴍɪʟʟɪᴏɴᴀɪʀᴇ] </gradient>"
+    price: 250
+    server-id: "gens"
+
+  billionaire:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.billionaire"
+    name: "<gradient:#34D399:#A3E635:#FACC15>Billionaire</gradient>"
+    tag: "<gradient:#34D399:#A3E635:#FACC15>[ʙɪʟʟɪᴏɴᴀɪʀᴇ] </gradient>"
+    price: 500
+    server-id: "gens"
+
+  stonks:
+    subcategory: "epic"
+    permission: "fstpchat.tag.stonks"
+    name: "<gradient:#22C55E:#4ADE80:#BBF7D0>Stonks</gradient>"
+    tag: "<gradient:#22C55E:#4ADE80:#BBF7D0>[ꜱᴛᴏɴᴋꜱ] </gradient>"
+    price: 200
+    server-id: "gens"
+
+  profit:
+    subcategory: "rare"
+    permission: "fstpchat.tag.profit"
+    name: "<gradient:#4ADE80:#2DD4BF>Profit</gradient>"
+    tag: "<gradient:#4ADE80:#2DD4BF>[ᴘʀᴏꜰɪᴛ] </gradient>"
+    price: 150
+    server-id: "gens"
+
+  cash_cow:
+    subcategory: "rare"
+    permission: "fstpchat.tag.cash_cow"
+    name: "<gradient:#FBBF24:#F59E0B:#D97706>Cash Cow</gradient>"
+    tag: "<gradient:#FBBF24:#F59E0B:#D97706>[ᴄᴀꜱʜᴄᴏᴡ] </gradient>"
+    price: 150
+    server-id: "gens"
+
+  gen_lord:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.gen_lord"
+    name: "<gradient:#38BDF8:#6366F1:#A855F7>Gen Lord</gradient>"
+    tag: "<gradient:#38BDF8:#6366F1:#A855F7>[ɢᴇɴʟᴏʀᴅ] </gradient>"
+    price: 300
+    server-id: "gens"
+
+  grinder:
+    subcategory: "rare"
+    permission: "fstpchat.tag.grinder"
+    name: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>Grinder</gradient>"
+    tag: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>[ɢʀɪɴᴅᴇʀ] </gradient>"
+    price: 125
+    server-id: "gens"
+
+  rebirth:
+    subcategory: "epic"
+    permission: "fstpchat.tag.rebirth"
+    name: "<gradient:#EC4899:#D946EF:#8B5CF6>Rebirth</gradient>"
+    tag: "<gradient:#EC4899:#D946EF:#8B5CF6>[ʀᴇʙɪʀᴛʜ] </gradient>"
+    price: 250
+    server-id: "gens"
+
+  prestiged:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.prestiged"
+    name: "<gradient:#F43F5E:#FB7185:#FDBA74>Prestiged</gradient>"
+    tag: "<gradient:#F43F5E:#FB7185:#FDBA74>[ᴘʀᴇꜱᴛɪɢᴇᴅ] </gradient>"
+    price: 300
+    server-id: "gens"
+
+  afk_king:
+    subcategory: "rare"
+    permission: "fstpchat.tag.afk_king"
+    name: "<gradient:#818CF8:#A78BFA:#C4B5FD>AFK King</gradient>"
+    tag: "<gradient:#818CF8:#A78BFA:#C4B5FD>[ᴀꜰᴋᴋɪɴɢ] </gradient>"
+    price: 175
+    server-id: "gens"
+
+  sell_wand:
+    subcategory: "epic"
+    permission: "fstpchat.tag.sell_wand"
+    name: "<gradient:#FACC15:#FB923C:#F97316>Sell Wand</gradient>"
+    tag: "<gradient:#FACC15:#FB923C:#F97316>[ꜱᴇʟʟᴡᴀɴᴅ] </gradient>"
+    price: 225
+    server-id: "gens"
+
+  vaulted:
+    subcategory: "epic"
+    permission: "fstpchat.tag.vaulted"
+    name: "<gradient:#64748B:#CBD5E1:#FDE047>Vaulted</gradient>"
+    tag: "<gradient:#64748B:#CBD5E1:#FDE047>[ᴠᴀᴜʟᴛᴇᴅ] </gradient>"
+    price: 250
+    server-id: "gens"
+
+  monopoly:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.monopoly"
+    name: "<gradient:#EF4444:#F97316:#FACC15>Monopoly</gradient>"
+    tag: "<gradient:#EF4444:#F97316:#FACC15>[ᴍᴏɴᴏᴘᴏʟʏ] </gradient>"
+    price: 400
+    server-id: "gens"
+
   # ---------- Seasonal ----------
   spring:
     subcategory: "legendary"
     permission: "fstpchat.tag.spring"
     name: "<light_purple>Spring"
     tag: "<gradient:#FFB7C5:#FFF5D6:#98FB98>[ʙʟᴏssᴏᴍ] </gradient>"
+    server-id: "SMP"
 
   summer:
     subcategory: "legendary"
     permission: "fstpchat.tag.summer"
     name: "<yellow>Summer"
     tag: "<yellow>[sᴜɴ ᴋɪssᴇᴅ] "
+    server-id: "SMP"
 
   autumn:
     subcategory: "legendary"
     permission: "fstpchat.tag.autumn"
     name: "<gold>Autumn"
     tag: "<gradient:#FF8C00:#D97706:#8B4513>[ᴀᴜᴛᴜᴍɴ] </gradient>"
+    server-id: "SMP"
 
   autumn_leaffall:
     subcategory: "legendary"
     permission: "fstpchat.tag.autumn_leaffall"
     name: "<color:#D2691E>Leaf Fall"
     tag: "<gradient:#D2691E:#B5651D>[ʟᴇᴀꜰ ꜰᴀʟʟ] </gradient>"
+    server-id: "SMP"
 
   autumn_hearth:
     subcategory: "legendary"
     permission: "fstpchat.tag.autumn_hearth"
     name: "<color:#D2691E>Hearth"
     tag: "<gradient:#D2691E:#B9661D>[ʜᴇᴀʀᴛʜ] </gradient>"
+    server-id: "SMP"
 
   autumn_harvest:
     subcategory: "legendary"
     permission: "fstpchat.tag.autumn_harvest"
     name: "<color:#DAA520>Harvest"
     tag: "<gradient:#DAA520:#CE893C>[ʜᴀʀᴠᴇꜱᴛ] </gradient>"
+    server-id: "SMP"
 
   winter:
     subcategory: "legendary"
     permission: "fstpchat.tag.winter"
     name: "<aqua>Winter"
     tag: "<gradient:#B0E0E6:#FFFFFF>[ꜰʀᴏsᴛʙɪᴛᴛᴇɴ] </gradient>"
+    server-id: "SMP"
 
   blizzard:
     subcategory: "legendary"
     permission: "fstpchat.tag.blizzard"
     name: "<aqua>Blizzard"
     tag: "<gradient:#00FFFF:#E0FFFF>[ʙʟɪᴢᴢᴀʀᴅ] </gradient>"
+    server-id: "SMP"
 
   valentines:
     subcategory: "legendary"
     permission: "fstpchat.tag.valentines"
     name: "<light_purple>Valentine's"
     tag: "<gradient:#FF69B4:#FF0000>[ʟᴏᴠᴇʙᴜɢ] </gradient>"
+    server-id: "SMP"
 
   stpatricks:
     subcategory: "legendary"
     permission: "fstpchat.tag.stpatricks"
     name: "<green>St. Patrick's"
     tag: "<green>[ʟᴜᴄᴋʏ ᴄʟᴏᴠᴇʀ] "
+    server-id: "SMP"
 
   easter:
     subcategory: "legendary"
     permission: "fstpchat.tag.easter"
     name: "<yellow>Easter"
     tag: "<gradient:#FFD1DC:#FFFF99>[ᴇɢɢ ʜᴜɴᴛᴇʀ] </gradient>"
+    server-id: "SMP"
 
   aprilfools:
     subcategory: "legendary"
     permission: "fstpchat.tag.aprilfools"
     name: "<light_purple>April Fools'"
     tag: "<light_purple>[ᴘʀᴀɴᴋsᴛᴇʀ] "
+    server-id: "SMP"
 
   halloween:
     subcategory: "legendary"
     permission: "fstpchat.tag.halloween"
     name: "<gold>Halloween"
     tag: "<gradient:#FF7518:#D90429:#7209B7>[sᴘᴏᴏᴋʏ] </gradient>"
+    server-id: "SMP"
 
   halloween2:
     subcategory: "legendary"
     permission: "fstpchat.tag.halloween2"
     name: "<dark_purple>Halloween II"
     tag: "<gradient:#7209B7:#D90429:#FF5400>[ʜᴀᴜɴᴛᴇᴅ] </gradient>"
+    server-id: "SMP"
 
   ghost:
     subcategory: "epic"
@@ -1358,84 +1645,98 @@ custom-chat-tags:
     permission: "fstpchat.tag.bonfirenight"
     name: "<gold>Bonfire Night"
     tag: "<gradient:#FF4500:#FFD700>[ʙᴏɴꜰɪʀᴇ] </gradient>"
+    server-id: "SMP"
 
   christmas:
     subcategory: "legendary"
     permission: "fstpchat.tag.christmas"
     name: "<red>Christmas"
     tag: "<gradient:#D62828:#FFD166:#2A9D8F>[ꜰᴇsᴛɪᴠᴇ] </gradient>"
+    server-id: "SMP"
 
   santa:
     subcategory: "legendary"
     permission: "fstpchat.tag.santa"
     name: "<red>Santa"
     tag: "<gradient:#FF2400:#FF8FA3:#FFFFFF>[sᴀɴᴛᴀ] </gradient>"
+    server-id: "SMP"
 
   elf:
     subcategory: "legendary"
     permission: "fstpchat.tag.elf"
     name: "<green>Elf"
     tag: "<gradient:#2A9D8F:#FFD166:#E63946>[ᴇʟꜰ] </gradient>"
+    server-id: "SMP"
 
   reindeer:
     subcategory: "legendary"
     permission: "fstpchat.tag.reindeer"
     name: "<gold>Reindeer"
     tag: "<gradient:#D97706:#F59E0B:#EF4444>[ʀᴇɪɴᴅᴇᴇʀ] </gradient>"
+    server-id: "SMP"
 
   snowman:
     subcategory: "legendary"
     permission: "fstpchat.tag.snowman"
     name: "<white>Snowman"
     tag: "<gradient:#FFFFFF:#87CEEB>[sɴᴏᴡᴍᴀɴ] </gradient>"
+    server-id: "SMP"
 
   gingerbread:
     subcategory: "legendary"
     permission: "fstpchat.tag.gingerbread"
     name: "<#C68642>Gingerbread"
     tag: "<gradient:#C68642:#FFF8DC>[ɢɪɴɢᴇʀʙʀᴇᴀᴅ] </gradient>"
+    server-id: "SMP"
 
   candycane:
     subcategory: "legendary"
     permission: "fstpchat.tag.candycane"
     name: "<red>Candy Cane"
     tag: "<gradient:#FF2400:#FFFFFF>[ᴄᴀɴᴅʏ ᴄᴀɴᴇ] </gradient>"
+    server-id: "SMP"
 
   jingle:
     subcategory: "legendary"
     permission: "fstpchat.tag.jingle"
     name: "<gold>Jingle"
     tag: "<gradient:#FFD700:#FF4500>[ᴊɪɴɢʟᴇ] </gradient>"
+    server-id: "SMP"
 
   newyear:
     subcategory: "legendary"
     permission: "fstpchat.tag.newyear"
     name: "<gold>New Year"
     tag: "<gradient:#FFD700:#FFFFFF>[ɴᴇᴡ ʏᴇᴀʀ] </gradient>"
+    server-id: "SMP"
 
   countdown:
     subcategory: "legendary"
     permission: "fstpchat.tag.countdown"
     name: "<gradient:#FFD700:#C0C0C0>Countdown</gradient>"
     tag: "<gradient:#FFD700:#C0C0C0>[ᴄᴏᴜɴᴛᴅᴏᴡɴ] </gradient>"
+    server-id: "SMP"
 
   midnight:
     subcategory: "legendary"
     permission: "fstpchat.tag.midnight"
     name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight</gradient>"
     tag: "<gradient:#5B8CFF:#A5B4FC:#FFD700>[ᴍɪᴅɴɪɢʜᴛ] </gradient>"
+    server-id: "SMP"
 
   sparkler:
     subcategory: "legendary"
     permission: "fstpchat.tag.sparkler"
     name: "<gradient:#FFF8DC:#FFD700>Sparkler</gradient>"
     tag: "<gradient:#FFF8DC:#FFD700>[sᴘᴀʀᴋʟᴇʀ] </gradient>"
+    server-id: "SMP"
 
   celebration:
     subcategory: "legendary"
     permission: "fstpchat.tag.celebration"
     name: "<gradient:#FF69B4:#FF9F68:#FFD700>Celebration</gradient>"
     tag: "<gradient:#FF69B4:#FF9F68:#FFD700>[ᴄᴇʟᴇʙʀᴀᴛᴇ] </gradient>"
+    server-id: "SMP"
 
 
   # ---------- Skill Prestige Tags (Prestige 1 & 2 - 42 Skills) ----------
@@ -1444,504 +1745,588 @@ custom-chat-tags:
     permission: "fstpchat.tag.skill.agility.p1"
     name: "<aqua>Acrobat"
     tag: "<aqua>[ᴀᴄʀᴏʙᴀᴛ] "
+    server-id: "SMP"
 
   agility_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.agility.p2"
     name: "<gradient:#00FFFF:#FFFFFF>Windwalker"
     tag: "<gradient:#00FFFF:#FFFFFF>[ᴡɪɴᴅᴡᴀʟᴋᴇʀ] </gradient>"
+    server-id: "SMP"
 
   angling_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.angling.p1"
     name: "<blue>Angler"
     tag: "<blue>[ᴀɴɢʟᴇʀ] "
+    server-id: "SMP"
 
   angling_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.angling.p2"
     name: "<gradient:#00CFFF:#001F3F>Abyssal Hook"
     tag: "<gradient:#00CFFF:#001F3F>[ᴀʙʏssᴀʟ ʜᴏᴏᴋ] </gradient>"
+    server-id: "SMP"
 
   apiculture_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.apiculture.p1"
     name: "<yellow>Apiarist"
     tag: "<yellow>[ᴀᴘɪᴀʀɪsᴛ] "
+    server-id: "SMP"
 
   apiculture_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.apiculture.p2"
     name: "<gradient:#FFD700:#FFA500>Hive Monarch"
     tag: "<gradient:#FFD700:#FFA500>[ʜɪᴠᴇ ᴍᴏɴᴀʀᴄʜ] </gradient>"
+    server-id: "SMP"
 
   archaeology_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.archaeology.p1"
     name: "<gold>Archaeologist"
     tag: "<gold>[ᴀʀᴄʜᴀᴇᴏʟᴏɢɪsᴛ] "
+    server-id: "SMP"
 
   archaeology_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.archaeology.p2"
     name: "<gradient:#EDC9AF:#B8860B>Relic Seeker"
     tag: "<gradient:#EDC9AF:#B8860B>[ʀᴇʟɪᴄ sᴇᴇᴋᴇʀ] </gradient>"
+    server-id: "SMP"
 
   architect_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.architect.p1"
     name: "<gold>Architect"
     tag: "<gold>[ᴀʀᴄʜɪᴛᴇᴄᴛ] "
+    server-id: "SMP"
 
   architect_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.architect.p2"
     name: "<gradient:#FFD700:#B8860B>Grand Creator"
     tag: "<gradient:#FFD700:#B8860B>[ɢʀᴀɴᴅ ᴄʀᴇᴀᴛᴏʀ] </gradient>"
+    server-id: "SMP"
 
   astromancy_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.astromancy.p1"
     name: "<light_purple>Stargazer"
     tag: "<light_purple>[sᴛᴀʀɢᴀᴢᴇʀ] "
+    server-id: "SMP"
 
   astromancy_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.astromancy.p2"
     name: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>Celestial Archon"
     tag: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>[ᴄᴇʟᴇsᴛɪᴀʟ ᴀʀᴄʜᴏɴ] </gradient>"
+    server-id: "SMP"
 
   axe_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.axe.p1"
     name: "<red>Woodsman"
     tag: "<red>[ᴡᴏᴏᴅsᴍᴀɴ] "
+    server-id: "SMP"
 
   axe_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.axe.p2"
     name: "<gradient:#FF4500:#8B0000>Berserker"
     tag: "<gradient:#FF4500:#8B0000>[ʙᴇʀsᴇʀᴋᴇʀ] </gradient>"
+    server-id: "SMP"
 
   bardcraft_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.bardcraft.p1"
     name: "<yellow>Troubadour"
     tag: "<yellow>[ᴛʀᴏᴜʙᴀᴅᴏᴜʀ] "
+    server-id: "SMP"
 
   bardcraft_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.bardcraft.p2"
     name: "<gradient:#FF69B4:#FFD700>Maestro"
     tag: "<gradient:#FF69B4:#FFD700>[ᴍᴀᴇsᴛʀᴏ] </gradient>"
+    server-id: "SMP"
 
   blocking_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.blocking.p1"
     name: "<dark_aqua>Shieldbearer"
     tag: "<dark_aqua>[sʜɪᴇʟᴅʙᴇᴀʀᴇʀ] "
+    server-id: "SMP"
 
   blocking_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.blocking.p2"
     name: "<gradient:#5DADE2:#2C3E50>Aegis Vanguard"
     tag: "<gradient:#5DADE2:#2C3E50>[ᴀᴇɢɪs ᴠᴀɴɢᴜᴀʀᴅ] </gradient>"
+    server-id: "SMP"
 
   brewing_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.brewing.p1"
     name: "<dark_green>Brewer"
     tag: "<dark_green>[ʙʀᴇᴡᴇʀ] "
+    server-id: "SMP"
 
   brewing_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.brewing.p2"
     name: "<gradient:#39FF14:#008000>Grand Alchemist"
     tag: "<gradient:#39FF14:#008000>[ɢʀᴀɴᴅ ᴀʟᴄʜᴇᴍɪsᴛ] </gradient>"
+    server-id: "SMP"
 
   cartomancy_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.cartomancy.p1"
     name: "<white>Origamist"
     tag: "<white>[ᴏʀɪɢᴀᴍɪsᴛ] "
+    server-id: "SMP"
 
   cartomancy_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.cartomancy.p2"
     name: "<gradient:#F5F5DC:#5DADE2>Cartomancer</gradient>"
     tag: "<gradient:#F5F5DC:#5DADE2>[ᴄᴀʀᴛᴏᴍᴀɴᴄᴇʀ] </gradient>"
+    server-id: "SMP"
 
   chronos_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.chronos.p1"
     name: "<gold>Timekeeper"
     tag: "<gold>[ᴛɪᴍᴇᴋᴇᴇᴘᴇʀ] "
+    server-id: "SMP"
 
   chronos_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.chronos.p2"
     name: "<gradient:#FFD700:#FF6B6B:#9D4EDD>Chronowarp"
     tag: "<gradient:#FFD700:#FF6B6B:#9D4EDD>[ᴄʜʀᴏɴᴏᴡᴀʀᴘ] </gradient>"
+    server-id: "SMP"
 
   crafting_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.crafting.p1"
     name: "<gray>Artisan"
     tag: "<gray>[ᴀʀᴛɪsᴀɴ] "
+    server-id: "SMP"
 
   crafting_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.crafting.p2"
     name: "<gradient:#FFD700:#C0C0C0>Master Crafter"
     tag: "<gradient:#FFD700:#C0C0C0>[ᴍᴀsᴛᴇʀ ᴄʀᴀꜰᴛᴇʀ] </gradient>"
+    server-id: "SMP"
 
   cryomancy_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.cryomancy.p1"
     name: "<aqua>Frostbinder"
     tag: "<aqua>[ꜰʀᴏsᴛʙɪɴᴅᴇʀ] "
+    server-id: "SMP"
 
   cryomancy_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.cryomancy.p2"
     name: "<gradient:#00E5FF:#FFFFFF>Cryomancer</gradient>"
     tag: "<gradient:#00E5FF:#FFFFFF>[ᴄʀʏᴏᴍᴀɴᴄᴇʀ] </gradient>"
+    server-id: "SMP"
 
   culinary_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.culinary.p1"
     name: "<yellow>Culinary Artist"
     tag: "<yellow>[ᴄʜᴇꜰ] "
+    server-id: "SMP"
 
   culinary_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.culinary.p2"
     name: "<gradient:#FFA500:#FF4500>Iron Chef"
     tag: "<gradient:#FFA500:#FF4500>[ɪʀᴏɴ ᴄʜᴇꜰ] </gradient>"
+    server-id: "SMP"
 
   discovery_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.discovery.p1"
     name: "<green>Pathfinder"
     tag: "<green>[ᴘᴀᴛʜꜰɪɴᴅᴇʀ] "
+    server-id: "SMP"
 
   discovery_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.discovery.p2"
     name: "<gradient:#00FFAA:#008000>Realm Cartographer"
     tag: "<gradient:#00FFAA:#008000>[ᴄᴀʀᴛᴏɢʀᴀᴘʜᴇʀ] </gradient>"
+    server-id: "SMP"
 
   dungeoneering_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.dungeoneering.p1"
     name: "<dark_purple>Dungeon Delver"
     tag: "<dark_purple>[ᴅᴇʟᴠᴇʀ] "
+    server-id: "SMP"
 
   dungeoneering_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.dungeoneering.p2"
     name: "<gradient:#6A0DAD:#B5179E:#FF0055>Catacomb Lord"
     tag: "<gradient:#6A0DAD:#B5179E:#FF0055>[ᴄᴀᴛᴀᴄᴏᴍʙ ʟᴏʀᴅ] </gradient>"
+    server-id: "SMP"
 
   enchanting_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.enchanting.p1"
     name: "<light_purple>Arcanist"
     tag: "<light_purple>[ᴀʀᴄᴀɴɪsᴛ] "
+    server-id: "SMP"
 
   enchanting_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.enchanting.p2"
     name: "<gradient:#FF00FF:#8A2BE2>Mystic Enchanter"
     tag: "<gradient:#FF00FF:#8A2BE2>[ᴍʏsᴛɪᴄ ᴇɴᴄʜᴀɴᴛᴇʀ] </gradient>"
+    server-id: "SMP"
 
   excavation_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.excavation.p1"
     name: "<gold>Excavator"
     tag: "<gold>[ᴇxᴄᴀᴠᴀᴛᴏʀ] "
+    server-id: "SMP"
 
   excavation_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.excavation.p2"
     name: "<gradient:#C2874A:#EDC9AF>Terraformer"
     tag: "<gradient:#C2874A:#EDC9AF>[ᴛᴇʀʀᴀꜰᴏʀᴍᴇʀ] </gradient>"
+    server-id: "SMP"
 
   geomancy_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.geomancy.p1"
     name: "<#9D65C9>Stoneweaver"
     tag: "<#9D65C9>[sᴛᴏɴᴇᴡᴇᴀᴠᴇʀ] "
+    server-id: "SMP"
 
   geomancy_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.geomancy.p2"
     name: "<gradient:#9D50BB:#C77DFF>Geomancer</gradient>"
     tag: "<gradient:#9D50BB:#C77DFF>[ɢᴇᴏᴍᴀɴᴄᴇʀ] </gradient>"
+    server-id: "SMP"
 
   herbalism_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.herbalism.p1"
     name: "<green>Herbalist"
     tag: "<green>[ʜᴇʀʙᴀʟɪsᴛ] "
+    server-id: "SMP"
 
   herbalism_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.herbalism.p2"
     name: "<gradient:#63D471:#0B6623>Flora Warden"
     tag: "<gradient:#63D471:#0B6623>[ꜰʟᴏʀᴀ ᴡᴀʀᴅᴇɴ] </gradient>"
+    server-id: "SMP"
 
   hunter_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.hunter.p1"
     name: "<red>Tracker"
     tag: "<red>[ᴛʀᴀᴄᴋᴇʀ] "
+    server-id: "SMP"
 
   hunter_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.hunter.p2"
     name: "<gradient:#FF0000:#3B3B3B>Apex Predator"
     tag: "<gradient:#FF0000:#3B3B3B>[ᴀᴘᴇx ᴘʀᴇᴅᴀᴛᴏʀ] </gradient>"
+    server-id: "SMP"
 
   kinetics_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.kinetics.p1"
     name: "<aqua>Kineticist"
     tag: "<aqua>[ᴋɪɴᴇᴛɪᴄɪsᴛ] "
+    server-id: "SMP"
 
   kinetics_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.kinetics.p2"
     name: "<gradient:#00FFFF:#00F5D4:#39FF14>Velocity Prime"
     tag: "<gradient:#00FFFF:#00F5D4:#39FF14>[ᴠᴇʟᴏᴄɪᴛʏ ᴘʀɪᴍᴇ] </gradient>"
+    server-id: "SMP"
 
   magic_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.magic.p1"
     name: "<dark_purple>Mage"
     tag: "<dark_purple>[ᴍᴀɢᴇ] "
+    server-id: "SMP"
 
   magic_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.magic.p2"
     name: "<gradient:#9966CC:#E0B0FF>Archmage"
     tag: "<gradient:#9966CC:#E0B0FF>[ᴀʀᴄʜᴍᴀɢᴇ] </gradient>"
+    server-id: "SMP"
 
   mimicry_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.mimicry.p1"
     name: "<green>Shapeshifter"
     tag: "<green>[sʜᴀᴘᴇsʜɪꜰᴛᴇʀ] "
+    server-id: "SMP"
 
   mimicry_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.mimicry.p2"
     name: "<gradient:#55FF55:#FFD166:#FF595E>Mimic</gradient>"
     tag: "<gradient:#55FF55:#FFD166:#FF595E>[ᴍɪᴍɪᴄ] </gradient>"
+    server-id: "SMP"
 
   mycology_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.mycology.p1"
     name: "<dark_red>Mycologist"
     tag: "<dark_red>[ᴍʏᴄᴏʟᴏɢɪsᴛ] "
+    server-id: "SMP"
 
   mycology_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.mycology.p2"
     name: "<gradient:#800020:#9966CC>Spore Warden"
     tag: "<gradient:#800020:#9966CC>[sᴘᴏʀᴇ ᴡᴀʀᴅᴇɴ] </gradient>"
+    server-id: "SMP"
 
   nether_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.nether.p1"
     name: "<red>Hellwalker"
     tag: "<red>[ʜᴇʟʟᴡᴀʟᴋᴇʀ] "
+    server-id: "SMP"
 
   nether_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.nether.p2"
     name: "<gradient:#FF4500:#8B0000>Nether Overlord"
     tag: "<gradient:#FF4500:#8B0000>[ɴᴇᴛʜᴇʀ ᴏᴠᴇʀʟᴏʀᴅ] </gradient>"
+    server-id: "SMP"
 
   pickaxe_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.pickaxe.p1"
     name: "<gray>Prospector"
     tag: "<gray>[ᴘʀᴏsᴘᴇᴄᴛᴏʀ] "
+    server-id: "SMP"
 
   pickaxe_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.pickaxe.p2"
     name: "<gradient:#00FFFF:#A8F9FF:#FFD700>Diamond Driller"
     tag: "<gradient:#00FFFF:#A8F9FF:#FFD700>[ᴅɪᴀᴍᴏɴᴅ ᴅʀɪʟʟᴇʀ] </gradient>"
+    server-id: "SMP"
 
   poltergeist_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.poltergeist.p1"
     name: "<dark_aqua>Haunter"
     tag: "<dark_aqua>[ʜᴀᴜɴᴛᴇʀ] "
+    server-id: "SMP"
 
   poltergeist_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.poltergeist.p2"
     name: "<gradient:#7B68EE:#E0FFFF>Poltergeist</gradient>"
     tag: "<gradient:#7B68EE:#E0FFFF>[ᴘᴏʟᴛᴇʀɢᴇɪsᴛ] </gradient>"
+    server-id: "SMP"
 
   pvp_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.pvp.p1"
     name: "<red>Duelist"
     tag: "<red>[ᴅᴜᴇʟɪsᴛ] "
+    server-id: "SMP"
 
   pvp_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.pvp.p2"
     name: "<gradient:#FF0000:#8B0000>Gladiator"
     tag: "<gradient:#FF0000:#8B0000>[ɢʟᴀᴅɪᴀᴛᴏʀ] </gradient>"
+    server-id: "SMP"
 
   pyromancy_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.pyromancy.p1"
     name: "<gold>Kindler"
     tag: "<gold>[ᴋɪɴᴅʟᴇʀ] "
+    server-id: "SMP"
 
   pyromancy_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.pyromancy.p2"
     name: "<gradient:#FF4500:#FFD700>Pyromancer</gradient>"
     tag: "<gradient:#FF4500:#FFD700>[ᴘʏʀᴏᴍᴀɴᴄᴇʀ] </gradient>"
+    server-id: "SMP"
 
   ranged_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.ranged.p1"
     name: "<green>Marksman"
     tag: "<green>[ᴍᴀʀᴋsᴍᴀɴ] "
+    server-id: "SMP"
 
   ranged_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.ranged.p2"
     name: "<gradient:#7CFC00:#006400>Deadeye"
     tag: "<gradient:#7CFC00:#006400>[ᴅᴇᴀᴅᴇʏᴇ] </gradient>"
+    server-id: "SMP"
 
   rift_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.rift.p1"
     name: "<dark_purple>Rift Strider"
     tag: "<dark_purple>[ʀɪꜰᴛ sᴛʀɪᴅᴇʀ] "
+    server-id: "SMP"
 
   rift_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.rift.p2"
     name: "<gradient:#FF00FF:#4B0082>Dimensional Shifter"
     tag: "<gradient:#FF00FF:#4B0082>[ᴅɪᴍᴇɴsɪᴏɴᴀʟ] </gradient>"
+    server-id: "SMP"
 
   seaborne_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.seaborne.p1"
     name: "<blue>Mariner"
     tag: "<blue>[ᴍᴀʀɪɴᴇʀ] "
+    server-id: "SMP"
 
   seaborne_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.seaborne.p2"
     name: "<gradient:#00CFFF:#001F3F>Tidecaller"
     tag: "<gradient:#00CFFF:#001F3F>[ᴛɪᴅᴇᴄᴀʟʟᴇʀ] </gradient>"
+    server-id: "SMP"
 
   stealth_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.stealth.p1"
     name: "<dark_gray>Shadow"
     tag: "<dark_gray>[sʜᴀᴅᴏᴡ] "
+    server-id: "SMP"
 
   stealth_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.stealth.p2"
     name: "<gradient:#ADB5BD:#6C757D:#343A40>Phantom"
     tag: "<gradient:#ADB5BD:#6C757D:#343A40>[ᴘʜᴀɴᴛᴏᴍ] </gradient>"
+    server-id: "SMP"
 
   survivalism_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.survivalism.p1"
     name: "<gold>Survivor"
     tag: "<gold>[sᴜʀᴠɪᴠᴏʀ] "
+    server-id: "SMP"
 
   survivalism_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.survivalism.p2"
     name: "<gradient:#E9C46A:#52B788:#1B4332>Wilderness Legend"
     tag: "<gradient:#E9C46A:#52B788:#1B4332>[ᴡɪʟᴅᴇʀɴᴇss ʟᴇɢᴇɴᴅ] </gradient>"
+    server-id: "SMP"
 
   sword_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.sword.p1"
     name: "<white>Swordsman"
     tag: "<white>[sᴡᴏʀᴅsᴍᴀɴ] "
+    server-id: "SMP"
 
   sword_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.sword.p2"
     name: "<gradient:#FFFFFF:#B0E0E6>Blademaster"
     tag: "<gradient:#FFFFFF:#B0E0E6>[ʙʟᴀᴅᴇᴍᴀsᴛᴇʀ] </gradient>"
+    server-id: "SMP"
 
   taming_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.taming.p1"
     name: "<green>Beast Whisperer"
     tag: "<green>[ʙᴇᴀsᴛ ᴡʜɪsᴘᴇʀᴇʀ] "
+    server-id: "SMP"
 
   taming_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.taming.p2"
     name: "<gradient:#F4D03F:#52BE80:#1E8449>Pack Alpha"
     tag: "<gradient:#F4D03F:#52BE80:#1E8449>[ᴘᴀᴄᴋ ᴀʟᴘʜᴀ] </gradient>"
+    server-id: "SMP"
 
   tinkering_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.tinkering.p1"
     name: "<dark_red>Tinkerer"
     tag: "<dark_red>[ᴛɪɴᴋᴇʀᴇʀ] "
+    server-id: "SMP"
 
   tinkering_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.tinkering.p2"
     name: "<gradient:#FF0000:#FFD700>Clockwork Genius"
     tag: "<gradient:#FF0000:#FFD700>[ᴄʟᴏᴄᴋᴡᴏʀᴋ] </gradient>"
+    server-id: "SMP"
 
   totemcraft_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.totemcraft.p1"
     name: "<yellow>Wardkeeper"
     tag: "<yellow>[ᴡᴀʀᴅᴋᴇᴇᴘᴇʀ] "
+    server-id: "SMP"
 
   totemcraft_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.totemcraft.p2"
     name: "<gradient:#FFD700:#A3E635:#2ECC71>Totemwright</gradient>"
     tag: "<gradient:#FFD700:#A3E635:#2ECC71>[ᴛᴏᴛᴇᴍᴡʀɪɢʜᴛ] </gradient>"
+    server-id: "SMP"
 
   unarmed_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.unarmed.p1"
     name: "<gold>Brawler"
     tag: "<gold>[ʙʀᴀᴡʟᴇʀ] "
+    server-id: "SMP"
 
   unarmed_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.unarmed.p2"
     name: "<gradient:#FF4500:#FFA500>Grand Monk"
     tag: "<gradient:#FF4500:#FFA500>[ɢʀᴀɴᴅ ᴍᴏɴᴋ] </gradient>"
+    server-id: "SMP"
 
   venomancy_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.venomancy.p1"
     name: "<dark_green>Toxinist"
     tag: "<dark_green>[ᴛᴏxɪɴɪsᴛ] "
+    server-id: "SMP"
 
   venomancy_p2:
     subcategory: "legendary"
     permission: "fstpchat.tag.skill.venomancy.p2"
     name: "<gradient:#39FF14:#0B6623>Venomancer</gradient>"
     tag: "<gradient:#39FF14:#0B6623>[ᴠᴇɴᴏᴍᴀɴᴄᴇʀ] </gradient>"
+    server-id: "SMP"
 
 # Custom chat colors (color of message text)
 custom-chat-colors:
@@ -2184,78 +2569,139 @@ custom-chat-colors:
     price: 50
 
 
+  # ---------- Gens / Tycoon ----------
+  liquid_gold:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.liquid_gold"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Liquid Gold</gradient>"
+    color: "<gradient:#FEF08A:#FACC15:#D97706>"
+    price: 175
+    server-id: "gens"
+
+  cash_green:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.cash_green"
+    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Green</gradient>"
+    color: "<gradient:#16A34A:#22C55E:#86EFAC>"
+    price: 150
+    server-id: "gens"
+
+  tycoon_wealth:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.tycoon_wealth"
+    name: "<gradient:#34D399:#A3E635:#FACC15>Tycoon Wealth</gradient>"
+    color: "<gradient:#34D399:#A3E635:#FACC15>"
+    price: 200
+    server-id: "gens"
+
+  rebirth_neon:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.rebirth_neon"
+    name: "<gradient:#C084FC:#E879F9:#F472B6>Rebirth Neon</gradient>"
+    color: "<gradient:#C084FC:#E879F9:#F472B6>"
+    price: 200
+    server-id: "gens"
+
+  industrial_steel:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.industrial_steel"
+    name: "<gradient:#94A3B8:#CBD5E1:#F59E0B>Industrial Steel</gradient>"
+    color: "<gradient:#94A3B8:#CBD5E1:#F59E0B>"
+    price: 150
+    server-id: "gens"
+
+  overclock:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.overclock"
+    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock</gradient>"
+    color: "<gradient:#38BDF8:#22D3EE:#4ADE80>"
+    price: 175
+    server-id: "gens"
+
   # ---------- Seasonal ----------
   summer:
     subcategory: "holiday"
     permission: "fstpchat.colour.summer"
     name: "<#FFD700>Summer"
     color: "<#FFD700>"
+    server-id: "SMP"
 
   valentines:
     subcategory: "holiday"
     permission: "fstpchat.colour.valentines"
     name: "<#FF69B4>Valentines"
     color: "<#FF69B4>"
+    server-id: "SMP"
 
   stpatricks:
     subcategory: "holiday"
     permission: "fstpchat.colour.stpatricks"
     name: "<#2E8B57>St Patricks"
     color: "<#2E8B57>"
+    server-id: "SMP"
 
   easter:
     subcategory: "holiday"
     permission: "fstpchat.colour.easter"
     name: "<gradient:#FFF6B7:#FAD2E1:#C9A0FF>Easter</gradient>"
     color: "<gradient:#FFF6B7:#FAD2E1:#C9A0FF>"
+    server-id: "SMP"
 
   halloween:
     subcategory: "holiday"
     permission: "fstpchat.colour.halloween"
     name: "<#FF7518>Halloween"
     color: "<#FF7518>"
+    server-id: "SMP"
 
   bonfirenight:
     subcategory: "holiday"
     permission: "fstpchat.colour.bonfirenight"
     name: "<gradient:#FF4500:#8B0000>Bonfire Night"
     color: "<gradient:#FF4500:#8B0000>"
+    server-id: "SMP"
 
   christmas:
     subcategory: "holiday"
     permission: "fstpchat.colour.christmas"
     name: "<gradient:#D62828:#FFD166:#2A9D8F>Christmas</gradient>"
     color: "<gradient:#D62828:#FFD166:#2A9D8F>"
+    server-id: "SMP"
 
   newyear:
     subcategory: "holiday"
     permission: "fstpchat.colour.newyear"
     name: "<gradient:#FFD700:#C0C0C0>New Year"
     color: "<gradient:#FFD700:#C0C0C0>"
+    server-id: "SMP"
 
   sparkler:
     subcategory: "holiday"
     permission: "fstpchat.colour.sparkler"
     name: "<gradient:#FFF8DC:#FFA500>Sparkler</gradient>"
     color: "<gradient:#FFF8DC:#FFA500>"
+    server-id: "SMP"
 
   midnight_gold:
     subcategory: "holiday"
     permission: "fstpchat.colour.midnight_gold"
     name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight Gold</gradient>"
     color: "<gradient:#5B8CFF:#A5B4FC:#FFD700>"
+    server-id: "SMP"
 
   champagne:
     subcategory: "holiday"
     permission: "fstpchat.colour.champagne"
     name: "<gradient:#FFF3B0:#DAA520>Champagne</gradient>"
     color: "<gradient:#FFF3B0:#DAA520>"
+    server-id: "SMP"
 
   chinesenewyear:
     subcategory: "holiday"
     permission: "fstpchat.colour.chinesenewyear"
     name: "<gradient:#FF0000:#FFD700>Chinese New Year"
     color: "<gradient:#FF0000:#FFD700>"
+    server-id: "SMP"
 
 # Custom name colours
 custom-name-colours:
@@ -2687,114 +3133,197 @@ custom-name-colours:
     price: 100
 
 
+  # ---------- Gens / Tycoon ----------
+  liquid_gold:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.liquid_gold"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Liquid Gold</gradient>"
+    colour: "<gradient:#FEF08A:#FACC15:#D97706>"
+    price: 175
+    server-id: "gens"
+
+  cash_green:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cash_green"
+    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Green</gradient>"
+    colour: "<gradient:#16A34A:#22C55E:#86EFAC>"
+    price: 150
+    server-id: "gens"
+
+  billionaire_shine:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.billionaire_shine"
+    name: "<gradient:#34D399:#A3E635:#FACC15>Billionaire Shine</gradient>"
+    colour: "<gradient:#34D399:#A3E635:#FACC15>"
+    price: 250
+    server-id: "gens"
+
+  gen_overclock:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.gen_overclock"
+    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Gen Overclock</gradient>"
+    colour: "<gradient:#38BDF8:#22D3EE:#4ADE80>"
+    price: 175
+    server-id: "gens"
+
+  rebirth_aura:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.rebirth_aura"
+    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Aura</gradient>"
+    colour: "<gradient:#A855F7:#E879F9:#F472B6>"
+    price: 200
+    server-id: "gens"
+
+  vault_platinum:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.vault_platinum"
+    name: "<gradient:#94A3B8:#E2E8F0:#FFFFFF>Vault Platinum</gradient>"
+    colour: "<gradient:#94A3B8:#E2E8F0:#FFFFFF>"
+    price: 200
+    server-id: "gens"
+
+  industrial_forge:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.industrial_forge"
+    name: "<gradient:#F59E0B:#EA580C:#B45309>Industrial Forge</gradient>"
+    colour: "<gradient:#F59E0B:#EA580C:#B45309>"
+    price: 175
+    server-id: "gens"
+
+  diamond_tycoon:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.diamond_tycoon"
+    name: "<gradient:#67E8F9:#38BDF8:#6366F1>Diamond Tycoon</gradient>"
+    colour: "<gradient:#67E8F9:#38BDF8:#6366F1>"
+    price: 225
+    server-id: "gens"
+
   # ---------- Seasonal ----------
   spring:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.spring"
     name: "<gradient:#FFB7C5:#FFF5D6:#98FB98>Spring</gradient>"
     colour: "<gradient:#FFB7C5:#FFF5D6:#98FB98>"
+    server-id: "SMP"
 
   summer:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.summer"
     name: "<gradient:#FFD700:#FF7F50>Summer</gradient>"
     colour: "<gradient:#FFD700:#FF7F50>"
+    server-id: "SMP"
 
   autumn:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.autumn"
     name: "<gradient:#FF8C00:#D97706:#8B4513>Autumn</gradient>"
     colour: "<gradient:#FF8C00:#D97706:#8B4513>"
+    server-id: "SMP"
 
   winter:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.winter"
     name: "<gradient:#B0E0E6:#FFFFFF>Winter</gradient>"
     colour: "<gradient:#B0E0E6:#FFFFFF>"
+    server-id: "SMP"
 
   blizzard:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.blizzard"
     name: "<gradient:#00E5FF:#B8F2FF:#FFFFFF>Blizzard</gradient>"
     colour: "<gradient:#00E5FF:#B8F2FF:#FFFFFF>"
+    server-id: "SMP"
 
   aurora:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.aurora"
     name: "<gradient:#00FFAA:#00D4FF:#7B68EE>Aurora</gradient>"
     colour: "<gradient:#00FFAA:#00D4FF:#7B68EE>"
+    server-id: "SMP"
 
   valentines:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.valentines"
     name: "<gradient:#FF69B4:#FF1493>Valentine's</gradient>"
     colour: "<gradient:#FF69B4:#FF1493>"
+    server-id: "SMP"
 
   stpatricks:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.stpatricks"
     name: "<gradient:#2E8B57:#7CFC00>St. Patrick's</gradient>"
     colour: "<gradient:#2E8B57:#7CFC00>"
+    server-id: "SMP"
 
   easter:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.easter"
     name: "<gradient:#FFF6B7:#FAD2E1:#C9A0FF>Easter</gradient>"
     colour: "<gradient:#FFF6B7:#FAD2E1:#C9A0FF>"
+    server-id: "SMP"
 
   halloween:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.halloween"
     name: "<gradient:#FF7518:#D90429:#7209B7>Halloween</gradient>"
     colour: "<gradient:#FF7518:#D90429:#7209B7>"
+    server-id: "SMP"
 
   haunted:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.haunted"
     name: "<gradient:#7209B7:#D90429:#FF5400>Haunted</gradient>"
     colour: "<gradient:#7209B7:#D90429:#FF5400>"
+    server-id: "SMP"
 
   bonfirenight:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.bonfirenight"
     name: "<gradient:#FF4500:#FFA500:#FFD700>Bonfire Night</gradient>"
     colour: "<gradient:#FF4500:#FFA500:#FFD700>"
+    server-id: "SMP"
 
   christmas:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.christmas"
     name: "<gradient:#D62828:#FFD166:#2A9D8F>Christmas</gradient>"
     colour: "<gradient:#D62828:#FFD166:#2A9D8F>"
+    server-id: "SMP"
 
   santa:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.santa"
     name: "<gradient:#FF2400:#FF8FA3:#FFFFFF>Santa</gradient>"
     colour: "<gradient:#FF2400:#FF8FA3:#FFFFFF>"
+    server-id: "SMP"
 
   newyear:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.newyear"
     name: "<gradient:#FFD700:#F8FAFC:#C0C0C0>New Year</gradient>"
     colour: "<gradient:#FFD700:#F8FAFC:#C0C0C0>"
+    server-id: "SMP"
 
   midnight_gold:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.midnight_gold"
     name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight Gold</gradient>"
     colour: "<gradient:#5B8CFF:#A5B4FC:#FFD700>"
+    server-id: "SMP"
 
   champagne:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.champagne"
     name: "<gradient:#FFF3B0:#DAA520>Champagne</gradient>"
     colour: "<gradient:#FFF3B0:#DAA520>"
+    server-id: "SMP"
 
   chinesenewyear:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.chinesenewyear"
     name: "<gradient:#FF0000:#FF6B00:#FFD700>Chinese New Year</gradient>"
     colour: "<gradient:#FF0000:#FF6B00:#FFD700>"
+    server-id: "SMP"
 
 # Custom arrow trail cosmetics
 custom-arrow-effects:
@@ -3080,30 +3609,67 @@ custom-arrow-effects:
     price: 500
 
 
+  # ---------- Gens / Tycoon ----------
+  coin_arrows:
+    permission: "fstpchat.arroweffect.coin_arrows"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Coin Arrows</gradient>"
+    icon: "GOLD_NUGGET"
+    description: "Trails glinting gold coin sparks and chimes with wealth on impact."
+    price: 450
+    server-id: "gens"
+
+  cash_arrows:
+    permission: "fstpchat.arroweffect.cash_arrows"
+    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Arrows</gradient>"
+    icon: "EMERALD"
+    description: "Rains crisp emerald bills and lucky sparkles wherever your arrow lands."
+    price: 450
+    server-id: "gens"
+
+  overclock_arrows:
+    permission: "fstpchat.arroweffect.overclock_arrows"
+    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock Arrows</gradient>"
+    icon: "LIGHTNING_ROD"
+    description: "Supercharges every shot with high-voltage cyan generator arcs."
+    price: 550
+    server-id: "gens"
+
+  rebirth_arrows:
+    permission: "fstpchat.arroweffect.rebirth_arrows"
+    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Arrows</gradient>"
+    icon: "AMETHYST_CLUSTER"
+    description: "Blasts cosmic magenta rebirth energy in a dazzling nova on hit."
+    price: 600
+    server-id: "gens"
+
   # ---------- Seasonal ----------
   foragers_arrows:
     permission: "fstpchat.arroweffect.foragers_arrows"
     name: "<gradient:#D97736:#E4B363:#606C38>Forager Arrows</gradient>"
     icon: "RED_MUSHROOM"
     description: "Streaks through the air trailed by fluttering autumn leaves and fungal spores, bursting on impact."
+    server-id: "SMP"
 
   pumpkin_arrows:
     permission: "fstpchat.arroweffect.pumpkin_arrows"
     name: "<gold>Pumpkin Arrows"
     icon: "CARVED_PUMPKIN"
     description: "Leaves a fiery jack-o'-lantern trail bursting with festive embers."
+    server-id: "SMP"
 
   frost_lord_arrows:
     permission: "fstpchat.arroweffect.frost_lord_arrows"
     name: "<aqua>Frost Lord Arrows"
     icon: "SNOWBALL"
     description: "Freezes the air with sub-zero blizzard crystals."
+    server-id: "SMP"
 
   blizzard_arrows:
     permission: "fstpchat.arroweffect.blizzard_arrows"
     name: "<gradient:#00E5FF:#FFFFFF>Blizzard Arrows</gradient>"
     icon: "PACKED_ICE"
     description: "Cuts through the air in a freezing flurry of snowflakes and glacial mist."
+    server-id: "SMP"
 
   candy_cane_arrows:
     permission: "fstpchat.arroweffect.candy_cane_arrows"
@@ -3117,30 +3683,35 @@ custom-arrow-effects:
     name: "<gradient:#D62828:#FFD166:#2A9D8F>Holly Arrows</gradient>"
     icon: "SWEET_BERRIES"
     description: "Leaves a festive trail of holly red, evergreen, and golden sparkles."
+    server-id: "SMP"
 
   sleigh_bell_arrows:
     permission: "fstpchat.arroweffect.sleigh_bell_arrows"
     name: "<gradient:#FFD700:#FF3B30>Sleigh Bell Arrows</gradient>"
     icon: "BELL"
     description: "Rings through the winter air with golden chimes, musical notes, and falling snow."
+    server-id: "SMP"
 
   aurora_arrows:
     permission: "fstpchat.arroweffect.aurora_arrows"
     name: "<gradient:#00FFAA:#00D4FF:#7B68EE>Aurora Arrows</gradient>"
     icon: "AMETHYST_SHARD"
     description: "Paints the sky with shimmering northern lights and starlit glints on impact."
+    server-id: "SMP"
 
   new_year_arrows:
     permission: "fstpchat.arroweffect.new_year_arrows"
     name: "<gradient:#FFD700:#FFFFFF>New Year Arrows</gradient>"
     icon: "FIREWORK_ROCKET"
     description: "Streaks with golden and silver firework sparks that burst on impact."
+    server-id: "SMP"
 
   midnight_sparkler_arrows:
     permission: "fstpchat.arroweffect.midnight_sparkler_arrows"
     name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight Sparkler Arrows</gradient>"
     icon: "GLOWSTONE_DUST"
     description: "Trails midnight blue and gold sparkler embers with a starlit chime."
+    server-id: "SMP"
 
 # Custom death animation cosmetics
 custom-death-effects:
@@ -3328,12 +3899,46 @@ custom-death-effects:
     price: 1000
 
 
+  # ---------- Gens / Tycoon ----------
+  cash_burst:
+    permission: "fstpchat.deatheffect.cash_burst"
+    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Burst</gradient>"
+    icon: "EMERALD"
+    description: "Explodes into a crisp shower of emerald bills and ringing profits."
+    price: 550
+    server-id: "gens"
+
+  vault_jackpot:
+    permission: "fstpchat.deatheffect.vault_jackpot"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Vault Jackpot</gradient>"
+    icon: "GOLD_INGOT"
+    description: "Spills a golden ring of coins and shimmering vault sparks."
+    price: 750
+    server-id: "gens"
+
+  overcharge_meltdown:
+    permission: "fstpchat.deatheffect.overcharge_meltdown"
+    name: "<gradient:#38BDF8:#F59E0B:#EF4444>Overcharge Meltdown</gradient>"
+    icon: "BLAST_FURNACE"
+    description: "Triggers a volatile generator overload of sparks and fiery shockwaves."
+    price: 650
+    server-id: "gens"
+
+  rebirth_ascension:
+    permission: "fstpchat.deatheffect.rebirth_ascension"
+    name: "<gradient:#A855F7:#EC4899:#F472B6>Rebirth Ascension</gradient>"
+    icon: "NETHER_STAR"
+    description: "Lifts a radiant magenta prestige spiral skyward on defeat."
+    price: 800
+    server-id: "gens"
+
   # ---------- Seasonal ----------
   foragers_death:
     permission: "fstpchat.deatheffect.foragers_death"
     name: "<gradient:#D97736:#E4B363:#606C38>Forager's Rest</gradient>"
     icon: "BROWN_MUSHROOM"
     description: "Bursts into a serene woodland shower of crisp autumn leaves, fragrant mushroom spores, and forest flora."
+    server-id: "SMP"
 
   pumpkin_death:
     permission: "fstpchat.deatheffect.pumpkin_death"
@@ -3347,48 +3952,56 @@ custom-death-effects:
     name: "<aqua>Fall of the Frost Lord"
     icon: "SNOWBALL"
     description: "Collapses into a glacial burst of freezing snow & ice."
+    server-id: "SMP"
 
   blizzard_vortex:
     permission: "fstpchat.deatheffect.blizzard_vortex"
     name: "<gradient:#00E5FF:#FFFFFF>Blizzard Vortex</gradient>"
     icon: "BLUE_ICE"
     description: "Sweeps your remains away in a swirling glacial vortex of snow and ice."
+    server-id: "SMP"
 
   candy_cane_remains:
     permission: "fstpchat.deatheffect.candy_cane_remains"
     name: "<red>Candy Cane <white>Remains"
     icon: "SUGAR"
     description: "Shatters into sweet festive sugar crystals upon defeat."
+    server-id: "SMP"
 
   santas_gift_burst:
     permission: "fstpchat.deatheffect.santas_gift_burst"
     name: "<gradient:#FF2400:#FFD700>Santa's Gift Burst</gradient>"
     icon: "CHEST"
     description: "Explodes in festive Christmas colors, twinkling sparks, and joyful sleigh bells."
+    server-id: "SMP"
 
   snowman_collapse:
     permission: "fstpchat.deatheffect.snowman_collapse"
     name: "<gradient:#FFFFFF:#87CEEB>Snowman Collapse</gradient>"
     icon: "CARVED_PUMPKIN"
     description: "Tumbles apart into snowballs, drifting snowflakes, carrot, and coal."
+    server-id: "SMP"
 
   aurora_farewell:
     permission: "fstpchat.deatheffect.aurora_farewell"
     name: "<gradient:#00FFAA:#00D4FF:#7B68EE>Aurora Farewell</gradient>"
     icon: "AMETHYST_CLUSTER"
     description: "Ascends into the night sky in a glowing ribbon of northern lights."
+    server-id: "SMP"
 
   new_year_countdown:
     permission: "fstpchat.deatheffect.new_year_countdown"
     name: "<gradient:#FFD700:#FFFFFF>Midnight Countdown</gradient>"
     icon: "CLOCK"
     description: "Launches a celebratory spiral of gold and silver fireworks with midnight bells."
+    server-id: "SMP"
 
   champagne_explosion:
     permission: "fstpchat.deatheffect.champagne_explosion"
     name: "<gradient:#FFF3B0:#DAA520>Champagne Toast</gradient>"
     icon: "HONEY_BOTTLE"
     description: "Pops open in a sparkling shower of golden fizz and celebratory stars."
+    server-id: "SMP"
 
 # Custom particle aura cosmetics
 custom-particle-effects:
@@ -3708,72 +4321,116 @@ custom-particle-effects:
     price: 1450
 
 
+  # ---------- Gens / Tycoon ----------
+  money_orbit:
+    permission: "fstpchat.particle.money_orbit"
+    name: "<gradient:#16A34A:#4ADE80:#FACC15>Money Orbit</gradient>"
+    icon: "EMERALD"
+    description: "Swirls crisp emerald bills and gleaming gold coins around you."
+    price: 950
+    server-id: "gens"
+
+  tycoon_crown:
+    permission: "fstpchat.particle.tycoon_crown"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Tycoon Crown</gradient>"
+    icon: "GOLD_BLOCK"
+    description: "Suspends a gleaming golden crown of wealth above your head."
+    price: 1200
+    server-id: "gens"
+
+  overclock_core:
+    permission: "fstpchat.particle.overclock_core"
+    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock Core</gradient>"
+    icon: "LIGHTNING_ROD"
+    description: "Surrounds you with twin high-speed cyan generator rings and sparks."
+    price: 1000
+    server-id: "gens"
+
+  rebirth_halo:
+    permission: "fstpchat.particle.rebirth_halo"
+    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Halo</gradient>"
+    icon: "AMETHYST_CLUSTER"
+    description: "Crowns you with an ascending magenta prestige halo and starlight."
+    price: 1350
+    server-id: "gens"
+
   # ---------- Seasonal ----------
   autumn_forager:
     permission: "fstpchat.particle.autumn_forager"
     name: "<gradient:#D97736:#E4B363:#606C38>Autumn Forager</gradient>"
     icon: "RED_MUSHROOM"
     description: "Hovers a cozy woodland toadstool & acorn above your head with drifting autumn leaves and glowing fungal spores."
+    server-id: "SMP"
 
   jack_o_lantern:
     permission: "fstpchat.particle.jack_o_lantern"
     name: "<gold>Jack O' Lantern"
     icon: "JACK_O_LANTERN"
     description: "Summons a floating carved Jack-o'-Lantern with glowing eyes and a fiery grin above your head."
+    server-id: "SMP"
 
   frost_lord:
     permission: "fstpchat.particle.frost_lord"
     name: "<aqua>Frost Lord"
     icon: "SNOWBALL"
     description: "Exudes the chilling, freezing aura of the Arctic King."
+    server-id: "SMP"
 
   snow_cloud:
     permission: "fstpchat.particle.snow_cloud"
     name: "<white>Snow Cloud"
     icon: "SNOW_BLOCK"
     description: "Forms a gentle winter cloud snowing soft snowflakes."
+    server-id: "SMP"
 
   snowflake:
     permission: "fstpchat.particle.snowflake"
     name: "<aqua>Snowflake"
     icon: "SNOWBALL"
     description: "Spins an intricate ice crystal snowflake around your body."
+    server-id: "SMP"
 
   christmas_tree:
     permission: "fstpchat.particle.christmas_tree"
     name: "<green>Christmas Tree"
     icon: "SPRUCE_SAPLING"
     description: "Spins a glowing festive holiday tree with tree topper."
+    server-id: "SMP"
 
   crushed_candy_cane:
     permission: "fstpchat.particle.crushed_candy_cane"
     name: "<red>Crushed Candy Cane"
     icon: "SUGAR"
     description: "Twirls red & white peppermint candy dust around your feet."
+    server-id: "SMP"
 
   santa:
     permission: "fstpchat.particle.santa"
     name: "<red>Santa"
     icon: "RED_WOOL"
     description: "Wears a festive red & white Santa Claus hat of particles."
+    server-id: "SMP"
 
   new_year_fireworks:
     permission: "fstpchat.particle.new_year_fireworks"
     name: "<gradient:#FFD700:#FFFFFF>New Year Fireworks</gradient>"
     icon: "FIREWORK_ROCKET"
     description: "Orbits you in rising gold and silver ribbons topped with firework bursts."
+    server-id: "SMP"
 
   midnight_countdown:
     permission: "fstpchat.particle.midnight_countdown"
     name: "<gradient:#5B8CFF:#A5B4FC:#FFD700>Midnight Countdown</gradient>"
     icon: "CLOCK"
     description: "Spins a glowing midnight clock halo of royal blue and gold above your head."
+    server-id: "SMP"
 
   champagne_pop:
     permission: "fstpchat.particle.champagne_pop"
     name: "<gradient:#FFF3B0:#DAA520>Champagne Pop</gradient>"
     icon: "GOLD_NUGGET"
     description: "Surrounds you with effervescent golden champagne bubbles and sparkles."
+    server-id: "SMP"
 
 # Custom interactive gadgets
 custom-gadgets:
