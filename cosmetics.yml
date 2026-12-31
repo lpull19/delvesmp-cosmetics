@@ -1639,6 +1639,7 @@ custom-chat-tags:
     name: "<dark_gray>Ghost"
     tag: "<gray>[ɢʜᴏsᴛ] "
     price: 100
+    server-id: "SMP"
 
   bonfirenight:
     subcategory: "legendary"
@@ -3677,6 +3678,7 @@ custom-arrow-effects:
     icon: "SUGAR"
     description: "Streaks through the air with festive peppermint swirls."
     price: 350
+    server-id: "SMP"
 
   holly_arrows:
     permission: "fstpchat.arroweffect.holly_arrows"
@@ -3946,6 +3948,7 @@ custom-death-effects:
     icon: "JACK_O_LANTERN"
     description: "Shatters into pumpkin debris and cackling eerie flames upon defeat."
     price: 600
+    server-id: "SMP"
 
   fall_of_the_frost_lord:
     permission: "fstpchat.deatheffect.fall_of_the_frost_lord"
