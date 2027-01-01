@@ -1,4 +1,12 @@
-# Custom cosmetic join/leave messages
+# ==============================================================================
+# FSTPChat Cosmetics Configuration
+# Organized cleanly into:
+#   1. Core (All Servers) — small universal set with no server-id restriction
+#   2. SMP                — server-id: "SMP" (survival, seasonal, skill prestige)
+#   3. Gens               — server-id: "gens" (gens / tycoon)
+#   4. Housing            — server-id: "housing" (Hypixel Housing inspired)
+# ==============================================================================
+
 custom-join-messages:
   default:
     subcategory: "common"
@@ -6,16 +14,7 @@ custom-join-messages:
     join-text: "<gray>[<green>+<gray>] <white><player_displayname>"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname>"
 
-
-  # ---------- Generic ----------
-  alchemist:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.alchemist"
-    name: "<dark_green>Alchemist"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has brewed up an entrance!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished in a puff of smoke!"
-    price: 100
-
+  # ---------- Core (All Servers) ----------
   angel:
     subcategory: "special"
     permission: "fstpchat.jlmsg.angel"
@@ -24,60 +23,12 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has ascended back to the heavens!"
     price: 100
 
-  astronomer:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.astronomer"
-    name: "<light_purple>Astronomer"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived under a shower of starlight!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has drifted back among the constellations!"
-    price: 100
-
-  baker:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.baker"
-    name: "<yellow>Baker"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has pulled fresh bread from the oven!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone home to bake more!"
-    price: 100
-
-  bard:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.bard"
-    name: "<light_purple>Bard"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> is strumming a lively tune upon arrival!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has bowed out to applause!"
-    price: 100
-
-  beekeeper:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.beekeeper"
-    name: "<yellow>Beekeeper"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has buzzed on in!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has flown back to the hive!"
-    price: 100
-
-  blacksmith:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.blacksmith"
-    name: "<gray>Blacksmith"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has fired up the forge!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has let the forge go cold!"
-    price: 100
-
   builder:
     subcategory: "special"
     permission: "fstpchat.jlmsg.builder"
     name: "<gold>Builder"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has picked up the blueprints!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has put down the tools for now!"
-    price: 100
-
-  caveminer:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.caveminer"
-    name: "<gray>Cave Miner"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has emerged from the caves!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has descended back underground!"
     price: 100
 
   cowboy:
@@ -96,46 +47,6 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has been dragged back below!"
     price: 100
 
-  diamondhunter:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.diamondhunter"
-    name: "<aqua>Diamond Hunter"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has struck it rich and joined!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone back to mine more diamonds!"
-    price: 100
-
-  enchanter:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.enchanter"
-    name: "<light_purple>Enchanter"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has appeared in a swirl of magic!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has faded into an enchanted mist!"
-    price: 100
-
-  end:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.end"
-    name: "<dark_purple>End"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has teleported in from the End!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has warped back to the void!"
-    price: 100
-
-  explorer:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.explorer"
-    name: "<green>Explorer"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived to chart new lands!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has set off to explore further!"
-    price: 100
-
-  farmer:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.farmer"
-    name: "<green>Farmer"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has come in from the fields!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone home to milk the cows!"
-    price: 100
-
   firework:
     subcategory: "special"
     permission: "fstpchat.jlmsg.firework"
@@ -144,51 +55,12 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has fizzled out for the night!"
     price: 100
 
-  fisherman:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.fishing"
-    name: "<blue>Fisherman"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has cast off to start fishing!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has reeled it in and gone home!"
-    price: 100
-
-  gladiator:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.gladiator"
-    name: "<red>Gladiator"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has entered the arena ready for battle!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has left the arena victorious!"
-    price: 100
-
-  horserider:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.horserider"
-    name: "<gold>Horse Rider"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has galloped into view!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has ridden off at full speed!"
-
-  jungle:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.jungle"
-    name: "<dark_green>Jungle"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has swung in from the vines!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has disappeared into the jungle!"
-    price: 100
-
   knight:
     subcategory: "special"
     permission: "fstpchat.jlmsg.knight"
     name: "<white>Knight"
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has ridden in to defend the realm!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has ridden off into the sunset!"
-    price: 100
-
-  lumberjack:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.lumberjack"
-    name: "<dark_green>Lumberjack"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has come out of the woods!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone off to chop trees!"
     price: 100
 
   monarch:
@@ -207,14 +79,6 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has left on a final note!"
     price: 100
 
-  nether:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.nether"
-    name: "<red>Nether"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has stepped through the portal!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has retreated back to the Nether!"
-    price: 100
-
   ninja:
     subcategory: "special"
     permission: "fstpchat.jlmsg.ninja"
@@ -222,30 +86,6 @@ custom-join-messages:
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has silently slipped in..."
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished without a trace..."
     price: 100
-
-  ocean:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.ocean"
-    name: "<blue>Ocean"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has surfaced from the depths!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has dived back into the sea!"
-    price: 100
-
-  paladin:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.paladin"
-    name: "<yellow>Paladin"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has marched in clad in radiant armor!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has departed on a sacred crusade!"
-    price: 100
-
-  phantom:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.phantom"
-    name: "<dark_purple>Phantom"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has drifted out of the ethereal mist..."
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has faded back into the ether..."
-    price: 150
 
   pirate:
     subcategory: "special"
@@ -255,76 +95,6 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has set sail for distant seas!"
     price: 100
 
-  redstone:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.redstone"
-    name: "<dark_red>Redstone Engineer"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has powered on!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has powered off!"
-    price: 100
-
-  scholar:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.scholar"
-    name: "<aqua>Scholar"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has opened an ancient tome and joined!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has returned to the grand library!"
-    price: 100
-
-  swamp:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.swamp"
-    name: "<dark_green>Swamp Witch"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has bubbled up from the swamp!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sunk back into the murk!"
-    price: 100
-
-  tnt:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.tnt"
-    name: "<red>TNT Expert"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived with a bang!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has lit the fuse and left!"
-    price: 100
-
-  vampire:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.vampire"
-    name: "<dark_red>Vampire"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has risen at nightfall!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has retreated to the coffin!"
-    price: 100
-
-  viking:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.viking"
-    name: "<blue>Viking"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has landed the longship!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sailed back to sea!"
-
-  villager:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.villager"
-    name: "<green>Villager Trader"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has opened up shop!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has closed up shop!"
-    price: 100
-
-  volcano:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.volcano"
-    name: "<red>Volcano"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has erupted onto the scene!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sunk back into the lava!"
-    price: 100
-
-  werewolf:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.werewolf"
-    name: "<gray>Werewolf"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has howled and joined the pack!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has run off into the wild!"
-
   wizard:
     subcategory: "special"
     permission: "fstpchat.jlmsg.wizard"
@@ -333,6 +103,274 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has teleported away!"
     price: 100
 
+  # ---------- SMP ----------
+  alchemist:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.alchemist"
+    name: "<dark_green>Alchemist"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has brewed up an entrance!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has vanished in a puff of smoke!"
+    price: 100
+    server-id: "SMP"
+
+  astronomer:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.astronomer"
+    name: "<light_purple>Astronomer"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived under a shower of starlight!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has drifted back among the constellations!"
+    price: 100
+    server-id: "SMP"
+
+  baker:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.baker"
+    name: "<yellow>Baker"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has pulled fresh bread from the oven!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone home to bake more!"
+    price: 100
+    server-id: "SMP"
+
+  bard:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.bard"
+    name: "<light_purple>Bard"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> is strumming a lively tune upon arrival!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has bowed out to applause!"
+    price: 100
+    server-id: "SMP"
+
+  beekeeper:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.beekeeper"
+    name: "<yellow>Beekeeper"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has buzzed on in!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has flown back to the hive!"
+    price: 100
+    server-id: "SMP"
+
+  blacksmith:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.blacksmith"
+    name: "<gray>Blacksmith"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has fired up the forge!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has let the forge go cold!"
+    price: 100
+    server-id: "SMP"
+
+  caveminer:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.caveminer"
+    name: "<gray>Cave Miner"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has emerged from the caves!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has descended back underground!"
+    price: 100
+    server-id: "SMP"
+
+  diamondhunter:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.diamondhunter"
+    name: "<aqua>Diamond Hunter"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has struck it rich and joined!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone back to mine more diamonds!"
+    price: 100
+    server-id: "SMP"
+
+  enchanter:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.enchanter"
+    name: "<light_purple>Enchanter"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has appeared in a swirl of magic!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has faded into an enchanted mist!"
+    price: 100
+    server-id: "SMP"
+
+  end:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.end"
+    name: "<dark_purple>End"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has teleported in from the End!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has warped back to the void!"
+    price: 100
+    server-id: "SMP"
+
+  explorer:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.explorer"
+    name: "<green>Explorer"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived to chart new lands!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has set off to explore further!"
+    price: 100
+    server-id: "SMP"
+
+  farmer:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.farmer"
+    name: "<green>Farmer"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has come in from the fields!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone home to milk the cows!"
+    price: 100
+    server-id: "SMP"
+
+  fisherman:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.fishing"
+    name: "<blue>Fisherman"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has cast off to start fishing!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has reeled it in and gone home!"
+    price: 100
+    server-id: "SMP"
+
+  gladiator:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.gladiator"
+    name: "<red>Gladiator"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has entered the arena ready for battle!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has left the arena victorious!"
+    price: 100
+    server-id: "SMP"
+
+  horserider:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.horserider"
+    name: "<gold>Horse Rider"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has galloped into view!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has ridden off at full speed!"
+    server-id: "SMP"
+
+  jungle:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.jungle"
+    name: "<dark_green>Jungle"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has swung in from the vines!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has disappeared into the jungle!"
+    price: 100
+    server-id: "SMP"
+
+  lumberjack:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.lumberjack"
+    name: "<dark_green>Lumberjack"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has come out of the woods!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone off to chop trees!"
+    price: 100
+    server-id: "SMP"
+
+  nether:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.nether"
+    name: "<red>Nether"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has stepped through the portal!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has retreated back to the Nether!"
+    price: 100
+    server-id: "SMP"
+
+  ocean:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.ocean"
+    name: "<blue>Ocean"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has surfaced from the depths!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has dived back into the sea!"
+    price: 100
+    server-id: "SMP"
+
+  paladin:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.paladin"
+    name: "<yellow>Paladin"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has marched in clad in radiant armor!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has departed on a sacred crusade!"
+    price: 100
+    server-id: "SMP"
+
+  phantom:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.phantom"
+    name: "<dark_purple>Phantom"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has drifted out of the ethereal mist..."
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has faded back into the ether..."
+    price: 150
+    server-id: "SMP"
+
+  redstone:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.redstone"
+    name: "<dark_red>Redstone Engineer"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has powered on!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has powered off!"
+    price: 100
+    server-id: "SMP"
+
+  scholar:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.scholar"
+    name: "<aqua>Scholar"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has opened an ancient tome and joined!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has returned to the grand library!"
+    price: 100
+    server-id: "SMP"
+
+  swamp:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.swamp"
+    name: "<dark_green>Swamp Witch"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has bubbled up from the swamp!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sunk back into the murk!"
+    price: 100
+    server-id: "SMP"
+
+  tnt:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.tnt"
+    name: "<red>TNT Expert"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived with a bang!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has lit the fuse and left!"
+    price: 100
+    server-id: "SMP"
+
+  vampire:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.vampire"
+    name: "<dark_red>Vampire"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has risen at nightfall!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has retreated to the coffin!"
+    price: 100
+    server-id: "SMP"
+
+  viking:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.viking"
+    name: "<blue>Viking"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has landed the longship!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sailed back to sea!"
+    server-id: "SMP"
+
+  villager:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.villager"
+    name: "<green>Villager Trader"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has opened up shop!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has closed up shop!"
+    price: 100
+    server-id: "SMP"
+
+  volcano:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.volcano"
+    name: "<red>Volcano"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has erupted onto the scene!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has sunk back into the lava!"
+    price: 100
+    server-id: "SMP"
+
+  werewolf:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.werewolf"
+    name: "<gray>Werewolf"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> has howled and joined the pack!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has run off into the wild!"
+    server-id: "SMP"
+
   wolftamer:
     subcategory: "special"
     permission: "fstpchat.jlmsg.wolftamer"
@@ -340,100 +378,9 @@ custom-join-messages:
     join-text: "<gray>[<green>+<gray>] <white><player_displayname> has arrived with the pack!"
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has gone to walk the dogs!"
     price: 100
+    server-id: "SMP"
 
-
-  # ---------- Gens / Tycoon ----------
-  tycoon:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.tycoon"
-    name: "<gradient:#FFD700:#F59E0B:#D97706>Tycoon</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> rolled into town with overflowing vaults!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> locked the vault for the night!"
-    price: 150
-    server-id: "gens"
-
-  millionaire:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.millionaire"
-    name: "<gradient:#22C55E:#4ADE80:#86EFAC>Millionaire</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> arrived counting fresh stacks!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> cashed out for the day!"
-    price: 200
-    server-id: "gens"
-
-  billionaire:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.billionaire"
-    name: "<gradient:#FFD700:#FEF08A:#34D399>Billionaire</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> just bought half the island!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> departed on their private yacht!"
-    price: 400
-    server-id: "gens"
-
-  gen_grinder:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.gen_grinder"
-    name: "<gradient:#38BDF8:#60A5FA:#818CF8>Gen Grinder</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> just spun up the generators!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> left the generators humming!"
-    price: 150
-    server-id: "gens"
-
-  rebirth_master:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.rebirth_master"
-    name: "<gradient:#A855F7:#D946EF:#EC4899>Rebirth Master</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> ascended back onto the island!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> vanished into the next rebirth!"
-    price: 300
-    server-id: "gens"
-
-  prestige_king:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.prestige_king"
-    name: "<gradient:#FB7185:#F43F5E:#E11D48>Prestige King</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> entered with an astronomical multiplier!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> stepped down from the golden throne!"
-    price: 350
-    server-id: "gens"
-
-  vault_keeper:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.vault_keeper"
-    name: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>Vault Keeper</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> unlocked the treasury doors!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> sealed the treasury behind them!"
-    price: 200
-    server-id: "gens"
-
-  stonks:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.stonks"
-    name: "<gradient:#10B981:#34D399:#6EE7B7>Stonks</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> sent the sell market skyrocketing!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> cashed out at peak stonks!"
-    price: 250
-    server-id: "gens"
-
-  multiplier_god:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.multiplier_god"
-    name: "<gradient:#F97316:#FB923C:#FACC15>Multiplier</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> dropped in with a massive sell boost!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> paused the multiplier clock!"
-    price: 450
-    server-id: "gens"
-
-  industrialist:
-    subcategory: "special"
-    permission: "fstpchat.jlmsg.industrialist"
-    name: "<gradient:#F59E0B:#B45309:#78716C>Industrialist</gradient>"
-    join-text: "<gray>[<green>+<gray>] <white><player_displayname> fired up the factory lines!"
-    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> powered down the factory floor!"
-    price: 250
-    server-id: "gens"
-
-  # ---------- Seasonal ----------
+  # ---------- SMP Seasonal ----------
   spring:
     subcategory: "seasonal"
     permission: "fstpchat.jlmsg.spring"
@@ -650,8 +597,7 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> drifted off with the fading embers!"
     server-id: "SMP"
 
-
-  # ---------- Skill Prestige Join / Leave Messages (All 42 Skills) ----------
+  # ---------- SMP Skill Prestige ----------
   skill_agility:
     subcategory: "special"
     permission: "fstpchat.jlmsg.skill.agility"
@@ -988,15 +934,195 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> has dissolved into a toxic mist!"
     server-id: "SMP"
 
-# Custom chat tags (brackets shown before player names)
+  # ---------- Gens ----------
+  tycoon:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.tycoon"
+    name: "<gradient:#FFD700:#F59E0B:#D97706>Tycoon</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> rolled into town with overflowing vaults!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> locked the vault for the night!"
+    price: 150
+    server-id: "gens"
+
+  millionaire:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.millionaire"
+    name: "<gradient:#22C55E:#4ADE80:#86EFAC>Millionaire</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> arrived counting fresh stacks!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> cashed out for the day!"
+    price: 200
+    server-id: "gens"
+
+  billionaire:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.billionaire"
+    name: "<gradient:#FFD700:#FEF08A:#34D399>Billionaire</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> just bought half the island!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> departed on their private yacht!"
+    price: 400
+    server-id: "gens"
+
+  gen_grinder:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.gen_grinder"
+    name: "<gradient:#38BDF8:#60A5FA:#818CF8>Gen Grinder</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> just spun up the generators!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> left the generators humming!"
+    price: 150
+    server-id: "gens"
+
+  rebirth_master:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.rebirth_master"
+    name: "<gradient:#A855F7:#D946EF:#EC4899>Rebirth Master</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> ascended back onto the island!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> vanished into the next rebirth!"
+    price: 300
+    server-id: "gens"
+
+  prestige_king:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.prestige_king"
+    name: "<gradient:#FB7185:#F43F5E:#E11D48>Prestige King</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> entered with an astronomical multiplier!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> stepped down from the golden throne!"
+    price: 350
+    server-id: "gens"
+
+  vault_keeper:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.vault_keeper"
+    name: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>Vault Keeper</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> unlocked the treasury doors!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> sealed the treasury behind them!"
+    price: 200
+    server-id: "gens"
+
+  stonks:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.stonks"
+    name: "<gradient:#10B981:#34D399:#6EE7B7>Stonks</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> sent the sell market skyrocketing!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> cashed out at peak stonks!"
+    price: 250
+    server-id: "gens"
+
+  multiplier_god:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.multiplier_god"
+    name: "<gradient:#F97316:#FB923C:#FACC15>Multiplier</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> dropped in with a massive sell boost!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> paused the multiplier clock!"
+    price: 450
+    server-id: "gens"
+
+  industrialist:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.industrialist"
+    name: "<gradient:#F59E0B:#B45309:#78716C>Industrialist</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> fired up the factory lines!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> powered down the factory floor!"
+    price: 250
+    server-id: "gens"
+
+  # ---------- Housing ----------
+  architect:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.architect"
+    name: "<gradient:#38BDF8:#60A5FA:#DBEAFE>Architect</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> drafted a grand entrance!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> rolled up their blueprints!"
+    price: 150
+    server-id: "housing"
+
+  parkour_pro:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.parkour_pro"
+    name: "<gradient:#22D3EE:#4ADE80:#A3E635>Parkour Pro</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> landed a flawless neo-jump into the house!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> leaped off the course!"
+    price: 150
+    server-id: "housing"
+
+  cookie_monster:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.cookie_monster"
+    name: "<gradient:#B45309:#F59E0B:#FDE68A>Cookie Hunter</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> arrived hungry for fresh cookies!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> left a trail of cookie crumbs behind!"
+    price: 125
+    server-id: "housing"
+
+  roleplayer:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.roleplayer"
+    name: "<gradient:#C084FC:#E879F9:#F472B6>Roleplayer</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> stepped onto the stage in character!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> took a bow as the curtain fell!"
+    price: 150
+    server-id: "housing"
+
+  co_owner:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.co_owner"
+    name: "<gradient:#FB7185:#F43F5E:#FDA4AF>Co-Owner</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> dropped in with the spare house keys!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> locked the side gate behind them!"
+    price: 250
+    server-id: "housing"
+
+  interior_designer:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.interior_designer"
+    name: "<gradient:#F472B6:#EC4899:#C084FC>Designer</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> arrived with fresh paint and furniture!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> finished styling the living room!"
+    price: 175
+    server-id: "housing"
+
+  house_host:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.house_host"
+    name: "<gradient:#FACC15:#F97316:#FB7185>House Host</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> threw open the doors to welcome guests!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> turned off the porch light for the night!"
+    price: 300
+    server-id: "housing"
+
+  speedrunner:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.speedrunner"
+    name: "<gradient:#2DD4BF:#38BDF8:#818CF8>Speedrunner</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> zipped past the welcome plate at record speed!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> hit the finish timer and vanished!"
+    price: 200
+    server-id: "housing"
+
+  pvp_champ:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.pvp_champ"
+    name: "<gradient:#EF4444:#F97316:#FBBF24>Arena Duelist</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> stepped into the housing arena ready to duel!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> sheathed their blade after a clean match!"
+    price: 200
+    server-id: "housing"
+
+  guest_of_honor:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.guest_of_honor"
+    name: "<gradient:#FFD700:#FEF08A:#38BDF8>VIP Guest</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> walked down the red carpet into the house!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> signed the guestbook before heading home!"
+    price: 350
+    server-id: "housing"
+
 custom-chat-tags:
   default:
     subcategory: "common"
     name: "<green>No Tag"
     tag: ""
 
-
-  # ---------- Community / Social ----------
+  # ---------- Core (All Servers) ----------
   voter:
     subcategory: "common"
     permission: "fstpchat.tag.voter"
@@ -1015,55 +1141,11 @@ custom-chat-tags:
     name: "<blue>Discord"
     tag: "<gradient:#5865F2:#8A9BFF>[ᴅɪsᴄᴏʀᴅ] </gradient>"
 
-
-  # ---------- Generic ----------
-  alien:
-    subcategory: "epic"
-    permission: "fstpchat.tag.alien"
-    name: "<green>Alien"
-    tag: "<gradient:#00FF00:#00FFAA>[ᴀʟɪᴇɴ] </gradient>"
-    price: 100
-
-  bee:
-    subcategory: "rare"
-    permission: "fstpchat.tag.bee"
-    name: "<yellow>Bee"
-    tag: "<gradient:#FFD700:#F59E0B:#374151>[ʙᴇᴇ] </gradient>"
-    price: 100
-
-  blessed:
-    subcategory: "epic"
-    permission: "fstpchat.tag.blessed"
-    name: "<yellow>Blessed"
-    tag: "<gradient:#FFD700:#FFFFFF>[ʙʟᴇssᴇᴅ] </gradient>"
-    price: 100
-
-  caffeinated:
-    subcategory: "rare"
-    permission: "fstpchat.tag.caffeinated"
-    name: "<gold>Caffeinated"
-    tag: "<gold>[ᴄᴀꜰꜰᴇɪɴᴀᴛᴇᴅ] "
-    price: 100
-
-  cat:
-    subcategory: "rare"
-    permission: "fstpchat.tag.cat"
-    name: "<yellow>Cat"
-    tag: "<yellow>[ᴄᴀᴛ] "
-    price: 100
-
   champion:
     subcategory: "rare"
     permission: "fstpchat.tag.champion"
     name: "<gold>Champion"
     tag: "<gradient:#FFD700:#FFFFFF>[ᴄʜᴀᴍᴘɪᴏɴ] </gradient>"
-    price: 100
-
-  chaotic:
-    subcategory: "epic"
-    permission: "fstpchat.tag.chaotic"
-    name: "<red>Chaotic"
-    tag: "<gradient:#FF0000:#FFFF00>[ᴄʜᴀᴏᴛɪᴄ] </gradient>"
     price: 100
 
   chill:
@@ -1073,41 +1155,6 @@ custom-chat-tags:
     tag: "<aqua>[ᴄʜɪʟʟ] "
     price: 100
 
-  cowboy:
-    subcategory: "epic"
-    permission: "fstpchat.tag.cowboy"
-    name: "<gold>Cowboy"
-    tag: "<gold>[ᴄᴏᴡʙᴏʏ] "
-    price: 100
-
-  crimson:
-    subcategory: "epic"
-    permission: "fstpchat.tag.crimson"
-    name: "<#DC143C>Crimson"
-    tag: "<#DC143C>[ᴄʀɪᴍsᴏɴ] "
-    price: 100
-
-  cursed:
-    subcategory: "epic"
-    permission: "fstpchat.tag.cursed"
-    name: "<dark_purple>Cursed"
-    tag: "<gradient:#9D4EDD:#5A189A:#240046>[ᴄᴜʀsᴇᴅ] </gradient>"
-    price: 100
-
-  dragon:
-    subcategory: "epic"
-    permission: "fstpchat.tag.dragon"
-    name: "<dark_green>Dragon"
-    tag: "<gradient:#1B5E20:#4CAF50:#9CCC65>[ᴅʀᴀɢᴏɴ] </gradient>"
-    price: 100
-
-  duck:
-    subcategory: "rare"
-    permission: "fstpchat.tag.duck"
-    name: "<yellow>Duck"
-    tag: "<yellow>[ᴅᴜᴄᴋ] "
-    price: 100
-
   elite:
     subcategory: "rare"
     permission: "fstpchat.tag.elite"
@@ -1115,60 +1162,11 @@ custom-chat-tags:
     tag: "<gradient:#00FFFF:#0080FF>[ᴇʟɪᴛᴇ] </gradient>"
     price: 100
 
-  feral:
-    subcategory: "epic"
-    permission: "fstpchat.tag.feral"
-    name: "<dark_purple>Feral"
-    tag: "<dark_purple>[ꜰᴇʀᴀʟ] "
-    price: 100
-
-  frog:
-    subcategory: "rare"
-    permission: "fstpchat.tag.frog"
-    name: "<green>Frog"
-    tag: "<green>[ꜰʀᴏɢ] "
-    price: 100
-
-  galaxy:
-    subcategory: "epic"
-    permission: "fstpchat.tag.galaxy"
-    name: "<gradient:#3B2F63:#7B2CBF:#00BBF9>Galaxy</gradient>"
-    tag: "<gradient:#3B2F63:#7B2CBF:#00BBF9>[ɢᴀʟᴀxʏ] </gradient>"
-    price: 150
-
   gamer:
     subcategory: "epic"
     permission: "fstpchat.tag.gamer"
     name: "<light_purple>Gamer"
     tag: "<gradient:#00FF87:#60EFFF:#FF007F>[ɢᴀᴍᴇʀ] </gradient>"
-    price: 100
-
-  glitch:
-    subcategory: "epic"
-    permission: "fstpchat.tag.glitch"
-    name: "<dark_gray>Glitch"
-    tag: "<gradient:#00FF87:#00FFFF:#FF00FF>[ɢʟɪᴛᴄʜ] </gradient>"
-    price: 100
-
-  goblin:
-    subcategory: "epic"
-    permission: "fstpchat.tag.goblin"
-    name: "<green>Goblin"
-    tag: "<dark_green>[ɢᴏʙʟɪɴ] "
-    price: 100
-
-  gremlin:
-    subcategory: "epic"
-    permission: "fstpchat.tag.gremlin"
-    name: "<green>Gremlin"
-    tag: "<green>[ɢʀᴇᴍʟɪɴ] "
-    price: 100
-
-  guardian:
-    subcategory: "rare"
-    permission: "fstpchat.tag.guardian"
-    name: "<dark_aqua>Guardian"
-    tag: "<dark_aqua>[ɢᴜᴀʀᴅɪᴀɴ] "
     price: 100
 
   hero:
@@ -1199,88 +1197,12 @@ custom-chat-tags:
     tag: "<gradient:#2ECC71:#A3E635:#FFD700>[ʟᴜᴄᴋʏ] </gradient>"
     price: 100
 
-  menace:
-    subcategory: "epic"
-    permission: "fstpchat.tag.menace"
-    name: "<dark_green>Menace"
-    tag: "<gradient:#008000:#00FF00>[ᴍᴇɴᴀᴄᴇ] </gradient>"
-    price: 100
-
-  monarch:
-    subcategory: "epic"
-    permission: "fstpchat.tag.monarch"
-    name: "<gradient:#FFD700:#B8860B>Monarch</gradient>"
-    tag: "<gradient:#FFD700:#B8860B>[ᴍᴏɴᴀʀᴄʜ] </gradient>"
-    price: 150
-
-  mystic:
-    subcategory: "epic"
-    permission: "fstpchat.tag.mystic"
-    name: "<dark_purple>Mystic"
-    tag: "<gradient:#9966CC:#4B0082>[ᴍʏsᴛɪᴄ] </gradient>"
-    price: 100
-
-  nebula:
-    subcategory: "legendary"
-    permission: "fstpchat.tag.nebula"
-    name: "<gradient:#FF007F:#7B2CBF>Nebula</gradient>"
-    tag: "<gradient:#FF007F:#7B2CBF>[ɴᴇʙᴜʟᴀ] </gradient>"
-    price: 150
-
-  ninja:
-    subcategory: "epic"
-    permission: "fstpchat.tag.ninja"
-    name: "<dark_gray>Ninja"
-    tag: "<dark_gray>[ɴɪɴᴊᴀ] "
-    price: 100
-
-  noob:
-    subcategory: "common"
-    permission: "fstpchat.tag.noob"
-    name: "<green>Noob"
-    tag: "<green>[ɴᴏᴏʙ] "
-    price: 100
-
   og:
     subcategory: "rare"
     permission: "fstpchat.tag.og"
     name: "<gray>OG"
     tag: "<gray>[ᴏɢ] "
     price: 100
-
-  paladin:
-    subcategory: "rare"
-    permission: "fstpchat.tag.paladin"
-    name: "<yellow>Paladin"
-    tag: "<yellow>[ᴘᴀʟᴀᴅɪɴ] "
-    price: 100
-
-  phoenix:
-    subcategory: "legendary"
-    permission: "fstpchat.tag.phoenix"
-    name: "<gold>Phoenix"
-    tag: "<gradient:#FF4500:#FFD700>[ᴘʜᴏᴇɴɪx] </gradient>"
-    price: 100
-
-  pirate:
-    subcategory: "epic"
-    permission: "fstpchat.tag.pirate"
-    name: "<gold>Pirate"
-    tag: "<gold>[ᴘɪʀᴀᴛᴇ] "
-    price: 100
-
-  pog:
-    subcategory: "epic"
-    permission: "fstpchat.tag.pog"
-    name: "<green>POG"
-    tag: "<gradient:#39FF14:#00FF00>[ᴘᴏɢ] </gradient>"
-    price: 100
-
-  potato:
-    subcategory: "common"
-    permission: "fstpchat.tag.potato"
-    name: "<gold>Potato"
-    tag: "<gold>[ᴘᴏᴛᴀᴛᴏ] "
 
   pride:
     subcategory: "legendary"
@@ -1303,12 +1225,245 @@ custom-chat-tags:
     tag: "<gradient:#FF69B4:#FF9F68:#FFD700>[ǫᴜᴇᴇɴ] </gradient>"
     price: 100
 
+  # ---------- SMP ----------
+  alien:
+    subcategory: "epic"
+    permission: "fstpchat.tag.alien"
+    name: "<green>Alien"
+    tag: "<gradient:#00FF00:#00FFAA>[ᴀʟɪᴇɴ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  bee:
+    subcategory: "rare"
+    permission: "fstpchat.tag.bee"
+    name: "<yellow>Bee"
+    tag: "<gradient:#FFD700:#F59E0B:#374151>[ʙᴇᴇ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  blessed:
+    subcategory: "epic"
+    permission: "fstpchat.tag.blessed"
+    name: "<yellow>Blessed"
+    tag: "<gradient:#FFD700:#FFFFFF>[ʙʟᴇssᴇᴅ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  caffeinated:
+    subcategory: "rare"
+    permission: "fstpchat.tag.caffeinated"
+    name: "<gold>Caffeinated"
+    tag: "<gold>[ᴄᴀꜰꜰᴇɪɴᴀᴛᴇᴅ] "
+    price: 100
+    server-id: "SMP"
+
+  cat:
+    subcategory: "rare"
+    permission: "fstpchat.tag.cat"
+    name: "<yellow>Cat"
+    tag: "<yellow>[ᴄᴀᴛ] "
+    price: 100
+    server-id: "SMP"
+
+  chaotic:
+    subcategory: "epic"
+    permission: "fstpchat.tag.chaotic"
+    name: "<red>Chaotic"
+    tag: "<gradient:#FF0000:#FFFF00>[ᴄʜᴀᴏᴛɪᴄ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  cowboy:
+    subcategory: "epic"
+    permission: "fstpchat.tag.cowboy"
+    name: "<gold>Cowboy"
+    tag: "<gold>[ᴄᴏᴡʙᴏʏ] "
+    price: 100
+    server-id: "SMP"
+
+  crimson:
+    subcategory: "epic"
+    permission: "fstpchat.tag.crimson"
+    name: "<#DC143C>Crimson"
+    tag: "<#DC143C>[ᴄʀɪᴍsᴏɴ] "
+    price: 100
+    server-id: "SMP"
+
+  cursed:
+    subcategory: "epic"
+    permission: "fstpchat.tag.cursed"
+    name: "<dark_purple>Cursed"
+    tag: "<gradient:#9D4EDD:#5A189A:#240046>[ᴄᴜʀsᴇᴅ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  dragon:
+    subcategory: "epic"
+    permission: "fstpchat.tag.dragon"
+    name: "<dark_green>Dragon"
+    tag: "<gradient:#1B5E20:#4CAF50:#9CCC65>[ᴅʀᴀɢᴏɴ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  duck:
+    subcategory: "rare"
+    permission: "fstpchat.tag.duck"
+    name: "<yellow>Duck"
+    tag: "<yellow>[ᴅᴜᴄᴋ] "
+    price: 100
+    server-id: "SMP"
+
+  feral:
+    subcategory: "epic"
+    permission: "fstpchat.tag.feral"
+    name: "<dark_purple>Feral"
+    tag: "<dark_purple>[ꜰᴇʀᴀʟ] "
+    price: 100
+    server-id: "SMP"
+
+  frog:
+    subcategory: "rare"
+    permission: "fstpchat.tag.frog"
+    name: "<green>Frog"
+    tag: "<green>[ꜰʀᴏɢ] "
+    price: 100
+    server-id: "SMP"
+
+  galaxy:
+    subcategory: "epic"
+    permission: "fstpchat.tag.galaxy"
+    name: "<gradient:#3B2F63:#7B2CBF:#00BBF9>Galaxy</gradient>"
+    tag: "<gradient:#3B2F63:#7B2CBF:#00BBF9>[ɢᴀʟᴀxʏ] </gradient>"
+    price: 150
+    server-id: "SMP"
+
+  glitch:
+    subcategory: "epic"
+    permission: "fstpchat.tag.glitch"
+    name: "<dark_gray>Glitch"
+    tag: "<gradient:#00FF87:#00FFFF:#FF00FF>[ɢʟɪᴛᴄʜ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  goblin:
+    subcategory: "epic"
+    permission: "fstpchat.tag.goblin"
+    name: "<green>Goblin"
+    tag: "<dark_green>[ɢᴏʙʟɪɴ] "
+    price: 100
+    server-id: "SMP"
+
+  gremlin:
+    subcategory: "epic"
+    permission: "fstpchat.tag.gremlin"
+    name: "<green>Gremlin"
+    tag: "<green>[ɢʀᴇᴍʟɪɴ] "
+    price: 100
+    server-id: "SMP"
+
+  guardian:
+    subcategory: "rare"
+    permission: "fstpchat.tag.guardian"
+    name: "<dark_aqua>Guardian"
+    tag: "<dark_aqua>[ɢᴜᴀʀᴅɪᴀɴ] "
+    price: 100
+    server-id: "SMP"
+
+  menace:
+    subcategory: "epic"
+    permission: "fstpchat.tag.menace"
+    name: "<dark_green>Menace"
+    tag: "<gradient:#008000:#00FF00>[ᴍᴇɴᴀᴄᴇ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  monarch:
+    subcategory: "epic"
+    permission: "fstpchat.tag.monarch"
+    name: "<gradient:#FFD700:#B8860B>Monarch</gradient>"
+    tag: "<gradient:#FFD700:#B8860B>[ᴍᴏɴᴀʀᴄʜ] </gradient>"
+    price: 150
+    server-id: "SMP"
+
+  mystic:
+    subcategory: "epic"
+    permission: "fstpchat.tag.mystic"
+    name: "<dark_purple>Mystic"
+    tag: "<gradient:#9966CC:#4B0082>[ᴍʏsᴛɪᴄ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  nebula:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.nebula"
+    name: "<gradient:#FF007F:#7B2CBF>Nebula</gradient>"
+    tag: "<gradient:#FF007F:#7B2CBF>[ɴᴇʙᴜʟᴀ] </gradient>"
+    price: 150
+    server-id: "SMP"
+
+  ninja:
+    subcategory: "epic"
+    permission: "fstpchat.tag.ninja"
+    name: "<dark_gray>Ninja"
+    tag: "<dark_gray>[ɴɪɴᴊᴀ] "
+    price: 100
+    server-id: "SMP"
+
+  noob:
+    subcategory: "common"
+    permission: "fstpchat.tag.noob"
+    name: "<green>Noob"
+    tag: "<green>[ɴᴏᴏʙ] "
+    price: 100
+    server-id: "SMP"
+
+  paladin:
+    subcategory: "rare"
+    permission: "fstpchat.tag.paladin"
+    name: "<yellow>Paladin"
+    tag: "<yellow>[ᴘᴀʟᴀᴅɪɴ] "
+    price: 100
+    server-id: "SMP"
+
+  phoenix:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.phoenix"
+    name: "<gold>Phoenix"
+    tag: "<gradient:#FF4500:#FFD700>[ᴘʜᴏᴇɴɪx] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  pirate:
+    subcategory: "epic"
+    permission: "fstpchat.tag.pirate"
+    name: "<gold>Pirate"
+    tag: "<gold>[ᴘɪʀᴀᴛᴇ] "
+    price: 100
+    server-id: "SMP"
+
+  pog:
+    subcategory: "epic"
+    permission: "fstpchat.tag.pog"
+    name: "<green>POG"
+    tag: "<gradient:#39FF14:#00FF00>[ᴘᴏɢ] </gradient>"
+    price: 100
+    server-id: "SMP"
+
+  potato:
+    subcategory: "common"
+    permission: "fstpchat.tag.potato"
+    name: "<gold>Potato"
+    tag: "<gold>[ᴘᴏᴛᴀᴛᴏ] "
+    server-id: "SMP"
+
   ranger:
     subcategory: "rare"
     permission: "fstpchat.tag.ranger"
     name: "<green>Ranger"
     tag: "<green>[ʀᴀɴɢᴇʀ] "
     price: 100
+    server-id: "SMP"
 
   robot:
     subcategory: "epic"
@@ -1316,6 +1471,7 @@ custom-chat-tags:
     name: "<gray>Robot"
     tag: "<#00FFFF>[ʀᴏʙᴏᴛ] "
     price: 100
+    server-id: "SMP"
 
   scholar:
     subcategory: "rare"
@@ -1323,12 +1479,14 @@ custom-chat-tags:
     name: "<aqua>Scholar"
     tag: "<aqua>[sᴄʜᴏʟᴀʀ] "
     price: 100
+    server-id: "SMP"
 
   shark:
     subcategory: "epic"
     permission: "fstpchat.tag.shark"
     name: "<blue>Shark"
     tag: "<blue>[sʜᴀʀᴋ] "
+    server-id: "SMP"
 
   simp:
     subcategory: "epic"
@@ -1336,6 +1494,7 @@ custom-chat-tags:
     name: "<light_purple>Simp"
     tag: "<light_purple>[sɪᴍᴘ] "
     price: 100
+    server-id: "SMP"
 
   sleepy:
     subcategory: "rare"
@@ -1343,6 +1502,7 @@ custom-chat-tags:
     name: "<blue>Sleepy"
     tag: "<blue>[sʟᴇᴇᴘʏ] "
     price: 100
+    server-id: "SMP"
 
   smoothbrain:
     subcategory: "epic"
@@ -1350,6 +1510,7 @@ custom-chat-tags:
     name: "<light_purple>Smooth Brain"
     tag: "<light_purple>[sᴍᴏᴏᴛʜ ʙʀᴀɪɴ] "
     price: 100
+    server-id: "SMP"
 
   spicy:
     subcategory: "epic"
@@ -1357,6 +1518,7 @@ custom-chat-tags:
     name: "<red>Spicy"
     tag: "<gradient:#FF4500:#FF0000>[sᴘɪᴄʏ] </gradient>"
     price: 100
+    server-id: "SMP"
 
   starlight:
     subcategory: "epic"
@@ -1364,6 +1526,7 @@ custom-chat-tags:
     name: "<gradient:#FFF8DC:#E0AAFF:#9D50BB>Starlight</gradient>"
     tag: "<gradient:#FFF8DC:#E0AAFF:#9D50BB>[sᴛᴀʀʟɪɢʜᴛ] </gradient>"
     price: 150
+    server-id: "SMP"
 
   titan:
     subcategory: "epic"
@@ -1371,6 +1534,7 @@ custom-chat-tags:
     name: "<dark_gray>Titan"
     tag: "<gradient:#ADB5BD:#6C757D:#343A40>[ᴛɪᴛᴀɴ] </gradient>"
     price: 100
+    server-id: "SMP"
 
   unhinged:
     subcategory: "rare"
@@ -1378,12 +1542,14 @@ custom-chat-tags:
     name: "<red>Unhinged"
     tag: "<dark_red>[ᴜɴʜɪɴɢᴇᴅ] "
     price: 100
+    server-id: "SMP"
 
   vampire:
     subcategory: "epic"
     permission: "fstpchat.tag.vampire"
     name: "<dark_red>Vampire"
     tag: "<dark_red>[ᴠᴀᴍᴘɪʀᴇ] "
+    server-id: "SMP"
 
   vibes:
     subcategory: "epic"
@@ -1391,6 +1557,7 @@ custom-chat-tags:
     name: "<gold>Vibes"
     tag: "<gold>[ᴠɪʙᴇs] "
     price: 100
+    server-id: "SMP"
 
   voyager:
     subcategory: "epic"
@@ -1398,6 +1565,7 @@ custom-chat-tags:
     name: "<blue>Voyager"
     tag: "<gradient:#00CFFF:#0066CC>[ᴠᴏʏᴀɢᴇʀ] </gradient>"
     price: 100
+    server-id: "SMP"
 
   wanderer:
     subcategory: "rare"
@@ -1405,6 +1573,7 @@ custom-chat-tags:
     name: "<gold>Wanderer"
     tag: "<gold>[ᴡᴀɴᴅᴇʀᴇʀ] "
     price: 100
+    server-id: "SMP"
 
   wizard:
     subcategory: "epic"
@@ -1412,6 +1581,7 @@ custom-chat-tags:
     name: "<dark_purple>Wizard"
     tag: "<dark_purple>[ᴡɪᴢᴀʀᴅ] "
     price: 100
+    server-id: "SMP"
 
   wolf:
     subcategory: "epic"
@@ -1419,122 +1589,9 @@ custom-chat-tags:
     name: "<white>Wolf"
     tag: "<white>[ᴡᴏʟꜰ] "
     price: 100
+    server-id: "SMP"
 
-
-  # ---------- Gens / Tycoon ----------
-  tycoon:
-    subcategory: "epic"
-    permission: "fstpchat.tag.tycoon"
-    name: "<gradient:#FFD700:#FBBF24:#F59E0B>Tycoon</gradient>"
-    tag: "<gradient:#FFD700:#FBBF24:#F59E0B>[ᴛʏᴄᴏᴏɴ] </gradient>"
-    price: 200
-    server-id: "gens"
-
-  millionaire:
-    subcategory: "epic"
-    permission: "fstpchat.tag.millionaire"
-    name: "<gradient:#10B981:#34D399:#6EE7B7>Millionaire</gradient>"
-    tag: "<gradient:#10B981:#34D399:#6EE7B7>[ᴍɪʟʟɪᴏɴᴀɪʀᴇ] </gradient>"
-    price: 250
-    server-id: "gens"
-
-  billionaire:
-    subcategory: "legendary"
-    permission: "fstpchat.tag.billionaire"
-    name: "<gradient:#34D399:#A3E635:#FACC15>Billionaire</gradient>"
-    tag: "<gradient:#34D399:#A3E635:#FACC15>[ʙɪʟʟɪᴏɴᴀɪʀᴇ] </gradient>"
-    price: 500
-    server-id: "gens"
-
-  stonks:
-    subcategory: "epic"
-    permission: "fstpchat.tag.stonks"
-    name: "<gradient:#22C55E:#4ADE80:#BBF7D0>Stonks</gradient>"
-    tag: "<gradient:#22C55E:#4ADE80:#BBF7D0>[ꜱᴛᴏɴᴋꜱ] </gradient>"
-    price: 200
-    server-id: "gens"
-
-  profit:
-    subcategory: "rare"
-    permission: "fstpchat.tag.profit"
-    name: "<gradient:#4ADE80:#2DD4BF>Profit</gradient>"
-    tag: "<gradient:#4ADE80:#2DD4BF>[ᴘʀᴏꜰɪᴛ] </gradient>"
-    price: 150
-    server-id: "gens"
-
-  cash_cow:
-    subcategory: "rare"
-    permission: "fstpchat.tag.cash_cow"
-    name: "<gradient:#FBBF24:#F59E0B:#D97706>Cash Cow</gradient>"
-    tag: "<gradient:#FBBF24:#F59E0B:#D97706>[ᴄᴀꜱʜᴄᴏᴡ] </gradient>"
-    price: 150
-    server-id: "gens"
-
-  gen_lord:
-    subcategory: "legendary"
-    permission: "fstpchat.tag.gen_lord"
-    name: "<gradient:#38BDF8:#6366F1:#A855F7>Gen Lord</gradient>"
-    tag: "<gradient:#38BDF8:#6366F1:#A855F7>[ɢᴇɴʟᴏʀᴅ] </gradient>"
-    price: 300
-    server-id: "gens"
-
-  grinder:
-    subcategory: "rare"
-    permission: "fstpchat.tag.grinder"
-    name: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>Grinder</gradient>"
-    tag: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>[ɢʀɪɴᴅᴇʀ] </gradient>"
-    price: 125
-    server-id: "gens"
-
-  rebirth:
-    subcategory: "epic"
-    permission: "fstpchat.tag.rebirth"
-    name: "<gradient:#EC4899:#D946EF:#8B5CF6>Rebirth</gradient>"
-    tag: "<gradient:#EC4899:#D946EF:#8B5CF6>[ʀᴇʙɪʀᴛʜ] </gradient>"
-    price: 250
-    server-id: "gens"
-
-  prestiged:
-    subcategory: "legendary"
-    permission: "fstpchat.tag.prestiged"
-    name: "<gradient:#F43F5E:#FB7185:#FDBA74>Prestiged</gradient>"
-    tag: "<gradient:#F43F5E:#FB7185:#FDBA74>[ᴘʀᴇꜱᴛɪɢᴇᴅ] </gradient>"
-    price: 300
-    server-id: "gens"
-
-  afk_king:
-    subcategory: "rare"
-    permission: "fstpchat.tag.afk_king"
-    name: "<gradient:#818CF8:#A78BFA:#C4B5FD>AFK King</gradient>"
-    tag: "<gradient:#818CF8:#A78BFA:#C4B5FD>[ᴀꜰᴋᴋɪɴɢ] </gradient>"
-    price: 175
-    server-id: "gens"
-
-  sell_wand:
-    subcategory: "epic"
-    permission: "fstpchat.tag.sell_wand"
-    name: "<gradient:#FACC15:#FB923C:#F97316>Sell Wand</gradient>"
-    tag: "<gradient:#FACC15:#FB923C:#F97316>[ꜱᴇʟʟᴡᴀɴᴅ] </gradient>"
-    price: 225
-    server-id: "gens"
-
-  vaulted:
-    subcategory: "epic"
-    permission: "fstpchat.tag.vaulted"
-    name: "<gradient:#64748B:#CBD5E1:#FDE047>Vaulted</gradient>"
-    tag: "<gradient:#64748B:#CBD5E1:#FDE047>[ᴠᴀᴜʟᴛᴇᴅ] </gradient>"
-    price: 250
-    server-id: "gens"
-
-  monopoly:
-    subcategory: "legendary"
-    permission: "fstpchat.tag.monopoly"
-    name: "<gradient:#EF4444:#F97316:#FACC15>Monopoly</gradient>"
-    tag: "<gradient:#EF4444:#F97316:#FACC15>[ᴍᴏɴᴏᴘᴏʟʏ] </gradient>"
-    price: 400
-    server-id: "gens"
-
-  # ---------- Seasonal ----------
+  # ---------- SMP Seasonal ----------
   spring:
     subcategory: "legendary"
     permission: "fstpchat.tag.spring"
@@ -1739,8 +1796,7 @@ custom-chat-tags:
     tag: "<gradient:#FF69B4:#FF9F68:#FFD700>[ᴄᴇʟᴇʙʀᴀᴛᴇ] </gradient>"
     server-id: "SMP"
 
-
-  # ---------- Skill Prestige Tags (Prestige 1 & 2 - 42 Skills) ----------
+  # ---------- SMP Skill Prestige ----------
   agility_p1:
     subcategory: "rare"
     permission: "fstpchat.tag.skill.agility.p1"
@@ -2329,15 +2385,239 @@ custom-chat-tags:
     tag: "<gradient:#39FF14:#0B6623>[ᴠᴇɴᴏᴍᴀɴᴄᴇʀ] </gradient>"
     server-id: "SMP"
 
-# Custom chat colors (color of message text)
+  # ---------- Gens ----------
+  tycoon:
+    subcategory: "epic"
+    permission: "fstpchat.tag.tycoon"
+    name: "<gradient:#FFD700:#FBBF24:#F59E0B>Tycoon</gradient>"
+    tag: "<gradient:#FFD700:#FBBF24:#F59E0B>[ᴛʏᴄᴏᴏɴ] </gradient>"
+    price: 200
+    server-id: "gens"
+
+  millionaire:
+    subcategory: "epic"
+    permission: "fstpchat.tag.millionaire"
+    name: "<gradient:#10B981:#34D399:#6EE7B7>Millionaire</gradient>"
+    tag: "<gradient:#10B981:#34D399:#6EE7B7>[ᴍɪʟʟɪᴏɴᴀɪʀᴇ] </gradient>"
+    price: 250
+    server-id: "gens"
+
+  billionaire:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.billionaire"
+    name: "<gradient:#34D399:#A3E635:#FACC15>Billionaire</gradient>"
+    tag: "<gradient:#34D399:#A3E635:#FACC15>[ʙɪʟʟɪᴏɴᴀɪʀᴇ] </gradient>"
+    price: 500
+    server-id: "gens"
+
+  stonks:
+    subcategory: "epic"
+    permission: "fstpchat.tag.stonks"
+    name: "<gradient:#22C55E:#4ADE80:#BBF7D0>Stonks</gradient>"
+    tag: "<gradient:#22C55E:#4ADE80:#BBF7D0>[ꜱᴛᴏɴᴋꜱ] </gradient>"
+    price: 200
+    server-id: "gens"
+
+  profit:
+    subcategory: "rare"
+    permission: "fstpchat.tag.profit"
+    name: "<gradient:#4ADE80:#2DD4BF>Profit</gradient>"
+    tag: "<gradient:#4ADE80:#2DD4BF>[ᴘʀᴏꜰɪᴛ] </gradient>"
+    price: 150
+    server-id: "gens"
+
+  cash_cow:
+    subcategory: "rare"
+    permission: "fstpchat.tag.cash_cow"
+    name: "<gradient:#FBBF24:#F59E0B:#D97706>Cash Cow</gradient>"
+    tag: "<gradient:#FBBF24:#F59E0B:#D97706>[ᴄᴀꜱʜᴄᴏᴡ] </gradient>"
+    price: 150
+    server-id: "gens"
+
+  gen_lord:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.gen_lord"
+    name: "<gradient:#38BDF8:#6366F1:#A855F7>Gen Lord</gradient>"
+    tag: "<gradient:#38BDF8:#6366F1:#A855F7>[ɢᴇɴʟᴏʀᴅ] </gradient>"
+    price: 300
+    server-id: "gens"
+
+  grinder:
+    subcategory: "rare"
+    permission: "fstpchat.tag.grinder"
+    name: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>Grinder</gradient>"
+    tag: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>[ɢʀɪɴᴅᴇʀ] </gradient>"
+    price: 125
+    server-id: "gens"
+
+  rebirth:
+    subcategory: "epic"
+    permission: "fstpchat.tag.rebirth"
+    name: "<gradient:#EC4899:#D946EF:#8B5CF6>Rebirth</gradient>"
+    tag: "<gradient:#EC4899:#D946EF:#8B5CF6>[ʀᴇʙɪʀᴛʜ] </gradient>"
+    price: 250
+    server-id: "gens"
+
+  prestiged:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.prestiged"
+    name: "<gradient:#F43F5E:#FB7185:#FDBA74>Prestiged</gradient>"
+    tag: "<gradient:#F43F5E:#FB7185:#FDBA74>[ᴘʀᴇꜱᴛɪɢᴇᴅ] </gradient>"
+    price: 300
+    server-id: "gens"
+
+  afk_king:
+    subcategory: "rare"
+    permission: "fstpchat.tag.afk_king"
+    name: "<gradient:#818CF8:#A78BFA:#C4B5FD>AFK King</gradient>"
+    tag: "<gradient:#818CF8:#A78BFA:#C4B5FD>[ᴀꜰᴋᴋɪɴɢ] </gradient>"
+    price: 175
+    server-id: "gens"
+
+  sell_wand:
+    subcategory: "epic"
+    permission: "fstpchat.tag.sell_wand"
+    name: "<gradient:#FACC15:#FB923C:#F97316>Sell Wand</gradient>"
+    tag: "<gradient:#FACC15:#FB923C:#F97316>[ꜱᴇʟʟᴡᴀɴᴅ] </gradient>"
+    price: 225
+    server-id: "gens"
+
+  vaulted:
+    subcategory: "epic"
+    permission: "fstpchat.tag.vaulted"
+    name: "<gradient:#64748B:#CBD5E1:#FDE047>Vaulted</gradient>"
+    tag: "<gradient:#64748B:#CBD5E1:#FDE047>[ᴠᴀᴜʟᴛᴇᴅ] </gradient>"
+    price: 250
+    server-id: "gens"
+
+  monopoly:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.monopoly"
+    name: "<gradient:#EF4444:#F97316:#FACC15>Monopoly</gradient>"
+    tag: "<gradient:#EF4444:#F97316:#FACC15>[ᴍᴏɴᴏᴘᴏʟʏ] </gradient>"
+    price: 400
+    server-id: "gens"
+
+  # ---------- Housing ----------
+  architect:
+    subcategory: "epic"
+    permission: "fstpchat.tag.architect"
+    name: "<gradient:#60A5FA:#93C5FD:#E0F2FE>Architect</gradient>"
+    tag: "<gradient:#60A5FA:#93C5FD:#E0F2FE>[ᴀʀᴄʜɪᴛᴇᴄᴛ] </gradient>"
+    price: 200
+    server-id: "housing"
+
+  builder:
+    subcategory: "rare"
+    permission: "fstpchat.tag.builder"
+    name: "<gradient:#F59E0B:#FBBF24:#FEF08A>Builder</gradient>"
+    tag: "<gradient:#F59E0B:#FBBF24:#FEF08A>[ʙᴜɪʟᴅᴇʀ] </gradient>"
+    price: 150
+    server-id: "housing"
+
+  cookies:
+    subcategory: "rare"
+    permission: "fstpchat.tag.cookies"
+    name: "<gradient:#B45309:#F59E0B:#FDE68A>Cookies</gradient>"
+    tag: "<gradient:#B45309:#F59E0B:#FDE68A>[ᴄᴏᴏᴋɪᴇꜱ] </gradient>"
+    price: 175
+    server-id: "housing"
+
+  co_owner:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.co_owner"
+    name: "<gradient:#FB7185:#F43F5E:#FDA4AF>Co-Owner</gradient>"
+    tag: "<gradient:#FB7185:#F43F5E:#FDA4AF>[ᴄᴏ-ᴏᴡɴᴇʀ] </gradient>"
+    price: 300
+    server-id: "housing"
+
+  resident:
+    subcategory: "rare"
+    permission: "fstpchat.tag.resident"
+    name: "<gradient:#34D399:#6EE7B7:#A7F3D0>Resident</gradient>"
+    tag: "<gradient:#34D399:#6EE7B7:#A7F3D0>[ʀᴇꜱɪᴅᴇɴᴛ] </gradient>"
+    price: 150
+    server-id: "housing"
+
+  parkour:
+    subcategory: "epic"
+    permission: "fstpchat.tag.parkour"
+    name: "<gradient:#22D3EE:#38BDF8:#818CF8>Parkour</gradient>"
+    tag: "<gradient:#22D3EE:#38BDF8:#818CF8>[ᴘᴀʀᴋᴏᴜʀ] </gradient>"
+    price: 200
+    server-id: "housing"
+
+  roleplay:
+    subcategory: "epic"
+    permission: "fstpchat.tag.roleplay"
+    name: "<gradient:#C084FC:#E879F9:#F472B6>Roleplay</gradient>"
+    tag: "<gradient:#C084FC:#E879F9:#F472B6>[ʀᴏʟᴇᴘʟᴀʏ] </gradient>"
+    price: 175
+    server-id: "housing"
+
+  host:
+    subcategory: "epic"
+    permission: "fstpchat.tag.host"
+    name: "<gradient:#FACC15:#F97316:#FB7185>Host</gradient>"
+    tag: "<gradient:#FACC15:#F97316:#FB7185>[ʜᴏꜱᴛ] </gradient>"
+    price: 250
+    server-id: "housing"
+
+  designer:
+    subcategory: "epic"
+    permission: "fstpchat.tag.designer"
+    name: "<gradient:#F472B6:#EC4899:#C084FC>Designer</gradient>"
+    tag: "<gradient:#F472B6:#EC4899:#C084FC>[ᴅᴇꜱɪɢɴᴇʀ] </gradient>"
+    price: 200
+    server-id: "housing"
+
+  pvp_housing:
+    subcategory: "epic"
+    permission: "fstpchat.tag.pvp_housing"
+    name: "<gradient:#EF4444:#F97316:#FBBF24>Duelist</gradient>"
+    tag: "<gradient:#EF4444:#F97316:#FBBF24>[ᴅᴜᴇʟɪꜱᴛ] </gradient>"
+    price: 225
+    server-id: "housing"
+
+  hallway:
+    subcategory: "rare"
+    permission: "fstpchat.tag.hallway"
+    name: "<gradient:#14B8A6:#2DD4BF:#99F6E4>Maze Runner</gradient>"
+    tag: "<gradient:#14B8A6:#2DD4BF:#99F6E4>[ᴍᴀᴢᴇʀᴜɴɴᴇʀ] </gradient>"
+    price: 175
+    server-id: "housing"
+
+  sandbox:
+    subcategory: "epic"
+    permission: "fstpchat.tag.sandbox"
+    name: "<gradient:#38BDF8:#4ADE80:#FACC15>Creative</gradient>"
+    tag: "<gradient:#38BDF8:#4ADE80:#FACC15>[ᴄʀᴇᴀᴛɪᴠᴇ] </gradient>"
+    price: 250
+    server-id: "housing"
+
+  vip_guest:
+    subcategory: "rare"
+    permission: "fstpchat.tag.vip_guest"
+    name: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>Guest</gradient>"
+    tag: "<gradient:#94A3B8:#CBD5E1:#F8FAFC>[ɢᴜᴇꜱᴛ] </gradient>"
+    price: 125
+    server-id: "housing"
+
+  top_house:
+    subcategory: "legendary"
+    permission: "fstpchat.tag.top_house"
+    name: "<gradient:#FFD700:#FEF08A:#38BDF8>Top House</gradient>"
+    tag: "<gradient:#FFD700:#FEF08A:#38BDF8>[ᴛᴏᴘʜᴏᴜꜱᴇ] </gradient>"
+    price: 450
+    server-id: "housing"
+
 custom-chat-colors:
   default:
     subcategory: "basic"
     name: "<white>White"
     color: "<white>"
 
-
-  # ---------- Ranks ----------
+  # ---------- Core (All Servers) ----------
   vip:
     subcategory: "gradient"
     permission: "fstpchat.colour.vip"
@@ -2362,28 +2642,12 @@ custom-chat-colors:
     name: "<#da9b36>Patron"
     color: "<#da9b36>"
 
-
-  # ---------- Generic Solid Colours ----------
   red:
     subcategory: "basic"
     permission: "fstpchat.colour.red"
     name: "<red>Red"
     color: "<red>"
     price: 50
-
-  crimson:
-    subcategory: "basic"
-    permission: "fstpchat.colour.crimson"
-    name: "<#DC143C>Crimson"
-    color: "<#DC143C>"
-    price: 75
-
-  coral:
-    subcategory: "basic"
-    permission: "fstpchat.colour.coral"
-    name: "<#FF7F50>Coral"
-    color: "<#FF7F50>"
-    price: 75
 
   orange:
     subcategory: "basic"
@@ -2413,20 +2677,6 @@ custom-chat-colors:
     color: "<green>"
     price: 50
 
-  emerald:
-    subcategory: "basic"
-    permission: "fstpchat.colour.emerald"
-    name: "<#50C878>Emerald"
-    color: "<#50C878>"
-    price: 75
-
-  dark_aqua:
-    subcategory: "basic"
-    permission: "fstpchat.colour.dark_aqua"
-    name: "<dark_aqua>Teal"
-    color: "<dark_aqua>"
-    price: 50
-
   aqua:
     subcategory: "basic"
     permission: "fstpchat.colour.aqua"
@@ -2448,13 +2698,6 @@ custom-chat-colors:
     color: "<dark_purple>"
     price: 50
 
-  lavender:
-    subcategory: "basic"
-    permission: "fstpchat.colour.lavender"
-    name: "<#B57EDC>Lavender"
-    color: "<#B57EDC>"
-    price: 75
-
   pink:
     subcategory: "basic"
     permission: "fstpchat.colour.pink"
@@ -2469,42 +2712,12 @@ custom-chat-colors:
     color: "<gray>"
     price: 50
 
-
-  # ---------- Generic Elements & Gradients ----------
-  air:
-    subcategory: "element"
-    permission: "fstpchat.colour.air"
-    name: "<gradient:#E0FFFF:#B0C4DE>Air"
-    color: "<gradient:#E0FFFF:#B0C4DE>"
-    price: 50
-
-  amethyst:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.amethyst"
-    name: "<gradient:#9D50BB:#E0AAFF>Amethyst</gradient>"
-    color: "<gradient:#9D50BB:#E0AAFF>"
-    price: 125
-
   celestial:
     subcategory: "gradient"
     permission: "fstpchat.colour.celestial"
     name: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>Celestial</gradient>"
     color: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>"
     price: 125
-
-  earth:
-    subcategory: "element"
-    permission: "fstpchat.colour.earth"
-    name: "<#6B4423>Earth"
-    color: "<#6B4423>"
-    price: 50
-
-  ember:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.ember"
-    name: "<gradient:#FF512F:#F09819>Ember</gradient>"
-    color: "<gradient:#FF512F:#F09819>"
-    price: 100
 
   fire:
     subcategory: "element"
@@ -2520,13 +2733,6 @@ custom-chat-colors:
     color: "<gradient:#E0FFFF:#5DADE2>"
     price: 100
 
-  neon:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.neon"
-    name: "<gradient:#39FF14:#00F5D4:#00FFFF>Neon</gradient>"
-    color: "<gradient:#39FF14:#00F5D4:#00FFFF>"
-    price: 125
-
   ocean:
     subcategory: "gradient"
     permission: "fstpchat.colour.ocean"
@@ -2541,13 +2747,6 @@ custom-chat-colors:
     color: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>"
     price: 100
 
-  sunrise:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.sunrise"
-    name: "<gradient:#FFD700:#FF9F68:#FF69B4>Sunrise</gradient>"
-    color: "<gradient:#FFD700:#FF9F68:#FF69B4>"
-    price: 100
-
   sunset:
     subcategory: "gradient"
     permission: "fstpchat.colour.sunset"
@@ -2555,12 +2754,102 @@ custom-chat-colors:
     color: "<gradient:#FF7E5F:#FEB47B>"
     price: 100
 
+  # ---------- SMP ----------
+  crimson:
+    subcategory: "basic"
+    permission: "fstpchat.colour.crimson"
+    name: "<#DC143C>Crimson"
+    color: "<#DC143C>"
+    price: 75
+    server-id: "SMP"
+
+  coral:
+    subcategory: "basic"
+    permission: "fstpchat.colour.coral"
+    name: "<#FF7F50>Coral"
+    color: "<#FF7F50>"
+    price: 75
+    server-id: "SMP"
+
+  emerald:
+    subcategory: "basic"
+    permission: "fstpchat.colour.emerald"
+    name: "<#50C878>Emerald"
+    color: "<#50C878>"
+    price: 75
+    server-id: "SMP"
+
+  dark_aqua:
+    subcategory: "basic"
+    permission: "fstpchat.colour.dark_aqua"
+    name: "<dark_aqua>Teal"
+    color: "<dark_aqua>"
+    price: 50
+    server-id: "SMP"
+
+  lavender:
+    subcategory: "basic"
+    permission: "fstpchat.colour.lavender"
+    name: "<#B57EDC>Lavender"
+    color: "<#B57EDC>"
+    price: 75
+    server-id: "SMP"
+
+  air:
+    subcategory: "element"
+    permission: "fstpchat.colour.air"
+    name: "<gradient:#E0FFFF:#B0C4DE>Air"
+    color: "<gradient:#E0FFFF:#B0C4DE>"
+    price: 50
+    server-id: "SMP"
+
+  amethyst:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.amethyst"
+    name: "<gradient:#9D50BB:#E0AAFF>Amethyst</gradient>"
+    color: "<gradient:#9D50BB:#E0AAFF>"
+    price: 125
+    server-id: "SMP"
+
+  earth:
+    subcategory: "element"
+    permission: "fstpchat.colour.earth"
+    name: "<#6B4423>Earth"
+    color: "<#6B4423>"
+    price: 50
+    server-id: "SMP"
+
+  ember:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.ember"
+    name: "<gradient:#FF512F:#F09819>Ember</gradient>"
+    color: "<gradient:#FF512F:#F09819>"
+    price: 100
+    server-id: "SMP"
+
+  neon:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.neon"
+    name: "<gradient:#39FF14:#00F5D4:#00FFFF>Neon</gradient>"
+    color: "<gradient:#39FF14:#00F5D4:#00FFFF>"
+    price: 125
+    server-id: "SMP"
+
+  sunrise:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.sunrise"
+    name: "<gradient:#FFD700:#FF9F68:#FF69B4>Sunrise</gradient>"
+    color: "<gradient:#FFD700:#FF9F68:#FF69B4>"
+    price: 100
+    server-id: "SMP"
+
   toxic:
     subcategory: "gradient"
     permission: "fstpchat.colour.toxic"
     name: "<gradient:#55FF55:#00AA00>Toxic</gradient>"
     color: "<gradient:#55FF55:#00AA00>"
     price: 100
+    server-id: "SMP"
 
   water:
     subcategory: "element"
@@ -2568,58 +2857,9 @@ custom-chat-colors:
     name: "<gradient:#00AAFF:#0044AA>Water"
     color: "<gradient:#00AAFF:#0044AA>"
     price: 50
+    server-id: "SMP"
 
-
-  # ---------- Gens / Tycoon ----------
-  liquid_gold:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.liquid_gold"
-    name: "<gradient:#FEF08A:#FACC15:#D97706>Liquid Gold</gradient>"
-    color: "<gradient:#FEF08A:#FACC15:#D97706>"
-    price: 175
-    server-id: "gens"
-
-  cash_green:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.cash_green"
-    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Green</gradient>"
-    color: "<gradient:#16A34A:#22C55E:#86EFAC>"
-    price: 150
-    server-id: "gens"
-
-  tycoon_wealth:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.tycoon_wealth"
-    name: "<gradient:#34D399:#A3E635:#FACC15>Tycoon Wealth</gradient>"
-    color: "<gradient:#34D399:#A3E635:#FACC15>"
-    price: 200
-    server-id: "gens"
-
-  rebirth_neon:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.rebirth_neon"
-    name: "<gradient:#C084FC:#E879F9:#F472B6>Rebirth Neon</gradient>"
-    color: "<gradient:#C084FC:#E879F9:#F472B6>"
-    price: 200
-    server-id: "gens"
-
-  industrial_steel:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.industrial_steel"
-    name: "<gradient:#94A3B8:#CBD5E1:#F59E0B>Industrial Steel</gradient>"
-    color: "<gradient:#94A3B8:#CBD5E1:#F59E0B>"
-    price: 150
-    server-id: "gens"
-
-  overclock:
-    subcategory: "gradient"
-    permission: "fstpchat.colour.overclock"
-    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock</gradient>"
-    color: "<gradient:#38BDF8:#22D3EE:#4ADE80>"
-    price: 175
-    server-id: "gens"
-
-  # ---------- Seasonal ----------
+  # ---------- SMP Seasonal ----------
   summer:
     subcategory: "holiday"
     permission: "fstpchat.colour.summer"
@@ -2704,15 +2944,111 @@ custom-chat-colors:
     color: "<gradient:#FF0000:#FFD700>"
     server-id: "SMP"
 
-# Custom name colours
+  # ---------- Gens ----------
+  liquid_gold:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.liquid_gold"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Liquid Gold</gradient>"
+    color: "<gradient:#FEF08A:#FACC15:#D97706>"
+    price: 175
+    server-id: "gens"
+
+  cash_green:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.cash_green"
+    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Green</gradient>"
+    color: "<gradient:#16A34A:#22C55E:#86EFAC>"
+    price: 150
+    server-id: "gens"
+
+  tycoon_wealth:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.tycoon_wealth"
+    name: "<gradient:#34D399:#A3E635:#FACC15>Tycoon Wealth</gradient>"
+    color: "<gradient:#34D399:#A3E635:#FACC15>"
+    price: 200
+    server-id: "gens"
+
+  rebirth_neon:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.rebirth_neon"
+    name: "<gradient:#C084FC:#E879F9:#F472B6>Rebirth Neon</gradient>"
+    color: "<gradient:#C084FC:#E879F9:#F472B6>"
+    price: 200
+    server-id: "gens"
+
+  industrial_steel:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.industrial_steel"
+    name: "<gradient:#94A3B8:#CBD5E1:#F59E0B>Industrial Steel</gradient>"
+    color: "<gradient:#94A3B8:#CBD5E1:#F59E0B>"
+    price: 150
+    server-id: "gens"
+
+  overclock:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.overclock"
+    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock</gradient>"
+    color: "<gradient:#38BDF8:#22D3EE:#4ADE80>"
+    price: 175
+    server-id: "gens"
+
+  # ---------- Housing ----------
+  blueprint_blue:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.blueprint_blue"
+    name: "<gradient:#38BDF8:#93C5FD:#E0F2FE>Blueprint Blue</gradient>"
+    color: "<gradient:#38BDF8:#93C5FD:#E0F2FE>"
+    price: 150
+    server-id: "housing"
+
+  cookie_dough:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.cookie_dough"
+    name: "<gradient:#D97706:#F59E0B:#FDE68A>Cookie Dough</gradient>"
+    color: "<gradient:#D97706:#F59E0B:#FDE68A>"
+    price: 150
+    server-id: "housing"
+
+  cozy_hearth:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.cozy_hearth"
+    name: "<gradient:#FB7185:#F97316:#FDBA74>Cozy Hearth</gradient>"
+    color: "<gradient:#FB7185:#F97316:#FDBA74>"
+    price: 175
+    server-id: "housing"
+
+  pastel_dream:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.pastel_dream"
+    name: "<gradient:#F9A8D4:#C4B5FD:#93C5FD>Pastel Dream</gradient>"
+    color: "<gradient:#F9A8D4:#C4B5FD:#93C5FD>"
+    price: 200
+    server-id: "housing"
+
+  terracotta_tile:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.terracotta_tile"
+    name: "<gradient:#EA580C:#FB923C:#FED7AA>Terracotta Tile</gradient>"
+    color: "<gradient:#EA580C:#FB923C:#FED7AA>"
+    price: 150
+    server-id: "housing"
+
+  mint_veranda:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.mint_veranda"
+    name: "<gradient:#34D399:#6EE7B7:#D1FAE5>Mint Veranda</gradient>"
+    color: "<gradient:#34D399:#6EE7B7:#D1FAE5>"
+    price: 175
+    server-id: "housing"
+
 custom-name-colours:
   default:
     subcategory: "basic"
     name: "<white>White (Default)"
     colour: "<white>"
 
-
-  # ---------- Ranks ----------
+  # ---------- Core (All Servers) ----------
   vip:
     subcategory: "special"
     permission: "fstpchat.namecolour.vip"
@@ -2737,8 +3073,6 @@ custom-name-colours:
     name: "<#da9b36>Patron"
     colour: "<#da9b36>"
 
-
-  # ---------- Generic Solid Colours ----------
   red:
     subcategory: "basic"
     permission: "fstpchat.namecolour.red"
@@ -2746,47 +3080,12 @@ custom-name-colours:
     colour: "<red>"
     price: 50
 
-  crimson:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.crimson"
-    name: "<#DC143C>Crimson"
-    colour: "<#DC143C>"
-    price: 75
-
-  maroon:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.maroon"
-    name: "<#800000>Maroon"
-    colour: "<#800000>"
-    price: 75
-
-  coral:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.coral"
-    name: "<#FF7F50>Coral"
-    colour: "<#FF7F50>"
-    price: 75
-
   orange:
     subcategory: "basic"
     permission: "fstpchat.namecolour.orange"
     name: "<gold>Orange"
     colour: "<gold>"
     price: 50
-
-  amber:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.amber"
-    name: "<#FFBF00>Amber"
-    colour: "<#FFBF00>"
-    price: 75
-
-  peach:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.peach"
-    name: "<#FFCBA4>Peach"
-    colour: "<#FFCBA4>"
-    price: 75
 
   gold:
     subcategory: "basic"
@@ -2802,13 +3101,6 @@ custom-name-colours:
     colour: "<yellow>"
     price: 50
 
-  lime:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.lime"
-    name: "<#32CD32>Lime"
-    colour: "<#32CD32>"
-    price: 50
-
   green:
     subcategory: "basic"
     permission: "fstpchat.namecolour.green"
@@ -2816,32 +3108,67 @@ custom-name-colours:
     colour: "<green>"
     price: 50
 
-  emerald:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.emerald"
-    name: "<#50C878>Emerald"
-    colour: "<#50C878>"
-    price: 75
-
-  mint:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.mint"
-    name: "<#98FF98>Mint"
-    colour: "<#98FF98>"
-    price: 75
-
-  dark_aqua:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.dark_aqua"
-    name: "<dark_aqua>Teal"
-    colour: "<dark_aqua>"
-    price: 50
-
   aqua:
     subcategory: "basic"
     permission: "fstpchat.namecolour.aqua"
     name: "<aqua>Aqua"
     colour: "<aqua>"
+    price: 50
+
+  blue:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.darkblue"
+    name: "<dark_blue>Blue"
+    colour: "<dark_blue>"
+    price: 50
+
+  purple:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.purple"
+    name: "<dark_purple>Purple"
+    colour: "<dark_purple>"
+    price: 50
+
+  pink:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.pink"
+    name: "<light_purple>Pink"
+    colour: "<light_purple>"
+    price: 50
+
+  silver:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.silver"
+    name: "<#C0C0C0>Silver"
+    colour: "<#C0C0C0>"
+    price: 75
+
+  rose:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.rose"
+    name: "<#FF007F>Rose"
+    colour: "<#FF007F>"
+    price: 75
+
+  peach:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.peach"
+    name: "<#FFCBA4>Peach"
+    colour: "<#FFCBA4>"
+    price: 75
+
+  amber:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.amber"
+    name: "<#FFBF00>Amber"
+    colour: "<#FFBF00>"
+    price: 75
+
+  lime:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.lime"
+    name: "<#32CD32>Lime"
+    colour: "<#32CD32>"
     price: 50
 
   cyan:
@@ -2858,26 +3185,12 @@ custom-name-colours:
     colour: "<#87CEEB>"
     price: 75
 
-  blue:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.darkblue"
-    name: "<dark_blue>Blue"
-    colour: "<dark_blue>"
-    price: 50
-
   indigo:
     subcategory: "basic"
     permission: "fstpchat.namecolour.indigo"
     name: "<#4B0082>Indigo"
     colour: "<#4B0082>"
     price: 75
-
-  purple:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.purple"
-    name: "<dark_purple>Purple"
-    colour: "<dark_purple>"
-    price: 50
 
   violet:
     subcategory: "basic"
@@ -2886,49 +3199,12 @@ custom-name-colours:
     colour: "<#8F00FF>"
     price: 75
 
-  lavender:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.lavender"
-    name: "<#B57EDC>Lavender"
-    colour: "<#B57EDC>"
-    price: 75
-
-  pink:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.pink"
-    name: "<light_purple>Pink"
-    colour: "<light_purple>"
-    price: 50
-
-  rose:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.rose"
-    name: "<#FF007F>Rose"
-    colour: "<#FF007F>"
-    price: 75
-
   magenta:
     subcategory: "basic"
     permission: "fstpchat.namecolour.magenta"
     name: "<#FF00FF>Magenta"
     colour: "<#FF00FF>"
     price: 75
-
-  silver:
-    subcategory: "basic"
-    permission: "fstpchat.namecolour.silver"
-    name: "<#C0C0C0>Silver"
-    colour: "<#C0C0C0>"
-    price: 75
-
-
-  # ---------- Generic Gradients ----------
-  abyss:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.abyss"
-    name: "<gradient:#240046:#5A189A:#9D4EDD>Abyss</gradient>"
-    colour: "<gradient:#240046:#5A189A:#9D4EDD>"
-    price: 125
 
   amethyst:
     subcategory: "special"
@@ -2944,75 +3220,12 @@ custom-name-colours:
     colour: "<gradient:#8A2BE2:#4CC9F0:#00FFFF>"
     price: 100
 
-  cherry:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.cherry"
-    name: "<gradient:#D31027:#EA384D>Cherry</gradient>"
-    colour: "<gradient:#D31027:#EA384D>"
-    price: 100
-
-  cotton_candy:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.cotton_candy"
-    name: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>Cotton Candy</gradient>"
-    colour: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>"
-    price: 125
-
-  crimson_flame:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.crimson_flame"
-    name: "<gradient:#8B0000:#D90429:#FF4500>Crimson Flame</gradient>"
-    colour: "<gradient:#8B0000:#D90429:#FF4500>"
-    price: 125
-
   cyberpunk:
     subcategory: "special"
     permission: "fstpchat.namecolour.cyberpunk"
     name: "<gradient:#FF00FF:#9D8CFF:#00FFFF>Cyberpunk</gradient>"
     colour: "<gradient:#FF00FF:#9D8CFF:#00FFFF>"
     price: 150
-
-  deepsea:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.deepsea"
-    name: "<gradient:#00CFFF:#0077B6:#001F3F>Deep Sea</gradient>"
-    colour: "<gradient:#00CFFF:#0077B6:#001F3F>"
-    price: 100
-
-  desert:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.desert"
-    name: "<gradient:#EDC9AF:#C2874A>Desert"
-    colour: "<gradient:#EDC9AF:#C2874A>"
-    price: 100
-
-  eclipse:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.eclipse"
-    name: "<gradient:#4B0082:#9D0208:#FF007F>Eclipse</gradient>"
-    colour: "<gradient:#4B0082:#9D0208:#FF007F>"
-    price: 125
-
-  ember:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.ember"
-    name: "<gradient:#FF512F:#F09819>Ember</gradient>"
-    colour: "<gradient:#FF512F:#F09819>"
-    price: 100
-
-  emerald_isle:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.emerald_isle"
-    name: "<gradient:#11998E:#38EF7D>Emerald Isle</gradient>"
-    colour: "<gradient:#11998E:#38EF7D>"
-    price: 125
-
-  frost:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.frost"
-    name: "<gradient:#E0FFFF:#5DADE2>Frost"
-    colour: "<gradient:#E0FFFF:#5DADE2>"
-    price: 100
 
   galaxy:
     subcategory: "special"
@@ -3021,53 +3234,11 @@ custom-name-colours:
     colour: "<gradient:#3B2F63:#7B2CBF:#00BBF9>"
     price: 175
 
-  golden_hour:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.golden_hour"
-    name: "<gradient:#F7971E:#FFD200>Golden Hour</gradient>"
-    colour: "<gradient:#F7971E:#FFD200>"
-    price: 125
-
-  inferno:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.inferno"
-    name: "<gradient:#FF4500:#FF8C00:#FFD700>Inferno</gradient>"
-    colour: "<gradient:#FF4500:#FF8C00:#FFD700>"
-    price: 125
-
-  lavender_mist:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.lavender_mist"
-    name: "<gradient:#B57EDC:#E6E6FA>Lavender Mist</gradient>"
-    colour: "<gradient:#B57EDC:#E6E6FA>"
-    price: 125
-
-  magma:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.magma"
-    name: "<gradient:#FF0000:#d9770e>Magma"
-    colour: "<gradient:#FF0000:#d9770e>"
-    price: 100
-
   midnight:
     subcategory: "special"
     permission: "fstpchat.namecolour.midnight"
     name: "<gradient:#1D3557:#457B9D:#A8DADC>Midnight</gradient>"
     colour: "<gradient:#1D3557:#457B9D:#A8DADC>"
-    price: 125
-
-  nebula:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.nebula"
-    name: "<gradient:#6E48AA:#7B68EE:#00D2FF>Nebula</gradient>"
-    colour: "<gradient:#6E48AA:#7B68EE:#00D2FF>"
-    price: 150
-
-  neon:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.neon"
-    name: "<gradient:#39FF14:#00F5D4:#00FFFF>Neon</gradient>"
-    colour: "<gradient:#39FF14:#00F5D4:#00FFFF>"
     price: 125
 
   ocean:
@@ -3077,26 +3248,12 @@ custom-name-colours:
     colour: "<gradient:#00B4DB:#0083B0>"
     price: 100
 
-  phoenix:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.phoenix"
-    name: "<gradient:#FF0000:#FF8C00:#FFD700>Phoenix</gradient>"
-    colour: "<gradient:#FF0000:#FF8C00:#FFD700>"
-    price: 150
-
   pride:
     subcategory: "special"
     permission: "fstpchat.namecolour.pride"
     name: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>Pride</gradient>"
     colour: "<gradient:#E50000:#FF8D00:#FFEE00:#028121:#004CFF:#770088>"
     price: 100
-
-  prismarine:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.prismarine"
-    name: "<gradient:#00CED1:#2E8B57>Prismarine</gradient>"
-    colour: "<gradient:#00CED1:#2E8B57>"
-    price: 125
 
   rainbow:
     subcategory: "special"
@@ -3105,20 +3262,6 @@ custom-name-colours:
     colour: "<gradient:#FF0000:#FF7F00:#FFFF00:#00FF00:#0000FF:#8B00FF>"
     price: 150
 
-  sakura:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.sakura"
-    name: "<gradient:#FFB7C5:#FF69B4>Sakura</gradient>"
-    colour: "<gradient:#FFB7C5:#FF69B4>"
-    price: 125
-
-  sunrise:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.sunrise"
-    name: "<gradient:#FFD700:#FF9F68:#FF69B4>Sunrise</gradient>"
-    colour: "<gradient:#FFD700:#FF9F68:#FF69B4>"
-    price: 100
-
   sunset:
     subcategory: "special"
     permission: "fstpchat.namecolour.sunset"
@@ -3126,80 +3269,232 @@ custom-name-colours:
     colour: "<gradient:#FFAA00:#FF55FF>"
     price: 100
 
+  # ---------- SMP ----------
+  crimson:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.crimson"
+    name: "<#DC143C>Crimson"
+    colour: "<#DC143C>"
+    price: 75
+    server-id: "SMP"
+
+  maroon:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.maroon"
+    name: "<#800000>Maroon"
+    colour: "<#800000>"
+    price: 75
+    server-id: "SMP"
+
+  coral:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.coral"
+    name: "<#FF7F50>Coral"
+    colour: "<#FF7F50>"
+    price: 75
+    server-id: "SMP"
+
+  emerald:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.emerald"
+    name: "<#50C878>Emerald"
+    colour: "<#50C878>"
+    price: 75
+    server-id: "SMP"
+
+  mint:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.mint"
+    name: "<#98FF98>Mint"
+    colour: "<#98FF98>"
+    price: 75
+    server-id: "SMP"
+
+  dark_aqua:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.dark_aqua"
+    name: "<dark_aqua>Teal"
+    colour: "<dark_aqua>"
+    price: 50
+    server-id: "SMP"
+
+  lavender:
+    subcategory: "basic"
+    permission: "fstpchat.namecolour.lavender"
+    name: "<#B57EDC>Lavender"
+    colour: "<#B57EDC>"
+    price: 75
+    server-id: "SMP"
+
+  abyss:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.abyss"
+    name: "<gradient:#240046:#5A189A:#9D4EDD>Abyss</gradient>"
+    colour: "<gradient:#240046:#5A189A:#9D4EDD>"
+    price: 125
+    server-id: "SMP"
+
+  cherry:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cherry"
+    name: "<gradient:#D31027:#EA384D>Cherry</gradient>"
+    colour: "<gradient:#D31027:#EA384D>"
+    price: 100
+    server-id: "SMP"
+
+  cotton_candy:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cotton_candy"
+    name: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>Cotton Candy</gradient>"
+    colour: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>"
+    price: 125
+    server-id: "SMP"
+
+  crimson_flame:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.crimson_flame"
+    name: "<gradient:#8B0000:#D90429:#FF4500>Crimson Flame</gradient>"
+    colour: "<gradient:#8B0000:#D90429:#FF4500>"
+    price: 125
+    server-id: "SMP"
+
+  deepsea:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.deepsea"
+    name: "<gradient:#00CFFF:#0077B6:#001F3F>Deep Sea</gradient>"
+    colour: "<gradient:#00CFFF:#0077B6:#001F3F>"
+    price: 100
+    server-id: "SMP"
+
+  desert:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.desert"
+    name: "<gradient:#EDC9AF:#C2874A>Desert"
+    colour: "<gradient:#EDC9AF:#C2874A>"
+    price: 100
+    server-id: "SMP"
+
+  eclipse:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.eclipse"
+    name: "<gradient:#4B0082:#9D0208:#FF007F>Eclipse</gradient>"
+    colour: "<gradient:#4B0082:#9D0208:#FF007F>"
+    price: 125
+    server-id: "SMP"
+
+  ember:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.ember"
+    name: "<gradient:#FF512F:#F09819>Ember</gradient>"
+    colour: "<gradient:#FF512F:#F09819>"
+    price: 100
+    server-id: "SMP"
+
+  emerald_isle:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.emerald_isle"
+    name: "<gradient:#11998E:#38EF7D>Emerald Isle</gradient>"
+    colour: "<gradient:#11998E:#38EF7D>"
+    price: 125
+    server-id: "SMP"
+
+  frost:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.frost"
+    name: "<gradient:#E0FFFF:#5DADE2>Frost"
+    colour: "<gradient:#E0FFFF:#5DADE2>"
+    price: 100
+    server-id: "SMP"
+
+  golden_hour:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.golden_hour"
+    name: "<gradient:#F7971E:#FFD200>Golden Hour</gradient>"
+    colour: "<gradient:#F7971E:#FFD200>"
+    price: 125
+    server-id: "SMP"
+
+  inferno:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.inferno"
+    name: "<gradient:#FF4500:#FF8C00:#FFD700>Inferno</gradient>"
+    colour: "<gradient:#FF4500:#FF8C00:#FFD700>"
+    price: 125
+    server-id: "SMP"
+
+  lavender_mist:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.lavender_mist"
+    name: "<gradient:#B57EDC:#E6E6FA>Lavender Mist</gradient>"
+    colour: "<gradient:#B57EDC:#E6E6FA>"
+    price: 125
+    server-id: "SMP"
+
+  magma:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.magma"
+    name: "<gradient:#FF0000:#d9770e>Magma"
+    colour: "<gradient:#FF0000:#d9770e>"
+    price: 100
+    server-id: "SMP"
+
+  nebula:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.nebula"
+    name: "<gradient:#6E48AA:#7B68EE:#00D2FF>Nebula</gradient>"
+    colour: "<gradient:#6E48AA:#7B68EE:#00D2FF>"
+    price: 150
+    server-id: "SMP"
+
+  neon:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.neon"
+    name: "<gradient:#39FF14:#00F5D4:#00FFFF>Neon</gradient>"
+    colour: "<gradient:#39FF14:#00F5D4:#00FFFF>"
+    price: 125
+    server-id: "SMP"
+
+  phoenix:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.phoenix"
+    name: "<gradient:#FF0000:#FF8C00:#FFD700>Phoenix</gradient>"
+    colour: "<gradient:#FF0000:#FF8C00:#FFD700>"
+    price: 150
+    server-id: "SMP"
+
+  prismarine:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.prismarine"
+    name: "<gradient:#00CED1:#2E8B57>Prismarine</gradient>"
+    colour: "<gradient:#00CED1:#2E8B57>"
+    price: 125
+    server-id: "SMP"
+
+  sakura:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.sakura"
+    name: "<gradient:#FFB7C5:#FF69B4>Sakura</gradient>"
+    colour: "<gradient:#FFB7C5:#FF69B4>"
+    price: 125
+    server-id: "SMP"
+
+  sunrise:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.sunrise"
+    name: "<gradient:#FFD700:#FF9F68:#FF69B4>Sunrise</gradient>"
+    colour: "<gradient:#FFD700:#FF9F68:#FF69B4>"
+    price: 100
+    server-id: "SMP"
+
   toxic:
     subcategory: "special"
     permission: "fstpchat.namecolour.toxic"
     name: "<gradient:#55FF55:#00AA00>Toxic Goo"
     colour: "<gradient:#55FF55:#00AA00>"
     price: 100
+    server-id: "SMP"
 
-
-  # ---------- Gens / Tycoon ----------
-  liquid_gold:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.liquid_gold"
-    name: "<gradient:#FEF08A:#FACC15:#D97706>Liquid Gold</gradient>"
-    colour: "<gradient:#FEF08A:#FACC15:#D97706>"
-    price: 175
-    server-id: "gens"
-
-  cash_green:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.cash_green"
-    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Green</gradient>"
-    colour: "<gradient:#16A34A:#22C55E:#86EFAC>"
-    price: 150
-    server-id: "gens"
-
-  billionaire_shine:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.billionaire_shine"
-    name: "<gradient:#34D399:#A3E635:#FACC15>Billionaire Shine</gradient>"
-    colour: "<gradient:#34D399:#A3E635:#FACC15>"
-    price: 250
-    server-id: "gens"
-
-  gen_overclock:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.gen_overclock"
-    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Gen Overclock</gradient>"
-    colour: "<gradient:#38BDF8:#22D3EE:#4ADE80>"
-    price: 175
-    server-id: "gens"
-
-  rebirth_aura:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.rebirth_aura"
-    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Aura</gradient>"
-    colour: "<gradient:#A855F7:#E879F9:#F472B6>"
-    price: 200
-    server-id: "gens"
-
-  vault_platinum:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.vault_platinum"
-    name: "<gradient:#94A3B8:#E2E8F0:#FFFFFF>Vault Platinum</gradient>"
-    colour: "<gradient:#94A3B8:#E2E8F0:#FFFFFF>"
-    price: 200
-    server-id: "gens"
-
-  industrial_forge:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.industrial_forge"
-    name: "<gradient:#F59E0B:#EA580C:#B45309>Industrial Forge</gradient>"
-    colour: "<gradient:#F59E0B:#EA580C:#B45309>"
-    price: 175
-    server-id: "gens"
-
-  diamond_tycoon:
-    subcategory: "special"
-    permission: "fstpchat.namecolour.diamond_tycoon"
-    name: "<gradient:#67E8F9:#38BDF8:#6366F1>Diamond Tycoon</gradient>"
-    colour: "<gradient:#67E8F9:#38BDF8:#6366F1>"
-    price: 225
-    server-id: "gens"
-
-  # ---------- Seasonal ----------
+  # ---------- SMP Seasonal ----------
   spring:
     subcategory: "holiday"
     permission: "fstpchat.namecolour.spring"
@@ -3326,7 +3621,136 @@ custom-name-colours:
     colour: "<gradient:#FF0000:#FF6B00:#FFD700>"
     server-id: "SMP"
 
-# Custom arrow trail cosmetics
+  # ---------- Gens ----------
+  liquid_gold:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.liquid_gold"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Liquid Gold</gradient>"
+    colour: "<gradient:#FEF08A:#FACC15:#D97706>"
+    price: 175
+    server-id: "gens"
+
+  cash_green:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cash_green"
+    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Green</gradient>"
+    colour: "<gradient:#16A34A:#22C55E:#86EFAC>"
+    price: 150
+    server-id: "gens"
+
+  billionaire_shine:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.billionaire_shine"
+    name: "<gradient:#34D399:#A3E635:#FACC15>Billionaire Shine</gradient>"
+    colour: "<gradient:#34D399:#A3E635:#FACC15>"
+    price: 250
+    server-id: "gens"
+
+  gen_overclock:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.gen_overclock"
+    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Gen Overclock</gradient>"
+    colour: "<gradient:#38BDF8:#22D3EE:#4ADE80>"
+    price: 175
+    server-id: "gens"
+
+  rebirth_aura:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.rebirth_aura"
+    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Aura</gradient>"
+    colour: "<gradient:#A855F7:#E879F9:#F472B6>"
+    price: 200
+    server-id: "gens"
+
+  vault_platinum:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.vault_platinum"
+    name: "<gradient:#94A3B8:#E2E8F0:#FFFFFF>Vault Platinum</gradient>"
+    colour: "<gradient:#94A3B8:#E2E8F0:#FFFFFF>"
+    price: 200
+    server-id: "gens"
+
+  industrial_forge:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.industrial_forge"
+    name: "<gradient:#F59E0B:#EA580C:#B45309>Industrial Forge</gradient>"
+    colour: "<gradient:#F59E0B:#EA580C:#B45309>"
+    price: 175
+    server-id: "gens"
+
+  diamond_tycoon:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.diamond_tycoon"
+    name: "<gradient:#67E8F9:#38BDF8:#6366F1>Diamond Tycoon</gradient>"
+    colour: "<gradient:#67E8F9:#38BDF8:#6366F1>"
+    price: 225
+    server-id: "gens"
+
+  # ---------- Housing ----------
+  blueprint:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.blueprint"
+    name: "<gradient:#38BDF8:#60A5FA:#DBEAFE>Blueprint</gradient>"
+    colour: "<gradient:#38BDF8:#60A5FA:#DBEAFE>"
+    price: 175
+    server-id: "housing"
+
+  cookie_crust:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cookie_crust"
+    name: "<gradient:#B45309:#F59E0B:#FDE68A>Cookie Crust</gradient>"
+    colour: "<gradient:#B45309:#F59E0B:#FDE68A>"
+    price: 150
+    server-id: "housing"
+
+  parkour_dash:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.parkour_dash"
+    name: "<gradient:#22D3EE:#4ADE80:#A3E635>Parkour Dash</gradient>"
+    colour: "<gradient:#22D3EE:#4ADE80:#A3E635>"
+    price: 200
+    server-id: "housing"
+
+  cozy_cottage:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.cozy_cottage"
+    name: "<gradient:#FB7185:#FDA4AF:#FEF08A>Cozy Cottage</gradient>"
+    colour: "<gradient:#FB7185:#FDA4AF:#FEF08A>"
+    price: 175
+    server-id: "housing"
+
+  house_host:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.house_host"
+    name: "<gradient:#FFD700:#F59E0B:#F43F5E>House Host</gradient>"
+    colour: "<gradient:#FFD700:#F59E0B:#F43F5E>"
+    price: 250
+    server-id: "housing"
+
+  stained_glass:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.stained_glass"
+    name: "<gradient:#F472B6:#C084FC:#60A5FA>Stained Glass</gradient>"
+    colour: "<gradient:#F472B6:#C084FC:#60A5FA>"
+    price: 200
+    server-id: "housing"
+
+  sandbox_prism:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.sandbox_prism"
+    name: "<gradient:#34D399:#38BDF8:#A855F7>Sandbox Prism</gradient>"
+    colour: "<gradient:#34D399:#38BDF8:#A855F7>"
+    price: 225
+    server-id: "housing"
+
+  red_carpet:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.red_carpet"
+    name: "<gradient:#DC2626:#F87171:#FECACA>Red Carpet</gradient>"
+    colour: "<gradient:#DC2626:#F87171:#FECACA>"
+    price: 200
+    server-id: "housing"
+
 custom-arrow-effects:
   default:
     name: "<green>None"
@@ -3334,8 +3758,7 @@ custom-arrow-effects:
     description: "No active arrow trail."
     price: -1
 
-
-  # ---------- Generic ----------
+  # ---------- Core (All Servers) ----------
   bloody_arrows:
     permission: "fstpchat.arroweffect.bloody_arrows"
     name: "<red>Bloody Arrows"
@@ -3371,222 +3794,12 @@ custom-arrow-effects:
     description: "Blazes across the sky with searing inferno embers."
     price: 750
 
-  green_arrows:
-    permission: "fstpchat.arroweffect.green_arrows"
-    name: "<green>Green Arrows"
-    icon: "EMERALD"
-    description: "Sparkles with brilliant emerald green glints."
-    price: 350
-
-  lava_arrows:
-    permission: "fstpchat.arroweffect.lava_arrows"
-    name: "<dark_red>Lava Arrows"
-    icon: "LAVA_BUCKET"
-    description: "Drips molten volcanic magma along its flight path."
-    price: 450
-
-  love_arrows:
-    permission: "fstpchat.arroweffect.love_arrows"
-    name: "<light_purple>Love Arrows"
-    icon: "POPPY"
-    description: "Spreads Cupid's floating hearts wherever you aim."
-    price: 350
-
-  magical_arrows:
-    permission: "fstpchat.arroweffect.magical_arrows"
-    name: "<dark_purple>Magical Arrows"
-    icon: "PURPLE_DYE"
-    description: "Twirls with shimmering purple sorcery particles."
-    price: 450
-
-  music_arrows:
-    permission: "fstpchat.arroweffect.music_arrows"
-    name: "<yellow>Music Arrows"
-    icon: "NOTE_BLOCK"
-    description: "Plays harmonic melodies with dancing music notes."
-    price: 350
-
-  rain_arrows:
-    permission: "fstpchat.arroweffect.rain_arrows"
-    name: "<blue>Rain Arrows"
-    icon: "WATER_BUCKET"
-    description: "Summons a torrential splash of rain and water droplets."
-    price: 350
-
-  shadow_arrows:
-    permission: "fstpchat.arroweffect.shadow_arrows"
-    name: "<dark_gray>Shadow Arrows"
-    icon: "COAL"
-    description: "Cloaked in pitch black abyssal void smoke."
-    price: 450
-
-  sparkly_arrows:
-    permission: "fstpchat.arroweffect.sparkly_arrows"
-    name: "<yellow>Sparkly Arrows"
-    icon: "FIREWORK_ROCKET"
-    description: "Dazzles the night with radiant firework twinkles."
-    price: 750
-
-  starlight_arrows:
-    permission: "fstpchat.arroweffect.starlight_arrows"
-    name: "<gradient:#FFF8DC:#E0AAFF:#9D50BB>Starlight Arrows</gradient>"
-    icon: "NETHER_STAR"
-    description: "Leaves a shimmering trail of starlight and radiant twilight dust."
-    price: 600
-
-  void_arrows:
-    permission: "fstpchat.arroweffect.void_arrows"
-    name: "<gradient:#9D4EDD:#5A189A:#240046>Void Arrows</gradient>"
-    icon: "ENDER_PEARL"
-    description: "Tears through the air with reverse-portal distortion and ender breath."
-    price: 550
-
-  cherry_arrows:
-    permission: "fstpchat.arroweffect.cherry_arrows"
-    name: "<gradient:#FFB7C5:#FF69B4>Cherry Arrows</gradient>"
-    icon: "CHERRY_SAPLING"
-    description: "Scatters pink cherry blossom petals along the arrow's path."
-    price: 500
-
-  crimson_spore_arrows:
-    permission: "fstpchat.arroweffect.crimson_spore_arrows"
-    name: "<gradient:#DC143C:#FF6347>Crimson Spore Arrows</gradient>"
-    icon: "CRIMSON_FUNGUS"
-    description: "Trails glowing nether spores and bursts into crimson embers."
-    price: 500
-
-  dragon_arrows:
-    permission: "fstpchat.arroweffect.dragon_arrows"
-    name: "<gradient:#9D50BB:#FF00FF>Dragon Arrows</gradient>"
-    icon: "DRAGON_BREATH"
-    description: "Soars in swirling Ender Dragon breath and magenta sparks."
-    price: 750
-
-  gold_arrows:
-    permission: "fstpchat.arroweffect.gold_arrows"
-    name: "<gradient:#FFD700:#FFA500>Golden Arrows</gradient>"
-    icon: "GOLD_INGOT"
-    description: "Gleams with golden end-rod sparks and bursts into gold nuggets."
-    price: 650
-
   lightning_arrows:
     permission: "fstpchat.arroweffect.lightning_arrows"
     name: "<gradient:#FFFF55:#CCFFFF:#00FFFF>Lightning Arrows</gradient>"
     icon: "LIGHTNING_ROD"
     description: "Crackles with electricity and strikes a lightning bolt on impact."
     price: 900
-
-  plasma_arrows:
-    permission: "fstpchat.arroweffect.plasma_arrows"
-    name: "<gradient:#00FFFF:#80BFFF:#FF00FF>Plasma Arrows</gradient>"
-    icon: "END_CRYSTAL"
-    description: "Pulses with neon cyan and magenta electric energy."
-    price: 700
-
-  sculk_arrows:
-    permission: "fstpchat.arroweffect.sculk_arrows"
-    name: "<gradient:#008B8B:#00E5FF>Sculk Arrows</gradient>"
-    icon: "ECHO_SHARD"
-    description: "Resonates with sculk charges and releases spectral souls on hit."
-    price: 650
-
-  slime_arrows:
-    permission: "fstpchat.arroweffect.slime_arrows"
-    name: "<green>Slime Arrows"
-    icon: "SLIME_BALL"
-    description: "Splashes sticky bright green slime across the battlefield."
-    price: 450
-
-  sonic_arrows:
-    permission: "fstpchat.arroweffect.sonic_arrows"
-    name: "<gradient:#00E5FF:#1B4965>Sonic Arrows</gradient>"
-    icon: "SCULK_SENSOR"
-    description: "Unleashes a devastating Warden sonic boom upon impact."
-    price: 850
-
-  totem_arrows:
-    permission: "fstpchat.arroweffect.totem_arrows"
-    name: "<gradient:#FFD700:#A3E635:#55FF55>Totem Arrows</gradient>"
-    icon: "TOTEM_OF_UNDYING"
-    description: "Trails radiant gold and emerald sparks of immortality."
-    price: 800
-
-  amethyst_arrows:
-    permission: "fstpchat.arroweffect.amethyst_arrows"
-    name: "<gradient:#9D50BB:#E0AAFF>Amethyst Arrows</gradient>"
-    icon: "AMETHYST_SHARD"
-    description: "Glitters with crystal amethyst sparks and resonates with harmonic chimes."
-    price: 550
-
-  bee_arrows:
-    permission: "fstpchat.arroweffect.bee_arrows"
-    name: "<gradient:#FFD700:#F59E0B>Bumblebee Arrows</gradient>"
-    icon: "HONEYCOMB"
-    description: "Drips sweet golden nectar along a buzzing honeybee trail."
-    price: 450
-
-  bubble_arrows:
-    permission: "fstpchat.arroweffect.bubble_arrows"
-    name: "<gradient:#00CED1:#87CEEB>Bubble Arrows</gradient>"
-    icon: "HEART_OF_THE_SEA"
-    description: "Leaves an effervescent trail of seafoam droplets and splashing waves."
-    price: 450
-
-  comet_arrows:
-    permission: "fstpchat.arroweffect.comet_arrows"
-    name: "<gradient:#FF4500:#FF8C00:#FFD700>Comet Arrows</gradient>"
-    icon: "FIRE_CHARGE"
-    description: "Streaks like a blazing meteor with a fiery explosion on impact."
-    price: 750
-
-  cotton_candy_arrows:
-    permission: "fstpchat.arroweffect.cotton_candy_arrows"
-    name: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>Cotton Candy Arrows</gradient>"
-    icon: "PINK_DYE"
-    description: "Swirls in pastel pink, lavender, and sky-blue sugar clouds."
-    price: 500
-
-  cyber_arrows:
-    permission: "fstpchat.arroweffect.cyber_arrows"
-    name: "<gradient:#00FFFF:#9D8CFF:#FF00FF>Cyber Arrows</gradient>"
-    icon: "REDSTONE_TORCH"
-    description: "Pulses with neon cyan and magenta electric data streams."
-    price: 700
-
-  ember_arrows:
-    permission: "fstpchat.arroweffect.ember_arrows"
-    name: "<gradient:#FF512F:#F09819>Ember Arrows</gradient>"
-    icon: "MAGMA_CREAM"
-    description: "Scatters smoldering embers and drifting cinders through the air."
-    price: 500
-
-  honey_arrows:
-    permission: "fstpchat.arroweffect.honey_arrows"
-    name: "<gradient:#FBBF24:#D97706>Honey Arrows</gradient>"
-    icon: "HONEY_BOTTLE"
-    description: "Oozes golden droplets of pure wildflower honey as it flies."
-    price: 450
-
-  obsidian_arrows:
-    permission: "fstpchat.arroweffect.obsidian_arrows"
-    name: "<gradient:#7B2CBF:#240046>Obsidian Arrows</gradient>"
-    icon: "OBSIDIAN"
-    description: "Shatters into dark nether-crystal shards and portal energy."
-    price: 600
-
-  phoenix_arrows:
-    permission: "fstpchat.arroweffect.phoenix_arrows"
-    name: "<gradient:#FF0000:#FF8C00:#FFD700>Phoenix Arrows</gradient>"
-    icon: "FEATHER"
-    description: "Blazes in radiant phoenix feathers of flame and starlight."
-    price: 850
-
-  prismarine_arrows:
-    permission: "fstpchat.arroweffect.prismarine_arrows"
-    name: "<gradient:#00CED1:#2E8B57>Prismarine Arrows</gradient>"
-    icon: "PRISMARINE_SHARD"
-    description: "Channels ancient ocean-monument currents and sea-teal sparks."
-    price: 550
 
   rainbow_arrows:
     permission: "fstpchat.arroweffect.rainbow_arrows"
@@ -3595,12 +3808,253 @@ custom-arrow-effects:
     description: "Cycles through every color of the prism in flight and bursts on hit."
     price: 800
 
+  starlight_arrows:
+    permission: "fstpchat.arroweffect.starlight_arrows"
+    name: "<gradient:#FFF8DC:#E0AAFF:#9D50BB>Starlight Arrows</gradient>"
+    icon: "NETHER_STAR"
+    description: "Leaves a shimmering trail of starlight and radiant twilight dust."
+    price: 600
+
+  # ---------- SMP ----------
+  green_arrows:
+    permission: "fstpchat.arroweffect.green_arrows"
+    name: "<green>Green Arrows"
+    icon: "EMERALD"
+    description: "Sparkles with brilliant emerald green glints."
+    price: 350
+    server-id: "SMP"
+
+  lava_arrows:
+    permission: "fstpchat.arroweffect.lava_arrows"
+    name: "<dark_red>Lava Arrows"
+    icon: "LAVA_BUCKET"
+    description: "Drips molten volcanic magma along its flight path."
+    price: 450
+    server-id: "SMP"
+
+  love_arrows:
+    permission: "fstpchat.arroweffect.love_arrows"
+    name: "<light_purple>Love Arrows"
+    icon: "POPPY"
+    description: "Spreads Cupid's floating hearts wherever you aim."
+    price: 350
+    server-id: "SMP"
+
+  magical_arrows:
+    permission: "fstpchat.arroweffect.magical_arrows"
+    name: "<dark_purple>Magical Arrows"
+    icon: "PURPLE_DYE"
+    description: "Twirls with shimmering purple sorcery particles."
+    price: 450
+    server-id: "SMP"
+
+  music_arrows:
+    permission: "fstpchat.arroweffect.music_arrows"
+    name: "<yellow>Music Arrows"
+    icon: "NOTE_BLOCK"
+    description: "Plays harmonic melodies with dancing music notes."
+    price: 350
+    server-id: "SMP"
+
+  rain_arrows:
+    permission: "fstpchat.arroweffect.rain_arrows"
+    name: "<blue>Rain Arrows"
+    icon: "WATER_BUCKET"
+    description: "Summons a torrential splash of rain and water droplets."
+    price: 350
+    server-id: "SMP"
+
+  shadow_arrows:
+    permission: "fstpchat.arroweffect.shadow_arrows"
+    name: "<dark_gray>Shadow Arrows"
+    icon: "COAL"
+    description: "Cloaked in pitch black abyssal void smoke."
+    price: 450
+    server-id: "SMP"
+
+  sparkly_arrows:
+    permission: "fstpchat.arroweffect.sparkly_arrows"
+    name: "<yellow>Sparkly Arrows"
+    icon: "FIREWORK_ROCKET"
+    description: "Dazzles the night with radiant firework twinkles."
+    price: 750
+    server-id: "SMP"
+
+  void_arrows:
+    permission: "fstpchat.arroweffect.void_arrows"
+    name: "<gradient:#9D4EDD:#5A189A:#240046>Void Arrows</gradient>"
+    icon: "ENDER_PEARL"
+    description: "Tears through the air with reverse-portal distortion and ender breath."
+    price: 550
+    server-id: "SMP"
+
+  cherry_arrows:
+    permission: "fstpchat.arroweffect.cherry_arrows"
+    name: "<gradient:#FFB7C5:#FF69B4>Cherry Arrows</gradient>"
+    icon: "CHERRY_SAPLING"
+    description: "Scatters pink cherry blossom petals along the arrow's path."
+    price: 500
+    server-id: "SMP"
+
+  crimson_spore_arrows:
+    permission: "fstpchat.arroweffect.crimson_spore_arrows"
+    name: "<gradient:#DC143C:#FF6347>Crimson Spore Arrows</gradient>"
+    icon: "CRIMSON_FUNGUS"
+    description: "Trails glowing nether spores and bursts into crimson embers."
+    price: 500
+    server-id: "SMP"
+
+  dragon_arrows:
+    permission: "fstpchat.arroweffect.dragon_arrows"
+    name: "<gradient:#9D50BB:#FF00FF>Dragon Arrows</gradient>"
+    icon: "DRAGON_BREATH"
+    description: "Soars in swirling Ender Dragon breath and magenta sparks."
+    price: 750
+    server-id: "SMP"
+
+  gold_arrows:
+    permission: "fstpchat.arroweffect.gold_arrows"
+    name: "<gradient:#FFD700:#FFA500>Golden Arrows</gradient>"
+    icon: "GOLD_INGOT"
+    description: "Gleams with golden end-rod sparks and bursts into gold nuggets."
+    price: 650
+    server-id: "SMP"
+
+  plasma_arrows:
+    permission: "fstpchat.arroweffect.plasma_arrows"
+    name: "<gradient:#00FFFF:#80BFFF:#FF00FF>Plasma Arrows</gradient>"
+    icon: "END_CRYSTAL"
+    description: "Pulses with neon cyan and magenta electric energy."
+    price: 700
+    server-id: "SMP"
+
+  sculk_arrows:
+    permission: "fstpchat.arroweffect.sculk_arrows"
+    name: "<gradient:#008B8B:#00E5FF>Sculk Arrows</gradient>"
+    icon: "ECHO_SHARD"
+    description: "Resonates with sculk charges and releases spectral souls on hit."
+    price: 650
+    server-id: "SMP"
+
+  slime_arrows:
+    permission: "fstpchat.arroweffect.slime_arrows"
+    name: "<green>Slime Arrows"
+    icon: "SLIME_BALL"
+    description: "Splashes sticky bright green slime across the battlefield."
+    price: 450
+    server-id: "SMP"
+
+  sonic_arrows:
+    permission: "fstpchat.arroweffect.sonic_arrows"
+    name: "<gradient:#00E5FF:#1B4965>Sonic Arrows</gradient>"
+    icon: "SCULK_SENSOR"
+    description: "Unleashes a devastating Warden sonic boom upon impact."
+    price: 850
+    server-id: "SMP"
+
+  totem_arrows:
+    permission: "fstpchat.arroweffect.totem_arrows"
+    name: "<gradient:#FFD700:#A3E635:#55FF55>Totem Arrows</gradient>"
+    icon: "TOTEM_OF_UNDYING"
+    description: "Trails radiant gold and emerald sparks of immortality."
+    price: 800
+    server-id: "SMP"
+
+  amethyst_arrows:
+    permission: "fstpchat.arroweffect.amethyst_arrows"
+    name: "<gradient:#9D50BB:#E0AAFF>Amethyst Arrows</gradient>"
+    icon: "AMETHYST_SHARD"
+    description: "Glitters with crystal amethyst sparks and resonates with harmonic chimes."
+    price: 550
+    server-id: "SMP"
+
+  bee_arrows:
+    permission: "fstpchat.arroweffect.bee_arrows"
+    name: "<gradient:#FFD700:#F59E0B>Bumblebee Arrows</gradient>"
+    icon: "HONEYCOMB"
+    description: "Drips sweet golden nectar along a buzzing honeybee trail."
+    price: 450
+    server-id: "SMP"
+
+  bubble_arrows:
+    permission: "fstpchat.arroweffect.bubble_arrows"
+    name: "<gradient:#00CED1:#87CEEB>Bubble Arrows</gradient>"
+    icon: "HEART_OF_THE_SEA"
+    description: "Leaves an effervescent trail of seafoam droplets and splashing waves."
+    price: 450
+    server-id: "SMP"
+
+  comet_arrows:
+    permission: "fstpchat.arroweffect.comet_arrows"
+    name: "<gradient:#FF4500:#FF8C00:#FFD700>Comet Arrows</gradient>"
+    icon: "FIRE_CHARGE"
+    description: "Streaks like a blazing meteor with a fiery explosion on impact."
+    price: 750
+    server-id: "SMP"
+
+  cotton_candy_arrows:
+    permission: "fstpchat.arroweffect.cotton_candy_arrows"
+    name: "<gradient:#FF9EBB:#E5D4FF:#87CEFA>Cotton Candy Arrows</gradient>"
+    icon: "PINK_DYE"
+    description: "Swirls in pastel pink, lavender, and sky-blue sugar clouds."
+    price: 500
+    server-id: "SMP"
+
+  cyber_arrows:
+    permission: "fstpchat.arroweffect.cyber_arrows"
+    name: "<gradient:#00FFFF:#9D8CFF:#FF00FF>Cyber Arrows</gradient>"
+    icon: "REDSTONE_TORCH"
+    description: "Pulses with neon cyan and magenta electric data streams."
+    price: 700
+    server-id: "SMP"
+
+  ember_arrows:
+    permission: "fstpchat.arroweffect.ember_arrows"
+    name: "<gradient:#FF512F:#F09819>Ember Arrows</gradient>"
+    icon: "MAGMA_CREAM"
+    description: "Scatters smoldering embers and drifting cinders through the air."
+    price: 500
+    server-id: "SMP"
+
+  honey_arrows:
+    permission: "fstpchat.arroweffect.honey_arrows"
+    name: "<gradient:#FBBF24:#D97706>Honey Arrows</gradient>"
+    icon: "HONEY_BOTTLE"
+    description: "Oozes golden droplets of pure wildflower honey as it flies."
+    price: 450
+    server-id: "SMP"
+
+  obsidian_arrows:
+    permission: "fstpchat.arroweffect.obsidian_arrows"
+    name: "<gradient:#7B2CBF:#240046>Obsidian Arrows</gradient>"
+    icon: "OBSIDIAN"
+    description: "Shatters into dark nether-crystal shards and portal energy."
+    price: 600
+    server-id: "SMP"
+
+  phoenix_arrows:
+    permission: "fstpchat.arroweffect.phoenix_arrows"
+    name: "<gradient:#FF0000:#FF8C00:#FFD700>Phoenix Arrows</gradient>"
+    icon: "FEATHER"
+    description: "Blazes in radiant phoenix feathers of flame and starlight."
+    price: 850
+    server-id: "SMP"
+
+  prismarine_arrows:
+    permission: "fstpchat.arroweffect.prismarine_arrows"
+    name: "<gradient:#00CED1:#2E8B57>Prismarine Arrows</gradient>"
+    icon: "PRISMARINE_SHARD"
+    description: "Channels ancient ocean-monument currents and sea-teal sparks."
+    price: 550
+    server-id: "SMP"
+
   soul_arrows:
     permission: "fstpchat.arroweffect.soul_arrows"
     name: "<gradient:#00E5FF:#0B4F6C>Soul Fire Arrows</gradient>"
     icon: "SOUL_LANTERN"
     description: "Burns with eerie cyan soul-fire and ghostly wisps on impact."
     price: 650
+    server-id: "SMP"
 
   toxic_arrows:
     permission: "fstpchat.arroweffect.toxic_arrows"
@@ -3608,42 +4062,9 @@ custom-arrow-effects:
     icon: "FERMENTED_SPIDER_EYE"
     description: "Splashes corrosive emerald slime and venomous vapor."
     price: 500
+    server-id: "SMP"
 
-
-  # ---------- Gens / Tycoon ----------
-  coin_arrows:
-    permission: "fstpchat.arroweffect.coin_arrows"
-    name: "<gradient:#FEF08A:#FACC15:#D97706>Coin Arrows</gradient>"
-    icon: "GOLD_NUGGET"
-    description: "Trails glinting gold coin sparks and chimes with wealth on impact."
-    price: 450
-    server-id: "gens"
-
-  cash_arrows:
-    permission: "fstpchat.arroweffect.cash_arrows"
-    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Arrows</gradient>"
-    icon: "EMERALD"
-    description: "Rains crisp emerald bills and lucky sparkles wherever your arrow lands."
-    price: 450
-    server-id: "gens"
-
-  overclock_arrows:
-    permission: "fstpchat.arroweffect.overclock_arrows"
-    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock Arrows</gradient>"
-    icon: "LIGHTNING_ROD"
-    description: "Supercharges every shot with high-voltage cyan generator arcs."
-    price: 550
-    server-id: "gens"
-
-  rebirth_arrows:
-    permission: "fstpchat.arroweffect.rebirth_arrows"
-    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Arrows</gradient>"
-    icon: "AMETHYST_CLUSTER"
-    description: "Blasts cosmic magenta rebirth energy in a dazzling nova on hit."
-    price: 600
-    server-id: "gens"
-
-  # ---------- Seasonal ----------
+  # ---------- SMP Seasonal ----------
   foragers_arrows:
     permission: "fstpchat.arroweffect.foragers_arrows"
     name: "<gradient:#D97736:#E4B363:#606C38>Forager Arrows</gradient>"
@@ -3715,7 +4136,72 @@ custom-arrow-effects:
     description: "Trails midnight blue and gold sparkler embers with a starlit chime."
     server-id: "SMP"
 
-# Custom death animation cosmetics
+  # ---------- Gens ----------
+  coin_arrows:
+    permission: "fstpchat.arroweffect.coin_arrows"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Coin Arrows</gradient>"
+    icon: "GOLD_NUGGET"
+    description: "Trails glinting gold coin sparks and chimes with wealth on impact."
+    price: 450
+    server-id: "gens"
+
+  cash_arrows:
+    permission: "fstpchat.arroweffect.cash_arrows"
+    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Arrows</gradient>"
+    icon: "EMERALD"
+    description: "Rains crisp emerald bills and lucky sparkles wherever your arrow lands."
+    price: 450
+    server-id: "gens"
+
+  overclock_arrows:
+    permission: "fstpchat.arroweffect.overclock_arrows"
+    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock Arrows</gradient>"
+    icon: "LIGHTNING_ROD"
+    description: "Supercharges every shot with high-voltage cyan generator arcs."
+    price: 550
+    server-id: "gens"
+
+  rebirth_arrows:
+    permission: "fstpchat.arroweffect.rebirth_arrows"
+    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Arrows</gradient>"
+    icon: "AMETHYST_CLUSTER"
+    description: "Blasts cosmic magenta rebirth energy in a dazzling nova on hit."
+    price: 600
+    server-id: "gens"
+
+  # ---------- Housing ----------
+  cookie_arrows:
+    permission: "fstpchat.arroweffect.cookie_arrows"
+    name: "<gradient:#B45309:#F59E0B:#FDE68A>Cookie Arrows</gradient>"
+    icon: "COOKIE"
+    description: "Scatters delicious toasted cookie crumbs and chimes on impact."
+    price: 400
+    server-id: "housing"
+
+  blueprint_arrows:
+    permission: "fstpchat.arroweffect.blueprint_arrows"
+    name: "<gradient:#38BDF8:#93C5FD:#E0F2FE>Blueprint Arrows</gradient>"
+    icon: "LIGHT_BLUE_DYE"
+    description: "Draws crisp sky-blue architect lines and a blueprint ring on hit."
+    price: 450
+    server-id: "housing"
+
+  parkour_arrows:
+    permission: "fstpchat.arroweffect.parkour_arrows"
+    name: "<gradient:#22D3EE:#4ADE80:#A3E635>Parkour Arrows</gradient>"
+    icon: "LIGHT_WEIGHTED_PRESSURE_PLATE"
+    description: "Trails kinetic speed sparks and pops a checkpoint ring on impact."
+    price: 500
+    server-id: "housing"
+
+  confetti_party_arrows:
+    permission: "fstpchat.arroweffect.confetti_party_arrows"
+    name: "<gradient:#F9A8D4:#C4B5FD:#93C5FD>House Party Arrows</gradient>"
+    icon: "CAKE"
+    description: "Launches festive pastel party sparks and celebratory notes."
+    price: 550
+    server-id: "housing"
+
 custom-death-effects:
   default:
     name: "<green>None"
@@ -3723,8 +4209,7 @@ custom-death-effects:
     description: "No active death animation."
     price: -1
 
-
-  # ---------- Generic ----------
+  # ---------- Core (All Servers) ----------
   bloody_death:
     permission: "fstpchat.deatheffect.bloody_death"
     name: "<red>Bloody"
@@ -3739,124 +4224,12 @@ custom-death-effects:
     description: "Celebrates your demise with a vibrant confetti blast."
     price: 400
 
-  crystal_shatter:
-    permission: "fstpchat.deatheffect.crystal_shatter"
-    name: "<gradient:#9D50BB:#E0AAFF>Crystal Shatter</gradient>"
-    icon: "AMETHYST_SHARD"
-    description: "Shatters into glittering amethyst shards and resonant crystal chimes."
-    price: 600
-
-  enchanted_death:
-    permission: "fstpchat.deatheffect.enchanted_death"
-    name: "<aqua>Enchanted"
-    icon: "BOOK"
-    description: "Fades into mystic glyphs and floating enchanting power."
-    price: 500
-
-  flame_death:
-    permission: "fstpchat.deatheffect.flame_death"
-    name: "<gold>Flame"
-    icon: "BLAZE_POWDER"
-    description: "Consumes your fallen body in a raging pillar of fire."
-    price: 850
-
-  last_love:
-    permission: "fstpchat.deatheffect.last_love"
-    name: "<light_purple>Last Love"
-    icon: "POPPY"
-    description: "Releases your final loving hearts into the breeze."
-    price: 400
-
-  lava_death:
-    permission: "fstpchat.deatheffect.lava_death"
-    name: "<dark_red>Lava"
-    icon: "LAVA_BUCKET"
-    description: "Erupts in a bubbling pool of molten underworld magma."
-    price: 500
-
-  lightning_death:
-    permission: "fstpchat.deatheffect.lightning_death"
-    name: "<yellow>Lightning"
-    icon: "LIGHTNING_ROD"
-    description: "Strikes your gravestone with a thunderous bolt of lightning."
-    price: 1500
-
-  magical_death:
-    permission: "fstpchat.deatheffect.magical_death"
-    name: "<dark_purple>Magical"
-    icon: "PURPLE_DYE"
-    description: "Vaporizes your soul in a swirling vortex of sorcery."
-    price: 850
-
-  musical_death:
-    permission: "fstpchat.deatheffect.musical_death"
-    name: "<yellow>Musical"
-    icon: "NOTE_BLOCK"
-    description: "Plays a dramatic farewell symphony with bouncing notes."
-    price: 400
-
-  shadow_death:
-    permission: "fstpchat.deatheffect.shadow_death"
-    name: "<dark_gray>Shadow"
-    icon: "COAL"
-    description: "Dissolves into the dark abyss of shadow and smoke."
-    price: 500
-
-  soul_ascension:
-    permission: "fstpchat.deatheffect.soul_ascension"
-    name: "<gradient:#00E5FF:#0B4F6C>Soul Ascension</gradient>"
-    icon: "SOUL_LANTERN"
-    description: "Releases your soul in a rising vortex of cyan soul-fire and spectral whispers."
-    price: 850
-
-  sparkly_death:
-    permission: "fstpchat.deatheffect.sparkly_death"
-    name: "<yellow>Sparkly"
-    icon: "FIREWORK_ROCKET"
-    description: "Goes out with a bang in an extraordinary firework show."
-    price: 850
-
-  void_implosion:
-    permission: "fstpchat.deatheffect.void_implosion"
-    name: "<gradient:#9D4EDD:#5A189A:#240046>Void Implosion</gradient>"
-    icon: "ENDER_EYE"
-    description: "Collapses inward in a dark burst of ender energy and void rift particles."
-    price: 750
-
-  wet_death:
-    permission: "fstpchat.deatheffect.wet_death"
-    name: "<blue>Wet"
-    icon: "WATER_BUCKET"
-    description: "Splashes away in a sudden burst of ocean waves."
-    price: 400
-
-  cherry_scatter:
-    permission: "fstpchat.deatheffect.cherry_scatter"
-    name: "<gradient:#FFB7C5:#FF69B4>Cherry Scatter</gradient>"
-    icon: "CHERRY_SAPLING"
-    description: "Drifts away in a serene shower of pink cherry blossom leaves."
-    price: 650
-
-  dragon_roar:
-    permission: "fstpchat.deatheffect.dragon_roar"
-    name: "<gradient:#9D50BB:#FF00FF>Dragon Roar</gradient>"
-    icon: "DRAGON_EGG"
-    description: "Unleashes an expanding ring of dragon breath with a thunderous roar."
-    price: 1200
-
   emerald_jackpot:
     permission: "fstpchat.deatheffect.emerald_jackpot"
     name: "<gradient:#50C878:#00FF7F>Emerald Jackpot</gradient>"
     icon: "EMERALD_BLOCK"
     description: "Drops in a glittering burst of emeralds and lucky sparks."
     price: 850
-
-  frostbite_nova:
-    permission: "fstpchat.deatheffect.frostbite_nova"
-    name: "<gradient:#00FFFF:#0055FF>Frostbite Nova</gradient>"
-    icon: "PACKED_ICE"
-    description: "Shatters outward in a razor-sharp ring of sub-zero frost."
-    price: 750
 
   golden_shower:
     permission: "fstpchat.deatheffect.golden_shower"
@@ -3865,33 +4238,19 @@ custom-death-effects:
     description: "Bursts into shimmering gold nuggets and radiant gilded dust."
     price: 950
 
-  meteor_strike:
-    permission: "fstpchat.deatheffect.meteor_strike"
-    name: "<gradient:#FF4500:#FF8C00:#7A7A7A>Meteor Strike</gradient>"
-    icon: "MAGMA_BLOCK"
-    description: "Calls down a blazing meteor from the sky in an explosive finale."
-    price: 1200
+  lightning_death:
+    permission: "fstpchat.deatheffect.lightning_death"
+    name: "<yellow>Lightning"
+    icon: "LIGHTNING_ROD"
+    description: "Strikes your gravestone with a thunderous bolt of lightning."
+    price: 1500
 
-  nether_portal:
-    permission: "fstpchat.deatheffect.nether_portal"
-    name: "<gradient:#8A2BE2:#4B0082>Portal Collapse</gradient>"
-    icon: "OBSIDIAN"
-    description: "Tears open a swirling dimensional rift as you fall."
-    price: 700
-
-  sculk_bloom:
-    permission: "fstpchat.deatheffect.sculk_bloom"
-    name: "<gradient:#008B8B:#00E5FF>Sculk Bloom</gradient>"
-    icon: "SCULK_SHRIEKER"
-    description: "Pulses outward with eerie deep-dark sculk charges and soul wisps."
-    price: 900
-
-  sonic_boom:
-    permission: "fstpchat.deatheffect.sonic_boom"
-    name: "<gradient:#00FFFF:#0B4F6C>Sonic Boom</gradient>"
-    icon: "ECHO_SHARD"
-    description: "Detonates a powerful Warden sonic shockwave on defeat."
-    price: 1100
+  sparkly_death:
+    permission: "fstpchat.deatheffect.sparkly_death"
+    name: "<yellow>Sparkly"
+    icon: "FIREWORK_ROCKET"
+    description: "Goes out with a bang in an extraordinary firework show."
+    price: 850
 
   totem_pop:
     permission: "fstpchat.deatheffect.totem_pop"
@@ -3900,41 +4259,152 @@ custom-death-effects:
     description: "Erupts in an iconic golden-green Totem of Undying explosion."
     price: 1000
 
+  # ---------- SMP ----------
+  crystal_shatter:
+    permission: "fstpchat.deatheffect.crystal_shatter"
+    name: "<gradient:#9D50BB:#E0AAFF>Crystal Shatter</gradient>"
+    icon: "AMETHYST_SHARD"
+    description: "Shatters into glittering amethyst shards and resonant crystal chimes."
+    price: 600
+    server-id: "SMP"
 
-  # ---------- Gens / Tycoon ----------
-  cash_burst:
-    permission: "fstpchat.deatheffect.cash_burst"
-    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Burst</gradient>"
-    icon: "EMERALD"
-    description: "Explodes into a crisp shower of emerald bills and ringing profits."
-    price: 550
-    server-id: "gens"
+  enchanted_death:
+    permission: "fstpchat.deatheffect.enchanted_death"
+    name: "<aqua>Enchanted"
+    icon: "BOOK"
+    description: "Fades into mystic glyphs and floating enchanting power."
+    price: 500
+    server-id: "SMP"
 
-  vault_jackpot:
-    permission: "fstpchat.deatheffect.vault_jackpot"
-    name: "<gradient:#FEF08A:#FACC15:#D97706>Vault Jackpot</gradient>"
-    icon: "GOLD_INGOT"
-    description: "Spills a golden ring of coins and shimmering vault sparks."
+  flame_death:
+    permission: "fstpchat.deatheffect.flame_death"
+    name: "<gold>Flame"
+    icon: "BLAZE_POWDER"
+    description: "Consumes your fallen body in a raging pillar of fire."
+    price: 850
+    server-id: "SMP"
+
+  last_love:
+    permission: "fstpchat.deatheffect.last_love"
+    name: "<light_purple>Last Love"
+    icon: "POPPY"
+    description: "Releases your final loving hearts into the breeze."
+    price: 400
+    server-id: "SMP"
+
+  lava_death:
+    permission: "fstpchat.deatheffect.lava_death"
+    name: "<dark_red>Lava"
+    icon: "LAVA_BUCKET"
+    description: "Erupts in a bubbling pool of molten underworld magma."
+    price: 500
+    server-id: "SMP"
+
+  magical_death:
+    permission: "fstpchat.deatheffect.magical_death"
+    name: "<dark_purple>Magical"
+    icon: "PURPLE_DYE"
+    description: "Vaporizes your soul in a swirling vortex of sorcery."
+    price: 850
+    server-id: "SMP"
+
+  musical_death:
+    permission: "fstpchat.deatheffect.musical_death"
+    name: "<yellow>Musical"
+    icon: "NOTE_BLOCK"
+    description: "Plays a dramatic farewell symphony with bouncing notes."
+    price: 400
+    server-id: "SMP"
+
+  shadow_death:
+    permission: "fstpchat.deatheffect.shadow_death"
+    name: "<dark_gray>Shadow"
+    icon: "COAL"
+    description: "Dissolves into the dark abyss of shadow and smoke."
+    price: 500
+    server-id: "SMP"
+
+  soul_ascension:
+    permission: "fstpchat.deatheffect.soul_ascension"
+    name: "<gradient:#00E5FF:#0B4F6C>Soul Ascension</gradient>"
+    icon: "SOUL_LANTERN"
+    description: "Releases your soul in a rising vortex of cyan soul-fire and spectral whispers."
+    price: 850
+    server-id: "SMP"
+
+  void_implosion:
+    permission: "fstpchat.deatheffect.void_implosion"
+    name: "<gradient:#9D4EDD:#5A189A:#240046>Void Implosion</gradient>"
+    icon: "ENDER_EYE"
+    description: "Collapses inward in a dark burst of ender energy and void rift particles."
     price: 750
-    server-id: "gens"
+    server-id: "SMP"
 
-  overcharge_meltdown:
-    permission: "fstpchat.deatheffect.overcharge_meltdown"
-    name: "<gradient:#38BDF8:#F59E0B:#EF4444>Overcharge Meltdown</gradient>"
-    icon: "BLAST_FURNACE"
-    description: "Triggers a volatile generator overload of sparks and fiery shockwaves."
+  wet_death:
+    permission: "fstpchat.deatheffect.wet_death"
+    name: "<blue>Wet"
+    icon: "WATER_BUCKET"
+    description: "Splashes away in a sudden burst of ocean waves."
+    price: 400
+    server-id: "SMP"
+
+  cherry_scatter:
+    permission: "fstpchat.deatheffect.cherry_scatter"
+    name: "<gradient:#FFB7C5:#FF69B4>Cherry Scatter</gradient>"
+    icon: "CHERRY_SAPLING"
+    description: "Drifts away in a serene shower of pink cherry blossom leaves."
     price: 650
-    server-id: "gens"
+    server-id: "SMP"
 
-  rebirth_ascension:
-    permission: "fstpchat.deatheffect.rebirth_ascension"
-    name: "<gradient:#A855F7:#EC4899:#F472B6>Rebirth Ascension</gradient>"
-    icon: "NETHER_STAR"
-    description: "Lifts a radiant magenta prestige spiral skyward on defeat."
-    price: 800
-    server-id: "gens"
+  dragon_roar:
+    permission: "fstpchat.deatheffect.dragon_roar"
+    name: "<gradient:#9D50BB:#FF00FF>Dragon Roar</gradient>"
+    icon: "DRAGON_EGG"
+    description: "Unleashes an expanding ring of dragon breath with a thunderous roar."
+    price: 1200
+    server-id: "SMP"
 
-  # ---------- Seasonal ----------
+  frostbite_nova:
+    permission: "fstpchat.deatheffect.frostbite_nova"
+    name: "<gradient:#00FFFF:#0055FF>Frostbite Nova</gradient>"
+    icon: "PACKED_ICE"
+    description: "Shatters outward in a razor-sharp ring of sub-zero frost."
+    price: 750
+    server-id: "SMP"
+
+  meteor_strike:
+    permission: "fstpchat.deatheffect.meteor_strike"
+    name: "<gradient:#FF4500:#FF8C00:#7A7A7A>Meteor Strike</gradient>"
+    icon: "MAGMA_BLOCK"
+    description: "Calls down a blazing meteor from the sky in an explosive finale."
+    price: 1200
+    server-id: "SMP"
+
+  nether_portal:
+    permission: "fstpchat.deatheffect.nether_portal"
+    name: "<gradient:#8A2BE2:#4B0082>Portal Collapse</gradient>"
+    icon: "OBSIDIAN"
+    description: "Tears open a swirling dimensional rift as you fall."
+    price: 700
+    server-id: "SMP"
+
+  sculk_bloom:
+    permission: "fstpchat.deatheffect.sculk_bloom"
+    name: "<gradient:#008B8B:#00E5FF>Sculk Bloom</gradient>"
+    icon: "SCULK_SHRIEKER"
+    description: "Pulses outward with eerie deep-dark sculk charges and soul wisps."
+    price: 900
+    server-id: "SMP"
+
+  sonic_boom:
+    permission: "fstpchat.deatheffect.sonic_boom"
+    name: "<gradient:#00FFFF:#0B4F6C>Sonic Boom</gradient>"
+    icon: "ECHO_SHARD"
+    description: "Detonates a powerful Warden sonic shockwave on defeat."
+    price: 1100
+    server-id: "SMP"
+
+  # ---------- SMP Seasonal ----------
   foragers_death:
     permission: "fstpchat.deatheffect.foragers_death"
     name: "<gradient:#D97736:#E4B363:#606C38>Forager's Rest</gradient>"
@@ -4006,7 +4476,72 @@ custom-death-effects:
     description: "Pops open in a sparkling shower of golden fizz and celebratory stars."
     server-id: "SMP"
 
-# Custom particle aura cosmetics
+  # ---------- Gens ----------
+  cash_burst:
+    permission: "fstpchat.deatheffect.cash_burst"
+    name: "<gradient:#16A34A:#22C55E:#86EFAC>Cash Burst</gradient>"
+    icon: "EMERALD"
+    description: "Explodes into a crisp shower of emerald bills and ringing profits."
+    price: 550
+    server-id: "gens"
+
+  vault_jackpot:
+    permission: "fstpchat.deatheffect.vault_jackpot"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Vault Jackpot</gradient>"
+    icon: "GOLD_INGOT"
+    description: "Spills a golden ring of coins and shimmering vault sparks."
+    price: 750
+    server-id: "gens"
+
+  overcharge_meltdown:
+    permission: "fstpchat.deatheffect.overcharge_meltdown"
+    name: "<gradient:#38BDF8:#F59E0B:#EF4444>Overcharge Meltdown</gradient>"
+    icon: "BLAST_FURNACE"
+    description: "Triggers a volatile generator overload of sparks and fiery shockwaves."
+    price: 650
+    server-id: "gens"
+
+  rebirth_ascension:
+    permission: "fstpchat.deatheffect.rebirth_ascension"
+    name: "<gradient:#A855F7:#EC4899:#F472B6>Rebirth Ascension</gradient>"
+    icon: "NETHER_STAR"
+    description: "Lifts a radiant magenta prestige spiral skyward on defeat."
+    price: 800
+    server-id: "gens"
+
+  # ---------- Housing ----------
+  cookie_shower:
+    permission: "fstpchat.deatheffect.cookie_shower"
+    name: "<gradient:#B45309:#F59E0B:#FDE68A>Cookie Shower</gradient>"
+    icon: "COOKIE"
+    description: "Shatters into warm cookie crumbs and golden sparks."
+    price: 500
+    server-id: "housing"
+
+  checkpoint_reset:
+    permission: "fstpchat.deatheffect.checkpoint_reset"
+    name: "<gradient:#22D3EE:#4ADE80:#A3E635>Checkpoint Reset</gradient>"
+    icon: "LIGHT_WEIGHTED_PRESSURE_PLATE"
+    description: "Spins a crisp cyan-lime parkour spiral back to the checkpoint."
+    price: 600
+    server-id: "housing"
+
+  house_warmth:
+    permission: "fstpchat.deatheffect.house_warmth"
+    name: "<gradient:#FB7185:#F97316:#FDBA74>Cozy Hearth</gradient>"
+    icon: "CAMPFIRE"
+    description: "Radiates gentle hearth embers and warm amber glow on defeat."
+    price: 600
+    server-id: "housing"
+
+  paintbrush_splat:
+    permission: "fstpchat.deatheffect.paintbrush_splat"
+    name: "<gradient:#F472B6:#C084FC:#60A5FA>Paintbrush Splat</gradient>"
+    icon: "PINK_DYE"
+    description: "Splashes pastel painter hues in a vibrant artistic ring."
+    price: 650
+    server-id: "housing"
+
 custom-particle-effects:
   default:
     name: "<green>None"
@@ -4014,8 +4549,7 @@ custom-particle-effects:
     description: "No active particle aura."
     price: -1
 
-
-  # ---------- Generic ----------
+  # ---------- Core (All Servers) ----------
   amethyst_orbit:
     permission: "fstpchat.particle.amethyst_orbit"
     name: "<gradient:#9D50BB:#E0AAFF>Amethyst Orbit</gradient>"
@@ -4044,54 +4578,12 @@ custom-particle-effects:
     description: "Hovers an oversized pulsing romantic heart above you."
     price: 1200
 
-  black_hole:
-    permission: "fstpchat.particle.black_hole"
-    name: "<dark_purple>Black Hole"
-    icon: "COAL_BLOCK"
-    description: "Gravitationally pulls dark matter into a miniature singularity."
-    price: 1750
-
-  blood_helix:
-    permission: "fstpchat.particle.blood_helix"
-    name: "<red>Blood Helix"
-    icon: "REDSTONE"
-    description: "Spirals a double helix of crimson redstone around your body."
-    price: 850
-
-  bunny:
-    permission: "fstpchat.particle.bunny"
-    name: "<white>Bunny"
-    icon: "RABBIT_FOOT"
-    description: "Adorns your head with adorable animated rabbit ears."
-    price: 750
-
-  cherry_blossom:
-    permission: "fstpchat.particle.cherry_blossom"
-    name: "<gradient:#FFB7C5:#FF69B4>Cherry Blossom</gradient>"
-    icon: "CHERRY_SAPLING"
-    description: "Showers you in drifting pink cherry blossom leaves and gentle petals."
-    price: 900
-
-  colorful_trail:
-    permission: "fstpchat.particle.colorful_trail"
-    name: "<gold>Colorful Trail"
-    icon: "MAGENTA_DYE"
-    description: "Leaves a vibrant prism of sparkling particles behind you."
-    price: 1200
-
   confetti:
     permission: "fstpchat.particle.confetti"
     name: "<yellow>Confetti"
     icon: "BLAZE_ROD"
     description: "Constantly showers you in celebratory party confetti."
     price: 600
-
-  demon_twist:
-    permission: "fstpchat.particle.demon_twist"
-    name: "<dark_red>Demon Twist"
-    icon: "CHARCOAL"
-    description: "Swirls menacing dark smoke and nether fire around your form."
-    price: 850
 
   emerald_twirl:
     permission: "fstpchat.particle.emerald_twirl"
@@ -4107,46 +4599,12 @@ custom-particle-effects:
     description: "Floats mystic glyphs and ancient magic symbols around you."
     price: 750
 
-  flame_fairy:
-    permission: "fstpchat.particle.flame_fairy"
-    name: "<gold>Flame Fairy"
-    icon: "BLAZE_POWDER"
-    description: "A playful spirit of fire flutters and orbits around you."
-    price: 2500
-
-  flame_of_magic:
-    permission: "fstpchat.particle.flame_of_magic"
-    name: "<light_purple>Flame of Magic"
-    icon: "SOUL_TORCH"
-    description: "Conjures arcane soul-flames that illuminate your presence."
-    price: 1200
-
-  flame_of_the_demons:
-    permission: "fstpchat.particle.flame_of_the_demons"
-    name: "<dark_red>Flame of the Demons"
-    icon: "FIRE_CHARGE"
-    description: "Unleashes blazing hellfire from the depths of the Nether."
-    price: 1200
-
-  flame_rings:
-    permission: "fstpchat.particle.flame_rings"
-    name: "<gold>Flame Rings"
-    icon: "ORANGE_DYE"
-    description: "Rotates expanding rings of fire around your torso."
-    price: 850
-
-  in_love:
-    permission: "fstpchat.particle.in_love"
-    name: "<red>In Love"
-    icon: "POPPY"
-    description: "Surrounds you with fluttering romantic heart particles."
-
-  legendary_aura:
-    permission: "fstpchat.particle.legendary_aura"
-    name: "<yellow>Legendary Aura"
-    icon: "ENDER_EYE"
-    description: "Radiates an intense golden aura worthy of true champions."
-    price: 1200
+  galaxy_swirl:
+    permission: "fstpchat.particle.galaxy_swirl"
+    name: "<gradient:#3B2F63:#7B2CBF:#00BBF9>Galaxy Swirl</gradient>"
+    icon: "AMETHYST_CLUSTER"
+    description: "Surrounds you with tilted cosmic spiral arms and starlight."
+    price: 1600
 
   music:
     permission: "fstpchat.particle.music"
@@ -4155,27 +4613,6 @@ custom-particle-effects:
     description: "Plays harmonic chords with bouncing colorful music notes."
     price: 600
 
-  party_time:
-    permission: "fstpchat.particle.party_time"
-    name: "<gradient:#FF1493:#9D8CFF:#00FFFF>Party Time</gradient>"
-    icon: "PURPLE_DYE"
-    description: "Turns every step into a dynamic vibrant dance party."
-    price: 1000
-
-  protective_shield:
-    permission: "fstpchat.particle.protective_shield"
-    name: "<aqua>Protective Shield"
-    icon: "CYAN_DYE"
-    description: "Projects a spherical energy forcefield that envelops you."
-    price: 850
-
-  rain_cloud:
-    permission: "fstpchat.particle.rain_cloud"
-    name: "<blue>Rain Cloud"
-    icon: "LAPIS_LAZULI"
-    description: "Spawns a stormy rain cloud drizzling over your head."
-    price: 750
-
   rainbow_wings:
     permission: "fstpchat.particle.rainbow_wings"
     name: "<gradient:#FF4D4D:#FFD166:#06D6A0:#118AB2:#9D4EDD>Rainbow Wings</gradient>"
@@ -4183,12 +4620,133 @@ custom-particle-effects:
     description: "Displays radiant iridescent multi-colored chromatic wings."
     price: 2000
 
+  # ---------- SMP ----------
+  black_hole:
+    permission: "fstpchat.particle.black_hole"
+    name: "<dark_purple>Black Hole"
+    icon: "COAL_BLOCK"
+    description: "Gravitationally pulls dark matter into a miniature singularity."
+    price: 1750
+    server-id: "SMP"
+
+  blood_helix:
+    permission: "fstpchat.particle.blood_helix"
+    name: "<red>Blood Helix"
+    icon: "REDSTONE"
+    description: "Spirals a double helix of crimson redstone around your body."
+    price: 850
+    server-id: "SMP"
+
+  bunny:
+    permission: "fstpchat.particle.bunny"
+    name: "<white>Bunny"
+    icon: "RABBIT_FOOT"
+    description: "Adorns your head with adorable animated rabbit ears."
+    price: 750
+    server-id: "SMP"
+
+  cherry_blossom:
+    permission: "fstpchat.particle.cherry_blossom"
+    name: "<gradient:#FFB7C5:#FF69B4>Cherry Blossom</gradient>"
+    icon: "CHERRY_SAPLING"
+    description: "Showers you in drifting pink cherry blossom leaves and gentle petals."
+    price: 900
+    server-id: "SMP"
+
+  colorful_trail:
+    permission: "fstpchat.particle.colorful_trail"
+    name: "<gold>Colorful Trail"
+    icon: "MAGENTA_DYE"
+    description: "Leaves a vibrant prism of sparkling particles behind you."
+    price: 1200
+    server-id: "SMP"
+
+  demon_twist:
+    permission: "fstpchat.particle.demon_twist"
+    name: "<dark_red>Demon Twist"
+    icon: "CHARCOAL"
+    description: "Swirls menacing dark smoke and nether fire around your form."
+    price: 850
+    server-id: "SMP"
+
+  flame_fairy:
+    permission: "fstpchat.particle.flame_fairy"
+    name: "<gold>Flame Fairy"
+    icon: "BLAZE_POWDER"
+    description: "A playful spirit of fire flutters and orbits around you."
+    price: 2500
+    server-id: "SMP"
+
+  flame_of_magic:
+    permission: "fstpchat.particle.flame_of_magic"
+    name: "<light_purple>Flame of Magic"
+    icon: "SOUL_TORCH"
+    description: "Conjures arcane soul-flames that illuminate your presence."
+    price: 1200
+    server-id: "SMP"
+
+  flame_of_the_demons:
+    permission: "fstpchat.particle.flame_of_the_demons"
+    name: "<dark_red>Flame of the Demons"
+    icon: "FIRE_CHARGE"
+    description: "Unleashes blazing hellfire from the depths of the Nether."
+    price: 1200
+    server-id: "SMP"
+
+  flame_rings:
+    permission: "fstpchat.particle.flame_rings"
+    name: "<gold>Flame Rings"
+    icon: "ORANGE_DYE"
+    description: "Rotates expanding rings of fire around your torso."
+    price: 850
+    server-id: "SMP"
+
+  in_love:
+    permission: "fstpchat.particle.in_love"
+    name: "<red>In Love"
+    icon: "POPPY"
+    description: "Surrounds you with fluttering romantic heart particles."
+    server-id: "SMP"
+
+  legendary_aura:
+    permission: "fstpchat.particle.legendary_aura"
+    name: "<yellow>Legendary Aura"
+    icon: "ENDER_EYE"
+    description: "Radiates an intense golden aura worthy of true champions."
+    price: 1200
+    server-id: "SMP"
+
+  party_time:
+    permission: "fstpchat.particle.party_time"
+    name: "<gradient:#FF1493:#9D8CFF:#00FFFF>Party Time</gradient>"
+    icon: "PURPLE_DYE"
+    description: "Turns every step into a dynamic vibrant dance party."
+    price: 1000
+    server-id: "SMP"
+
+  protective_shield:
+    permission: "fstpchat.particle.protective_shield"
+    name: "<aqua>Protective Shield"
+    icon: "CYAN_DYE"
+    description: "Projects a spherical energy forcefield that envelops you."
+    price: 850
+    server-id: "SMP"
+
+  rain_cloud:
+    permission: "fstpchat.particle.rain_cloud"
+    name: "<blue>Rain Cloud"
+    icon: "LAPIS_LAZULI"
+    description: "Spawns a stormy rain cloud drizzling over your head."
+    price: 750
+    server-id: "SMP"
+
   shadow_walk:
     permission: "fstpchat.particle.shadow_walk"
     name: "<dark_gray>Shadow Walk"
     icon: "COAL"
     description: "Treads in ominous clouds of shadowy smoke and ash."
     price: 450
+    server-id: "SMP"
 
   skull:
     permission: "fstpchat.particle.skull"
@@ -4196,6 +4754,7 @@ custom-particle-effects:
     icon: "SKELETON_SKULL"
     description: "Projects an imposing spectral skull face above your head."
     price: 1200
+    server-id: "SMP"
 
   star:
     permission: "fstpchat.particle.star"
@@ -4203,6 +4762,7 @@ custom-particle-effects:
     icon: "NETHER_STAR"
     description: "Shines with a brilliant celestial star over your crown."
     price: 1200
+    server-id: "SMP"
 
   tornado:
     permission: "fstpchat.particle.tornado"
@@ -4210,6 +4770,7 @@ custom-particle-effects:
     icon: "COBWEB"
     description: "Whips up a swirling funnel vortex of wind and dust."
     price: 1500
+    server-id: "SMP"
 
   umbrella:
     permission: "fstpchat.particle.umbrella"
@@ -4217,6 +4778,7 @@ custom-particle-effects:
     icon: "HOPPER"
     description: "Opens a charming colorful umbrella canopy above you."
     price: 750
+    server-id: "SMP"
 
   vampire_wings:
     permission: "fstpchat.particle.vampire_wings"
@@ -4224,6 +4786,7 @@ custom-particle-effects:
     icon: "FIREWORK_STAR"
     description: "Summons shadowy crimson bat wings fit for a dark lord."
     price: 1750
+    server-id: "SMP"
 
   void_embers:
     permission: "fstpchat.particle.void_embers"
@@ -4231,6 +4794,7 @@ custom-particle-effects:
     icon: "CRYING_OBSIDIAN"
     description: "Surrounds you in drifting dark portal distortion and abyssal sparks."
     price: 1000
+    server-id: "SMP"
 
   yin_and_yang:
     permission: "fstpchat.particle.yin_and_yang"
@@ -4238,6 +4802,7 @@ custom-particle-effects:
     icon: "MELON_SEEDS"
     description: "Balances dual light and dark energies in eternal harmony."
     price: 2500
+    server-id: "SMP"
 
   angelic_halo:
     permission: "fstpchat.particle.angelic_halo"
@@ -4245,6 +4810,7 @@ custom-particle-effects:
     icon: "GOLD_INGOT"
     description: "Crowns you with a softly bobbing halo of golden light and starlight."
     price: 1100
+    server-id: "SMP"
 
   blood_moon:
     permission: "fstpchat.particle.blood_moon"
@@ -4252,6 +4818,7 @@ custom-particle-effects:
     icon: "NETHER_WART"
     description: "Orbits crimson spheres around you above rising nether spores."
     price: 1100
+    server-id: "SMP"
 
   bubble_stream:
     permission: "fstpchat.particle.bubble_stream"
@@ -4259,6 +4826,7 @@ custom-particle-effects:
     icon: "HEART_OF_THE_SEA"
     description: "Swirls refreshing seafoam currents and ocean splashes around you."
     price: 800
+    server-id: "SMP"
 
   cyber_rings:
     permission: "fstpchat.particle.cyber_rings"
@@ -4266,6 +4834,7 @@ custom-particle-effects:
     icon: "REDSTONE_TORCH"
     description: "Spins counter-rotating neon cyan and magenta gyroscopic rings."
     price: 1200
+    server-id: "SMP"
 
   dragon_aura:
     permission: "fstpchat.particle.dragon_aura"
@@ -4273,6 +4842,7 @@ custom-particle-effects:
     icon: "DRAGON_BREATH"
     description: "Spirals rising Ender Dragon breath and glowing amethyst dust."
     price: 1500
+    server-id: "SMP"
 
   emerald_crown:
     permission: "fstpchat.particle.emerald_crown"
@@ -4280,6 +4850,7 @@ custom-particle-effects:
     icon: "EMERALD"
     description: "Floats a jeweled royal crown of emerald and gold over your head."
     price: 1400
+    server-id: "SMP"
 
   frost_wings:
     permission: "fstpchat.particle.frost_wings"
@@ -4287,13 +4858,7 @@ custom-particle-effects:
     icon: "BLUE_ICE"
     description: "Unfurls crystalline wings of glacial ice with drifting snowflakes."
     price: 2000
-
-  galaxy_swirl:
-    permission: "fstpchat.particle.galaxy_swirl"
-    name: "<gradient:#3B2F63:#7B2CBF:#00BBF9>Galaxy Swirl</gradient>"
-    icon: "AMETHYST_CLUSTER"
-    description: "Surrounds you with tilted cosmic spiral arms and starlight."
-    price: 1600
+    server-id: "SMP"
 
   lava_fountain:
     permission: "fstpchat.particle.lava_fountain"
@@ -4301,6 +4866,7 @@ custom-particle-effects:
     icon: "MAGMA_CREAM"
     description: "Loops rising volcanic embers and dripping molten sparks."
     price: 950
+    server-id: "SMP"
 
   phoenix_wings:
     permission: "fstpchat.particle.phoenix_wings"
@@ -4308,6 +4874,7 @@ custom-particle-effects:
     icon: "BLAZE_ROD"
     description: "Spreads blazing golden-orange phoenix wings trailing warm embers."
     price: 2200
+    server-id: "SMP"
 
   sculk_echo:
     permission: "fstpchat.particle.sculk_echo"
@@ -4315,6 +4882,7 @@ custom-particle-effects:
     icon: "SCULK_CATALYST"
     description: "Pulses with deep-dark sculk waves and drifting spectral souls."
     price: 1300
+    server-id: "SMP"
 
   totem_blessing:
     permission: "fstpchat.particle.totem_blessing"
@@ -4322,42 +4890,9 @@ custom-particle-effects:
     icon: "TOTEM_OF_UNDYING"
     description: "Encircles you with a protective helix of gold and emerald sparks."
     price: 1450
+    server-id: "SMP"
 
-
-  # ---------- Gens / Tycoon ----------
-  money_orbit:
-    permission: "fstpchat.particle.money_orbit"
-    name: "<gradient:#16A34A:#4ADE80:#FACC15>Money Orbit</gradient>"
-    icon: "EMERALD"
-    description: "Swirls crisp emerald bills and gleaming gold coins around you."
-    price: 950
-    server-id: "gens"
-
-  tycoon_crown:
-    permission: "fstpchat.particle.tycoon_crown"
-    name: "<gradient:#FEF08A:#FACC15:#D97706>Tycoon Crown</gradient>"
-    icon: "GOLD_BLOCK"
-    description: "Suspends a gleaming golden crown of wealth above your head."
-    price: 1200
-    server-id: "gens"
-
-  overclock_core:
-    permission: "fstpchat.particle.overclock_core"
-    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock Core</gradient>"
-    icon: "LIGHTNING_ROD"
-    description: "Surrounds you with twin high-speed cyan generator rings and sparks."
-    price: 1000
-    server-id: "gens"
-
-  rebirth_halo:
-    permission: "fstpchat.particle.rebirth_halo"
-    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Halo</gradient>"
-    icon: "AMETHYST_CLUSTER"
-    description: "Crowns you with an ascending magenta prestige halo and starlight."
-    price: 1350
-    server-id: "gens"
-
-  # ---------- Seasonal ----------
+  # ---------- SMP Seasonal ----------
   autumn_forager:
     permission: "fstpchat.particle.autumn_forager"
     name: "<gradient:#D97736:#E4B363:#606C38>Autumn Forager</gradient>"
@@ -4435,7 +4970,72 @@ custom-particle-effects:
     description: "Surrounds you with effervescent golden champagne bubbles and sparkles."
     server-id: "SMP"
 
-# Custom interactive gadgets
+  # ---------- Gens ----------
+  money_orbit:
+    permission: "fstpchat.particle.money_orbit"
+    name: "<gradient:#16A34A:#4ADE80:#FACC15>Money Orbit</gradient>"
+    icon: "EMERALD"
+    description: "Swirls crisp emerald bills and gleaming gold coins around you."
+    price: 950
+    server-id: "gens"
+
+  tycoon_crown:
+    permission: "fstpchat.particle.tycoon_crown"
+    name: "<gradient:#FEF08A:#FACC15:#D97706>Tycoon Crown</gradient>"
+    icon: "GOLD_BLOCK"
+    description: "Suspends a gleaming golden crown of wealth above your head."
+    price: 1200
+    server-id: "gens"
+
+  overclock_core:
+    permission: "fstpchat.particle.overclock_core"
+    name: "<gradient:#38BDF8:#22D3EE:#4ADE80>Overclock Core</gradient>"
+    icon: "LIGHTNING_ROD"
+    description: "Surrounds you with twin high-speed cyan generator rings and sparks."
+    price: 1000
+    server-id: "gens"
+
+  rebirth_halo:
+    permission: "fstpchat.particle.rebirth_halo"
+    name: "<gradient:#A855F7:#E879F9:#F472B6>Rebirth Halo</gradient>"
+    icon: "AMETHYST_CLUSTER"
+    description: "Crowns you with an ascending magenta prestige halo and starlight."
+    price: 1350
+    server-id: "gens"
+
+  # ---------- Housing ----------
+  cookie_crumbs:
+    permission: "fstpchat.particle.cookie_crumbs"
+    name: "<gradient:#B45309:#F59E0B:#FDE68A>Cookie Crumbs</gradient>"
+    icon: "COOKIE"
+    description: "Orbits warm golden cookie crumbs and cozy sparkles around you."
+    price: 850
+    server-id: "housing"
+
+  builder_aura:
+    permission: "fstpchat.particle.builder_aura"
+    name: "<gradient:#38BDF8:#93C5FD:#E0F2FE>Builder Aura</gradient>"
+    icon: "BRICKS"
+    description: "Surrounds you with blueprint-blue drafting rings and crystal dust."
+    price: 1000
+    server-id: "housing"
+
+  parkour_trail:
+    permission: "fstpchat.particle.parkour_trail"
+    name: "<gradient:#22D3EE:#4ADE80:#A3E635>Parkour Trail</gradient>"
+    icon: "FEATHER"
+    description: "Weaves twin kinetic cyan-lime helices as you sprint and leap."
+    price: 1100
+    server-id: "housing"
+
+  cozy_embers:
+    permission: "fstpchat.particle.cozy_embers"
+    name: "<gradient:#FB7185:#F97316:#FDBA74>Cozy Embers</gradient>"
+    icon: "LANTERN"
+    description: "Floats gentle hearth embers and warm lantern motes skyward."
+    price: 950
+    server-id: "housing"
+
 custom-gadgets:
   default:
     name: "<green>None"
@@ -4443,49 +5043,13 @@ custom-gadgets:
     description: "No gadget equipped."
     price: -1
 
-
-  # ---------- Generic ----------
-  bat_blaster:
-    permission: "fstpchat.gadget.bat_blaster"
-    name: "<yellow>Bat Blaster"
-    icon: "IRON_HORSE_ARMOR"
-    description: "Fires a swarm of 10 bats that explode in smoke."
-    price: 500
-
-  cannon:
-    permission: "fstpchat.gadget.cannon"
-    name: "<red>Cannon"
-    icon: "DISPENSER"
-    description: "Places a cannon structure and launches you across the map."
-    price: 1500
-
-  chicken_parachute:
-    permission: "fstpchat.gadget.chicken_parachute"
-    name: "<yellow>Chicken Parachute"
-    icon: "FEATHER"
-    description: "Flies into the sky and glides down safely on leashed chickens."
-    price: 1200
-
+  # ---------- Core (All Servers) ----------
   confetti:
     permission: "fstpchat.gadget.confetti"
     name: "<yellow>Confetti Gun"
     icon: "BLAZE_ROD"
     description: "Blasts a colorful fountain of celebratory party dust."
     price: 400
-
-  cowboy:
-    permission: "fstpchat.gadget.cowboy"
-    name: "<gold>Cowboy"
-    icon: "SADDLE"
-    description: "Hop on the shoulders of the nearest player and ride them."
-    price: 750
-
-  detonator:
-    permission: "fstpchat.gadget.detonator"
-    name: "<red>TNT Detonator"
-    icon: "TRIPWIRE_HOOK"
-    description: "Drops a cluster of primed TNT in front of you."
-    price: 850
 
   disco_ball:
     permission: "fstpchat.gadget.disco_ball"
@@ -4494,40 +5058,12 @@ custom-gadgets:
     description: "Spawns a floating disco ball with dance music & light beams."
     price: 2000
 
-  diving_board:
-    permission: "fstpchat.gadget.diving_board"
-    name: "<aqua>Diving Board"
-    icon: "OAK_PLANKS"
-    description: "Spawns a high diving board; walk to the tip to launch off."
-    price: 1500
-
-  explosive_sheep:
-    permission: "fstpchat.gadget.explosive_sheep"
-    name: "<red>Explosive Sheep"
-    icon: "RED_WOOL"
-    description: "Spawns a ticking bomb sheep that flashes and explodes."
-    price: 1200
-
   fireworks:
     permission: "fstpchat.gadget.fireworks"
     name: "<yellow>Fireworks"
     icon: "FIREWORK_ROCKET"
     description: "Shoots custom large-burst fireworks into the night sky."
     price: 450
-
-  flame_thrower:
-    permission: "fstpchat.gadget.flame_thrower"
-    name: "<gold>Flame Thrower"
-    icon: "BLAZE_POWDER"
-    description: "Projects a continuous jet stream of blazing fire."
-    price: 1200
-
-  flesh_hook:
-    permission: "fstpchat.gadget.flesh_hook"
-    name: "<red>Flesh Hook"
-    icon: "FISHING_ROD"
-    description: "Launches a meat hook to snatch and reel in other players."
-    price: 850
 
   grappling_hook:
     permission: "fstpchat.gadget.grappling_hook"
@@ -4536,26 +5072,12 @@ custom-gadgets:
     description: "Propels you forward with high speed towards target direction."
     price: 2000
 
-  hot_air_balloon:
-    permission: "fstpchat.gadget.hot_air_balloon"
-    name: "<red>Hot Air Balloon"
-    icon: "ORANGE_WOOL"
-    description: "Board a full hot air balloon and soar into the clouds."
-    price: 3000
-
   hot_tub:
     permission: "fstpchat.gadget.hot_tub"
     name: "<aqua>Hot Tub"
     icon: "WATER_BUCKET"
     description: "Spawns a steaming jacuzzi hot tub to relax with friends."
     price: 2250
-
-  melon_launcher:
-    permission: "fstpchat.gadget.melon_launcher"
-    name: "<green>Melon Launcher"
-    icon: "MELON"
-    description: "Launches bouncing juicy melon slices that pop into slime."
-    price: 750
 
   merry_go_round:
     permission: "fstpchat.gadget.merry_go_round"
@@ -4585,20 +5107,6 @@ custom-gadgets:
     description: "Pops a burst of festive confetti and party crackers."
     price: 400
 
-  rocket:
-    permission: "fstpchat.gadget.rocket"
-    name: "<red>Rocket"
-    icon: "IRON_BLOCK"
-    description: "Places a launch pad rocket and blasts you to the stratosphere."
-    price: 3500
-
-  shower:
-    permission: "fstpchat.gadget.shower"
-    name: "<blue>Shower"
-    icon: "WATER_BUCKET"
-    description: "Builds a fresh shower booth with dripping water droplets."
-    price: 1200
-
   slide:
     permission: "fstpchat.gadget.slide"
     name: "<aqua>Slide"
@@ -4613,13 +5121,6 @@ custom-gadgets:
     description: "Places a wooden playground swing and sways back and forth."
     price: 2000
 
-  tnt:
-    permission: "fstpchat.gadget.tnt"
-    name: "<red>TNT"
-    icon: "TNT"
-    description: "Flings a primed block of TNT through the air."
-    price: 850
-
   trampoline:
     permission: "fstpchat.gadget.trampoline"
     name: "<dark_gray>Trampoline"
@@ -4627,12 +5128,126 @@ custom-gadgets:
     description: "Spawns a bouncy trampoline that flings anyone who steps on it."
     price: 1500
 
+  # ---------- SMP ----------
+  bat_blaster:
+    permission: "fstpchat.gadget.bat_blaster"
+    name: "<yellow>Bat Blaster"
+    icon: "IRON_HORSE_ARMOR"
+    description: "Fires a swarm of 10 bats that explode in smoke."
+    price: 500
+    server-id: "SMP"
+
+  cannon:
+    permission: "fstpchat.gadget.cannon"
+    name: "<red>Cannon"
+    icon: "DISPENSER"
+    description: "Places a cannon structure and launches you across the map."
+    price: 1500
+    server-id: "SMP"
+
+  chicken_parachute:
+    permission: "fstpchat.gadget.chicken_parachute"
+    name: "<yellow>Chicken Parachute"
+    icon: "FEATHER"
+    description: "Flies into the sky and glides down safely on leashed chickens."
+    price: 1200
+    server-id: "SMP"
+
+  cowboy:
+    permission: "fstpchat.gadget.cowboy"
+    name: "<gold>Cowboy"
+    icon: "SADDLE"
+    description: "Hop on the shoulders of the nearest player and ride them."
+    price: 750
+    server-id: "SMP"
+
+  detonator:
+    permission: "fstpchat.gadget.detonator"
+    name: "<red>TNT Detonator"
+    icon: "TRIPWIRE_HOOK"
+    description: "Drops a cluster of primed TNT in front of you."
+    price: 850
+    server-id: "SMP"
+
+  diving_board:
+    permission: "fstpchat.gadget.diving_board"
+    name: "<aqua>Diving Board"
+    icon: "OAK_PLANKS"
+    description: "Spawns a high diving board; walk to the tip to launch off."
+    price: 1500
+    server-id: "SMP"
+
+  explosive_sheep:
+    permission: "fstpchat.gadget.explosive_sheep"
+    name: "<red>Explosive Sheep"
+    icon: "RED_WOOL"
+    description: "Spawns a ticking bomb sheep that flashes and explodes."
+    price: 1200
+    server-id: "SMP"
+
+  flame_thrower:
+    permission: "fstpchat.gadget.flame_thrower"
+    name: "<gold>Flame Thrower"
+    icon: "BLAZE_POWDER"
+    description: "Projects a continuous jet stream of blazing fire."
+    price: 1200
+    server-id: "SMP"
+
+  flesh_hook:
+    permission: "fstpchat.gadget.flesh_hook"
+    name: "<red>Flesh Hook"
+    icon: "FISHING_ROD"
+    description: "Launches a meat hook to snatch and reel in other players."
+    price: 850
+    server-id: "SMP"
+
+  hot_air_balloon:
+    permission: "fstpchat.gadget.hot_air_balloon"
+    name: "<red>Hot Air Balloon"
+    icon: "ORANGE_WOOL"
+    description: "Board a full hot air balloon and soar into the clouds."
+    price: 3000
+    server-id: "SMP"
+
+  melon_launcher:
+    permission: "fstpchat.gadget.melon_launcher"
+    name: "<green>Melon Launcher"
+    icon: "MELON"
+    description: "Launches bouncing juicy melon slices that pop into slime."
+    price: 750
+    server-id: "SMP"
+
+  rocket:
+    permission: "fstpchat.gadget.rocket"
+    name: "<red>Rocket"
+    icon: "IRON_BLOCK"
+    description: "Places a launch pad rocket and blasts you to the stratosphere."
+    price: 3500
+    server-id: "SMP"
+
+  shower:
+    permission: "fstpchat.gadget.shower"
+    name: "<blue>Shower"
+    icon: "WATER_BUCKET"
+    description: "Builds a fresh shower booth with dripping water droplets."
+    price: 1200
+    server-id: "SMP"
+
+  tnt:
+    permission: "fstpchat.gadget.tnt"
+    name: "<red>TNT"
+    icon: "TNT"
+    description: "Flings a primed block of TNT through the air."
+    price: 850
+    server-id: "SMP"
+
   water_gun:
     permission: "fstpchat.gadget.water_gun"
     name: "<blue>Water Gun"
     icon: "SOUL_LANTERN"
     description: "Shoots a high-pressure stream of splashing water."
     price: 400
+    server-id: "SMP"
 
   wither_missile:
     permission: "fstpchat.gadget.wither_missile"
@@ -4640,11 +5255,10 @@ custom-gadgets:
     icon: "WITHER_SKELETON_SKULL"
     description: "Launches a terrifying explosive wither skull projectile."
     price: 2000
+    server-id: "SMP"
 
-# Custom LocoEmotes cosmetics
 custom-emotes:
-
-  # ---------- Social ----------
+  # ---------- Core (All Servers) ----------
   angry:
     subcategory: "social"
     permission: "locoemotes.emote.angry"
@@ -4885,8 +5499,6 @@ custom-emotes:
       - "<gray>Give a friendly wave."
     price: 150
 
-
-  # ---------- Relax ----------
   big_stretch:
     subcategory: "relax"
     permission: "locoemotes.emote.big_stretch"
@@ -4967,8 +5579,6 @@ custom-emotes:
       - "<gray>Find your inner peace."
     price: 475
 
-
-  # ---------- Fun ----------
   balance_head_ball:
     subcategory: "fun"
     permission: "locoemotes.emote.balance_head_ball"
@@ -5119,8 +5729,6 @@ custom-emotes:
       - "<gray>Initializing..."
     price: 450
 
-
-  # ---------- Action ----------
   backflip:
     subcategory: "action"
     permission: "locoemotes.emote.backflip"
@@ -5231,8 +5839,6 @@ custom-emotes:
       - "<gray>A clean overhead strike."
     price: 700
 
-
-  # ---------- Celebrate ----------
   booya:
     subcategory: "celebrate"
     permission: "locoemotes.emote.booya"
@@ -5283,8 +5889,6 @@ custom-emotes:
       - "<gray>We are the champions!"
     price: 750
 
-
-  # ---------- Dance ----------
   chicken:
     subcategory: "dance"
     permission: "locoemotes.emote.chicken"
@@ -5424,3 +6028,4 @@ custom-emotes:
     lore:
       - "<gray>Hit the floor!"
     price: 850
+
