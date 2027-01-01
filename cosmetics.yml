@@ -5,6 +5,7 @@
 #   2. SMP                — server-id: "SMP" (survival, seasonal, skill prestige)
 #   3. Gens               — server-id: "gens" (gens / tycoon)
 #   4. Housing            — server-id: "housing" (Hypixel Housing inspired)
+#   5. Lobby              — server-id: "lobby" (hub & lobby)
 # ==============================================================================
 
 custom-join-messages:
@@ -1115,6 +1116,43 @@ custom-join-messages:
     quit-text: "<gray>[<red>-<gray>] <white><player_displayname> signed the guestbook before heading home!"
     price: 350
     server-id: "housing"
+
+  # ---------- Lobby ----------
+  hub_jumper:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.hub_jumper"
+    name: "<gradient:#38BDF8:#818CF8:#C084FC>Hub Jumper</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> bounced onto the hub launch pads!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> launched off to another realm!"
+    price: 150
+    server-id: "lobby"
+
+  portal_hopper:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.portal_hopper"
+    name: "<gradient:#A855F7:#EC4899:#F472B6>Portal Hopper</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> warped straight into the hub!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> stepped through a server portal!"
+    price: 175
+    server-id: "lobby"
+
+  lobby_lounger:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.lobby_lounger"
+    name: "<gradient:#FBBF24:#FDE68A:#34D399>Lobby Lounger</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> pulled up a chair at hub spawn!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> headed off to pick a game mode!"
+    price: 125
+    server-id: "lobby"
+
+  server_guide:
+    subcategory: "special"
+    permission: "fstpchat.jlmsg.server_guide"
+    name: "<gradient:#2DD4BF:#38BDF8:#E0F2FE>Hub Guide</gradient>"
+    join-text: "<gray>[<green>+<gray>] <white><player_displayname> arrived ready to show everyone around!"
+    quit-text: "<gray>[<red>-<gray>] <white><player_displayname> wrapped up their tour of the hub!"
+    price: 200
+    server-id: "lobby"
 
 custom-chat-tags:
   default:
@@ -2611,6 +2649,47 @@ custom-chat-tags:
     price: 450
     server-id: "housing"
 
+  # ---------- Lobby ----------
+  hub_hopper:
+    subcategory: "rare"
+    permission: "fstpchat.tag.hub_hopper"
+    name: "<gradient:#38BDF8:#818CF8:#C084FC>Hub Hopper</gradient>"
+    tag: "<gradient:#38BDF8:#818CF8:#C084FC>[ʜᴜʙʜᴏᴘᴘᴇʀ] </gradient>"
+    price: 150
+    server-id: "lobby"
+
+  lobby_afk:
+    subcategory: "rare"
+    permission: "fstpchat.tag.lobby_afk"
+    name: "<gradient:#94A3B8:#CBD5E1:#E2E8F0>Lobby AFK</gradient>"
+    tag: "<gradient:#94A3B8:#CBD5E1:#E2E8F0>[ʟᴏʙʙʏᴀꜰᴋ] </gradient>"
+    price: 125
+    server-id: "lobby"
+
+  portal_vip:
+    subcategory: "epic"
+    permission: "fstpchat.tag.portal_vip"
+    name: "<gradient:#A855F7:#D946EF:#F472B6>Portal</gradient>"
+    tag: "<gradient:#A855F7:#D946EF:#F472B6>[ᴘᴏʀᴛᴀʟ] </gradient>"
+    price: 200
+    server-id: "lobby"
+
+  spawn_sitter:
+    subcategory: "rare"
+    permission: "fstpchat.tag.spawn_sitter"
+    name: "<gradient:#34D399:#6EE7B7:#FEF08A>Spawn</gradient>"
+    tag: "<gradient:#34D399:#6EE7B7:#FEF08A>[ꜱᴘᴀᴡɴ] </gradient>"
+    price: 150
+    server-id: "lobby"
+
+  navigator:
+    subcategory: "epic"
+    permission: "fstpchat.tag.navigator"
+    name: "<gradient:#22D3EE:#38BDF8:#60A5FA>Navigator</gradient>"
+    tag: "<gradient:#22D3EE:#38BDF8:#60A5FA>[ɴᴀᴠɪɢᴀᴛᴏʀ] </gradient>"
+    price: 200
+    server-id: "lobby"
+
 custom-chat-colors:
   default:
     subcategory: "basic"
@@ -3041,6 +3120,31 @@ custom-chat-colors:
     color: "<gradient:#34D399:#6EE7B7:#D1FAE5>"
     price: 175
     server-id: "housing"
+
+  # ---------- Lobby ----------
+  lobby_sky:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.lobby_sky"
+    name: "<gradient:#7DD3FC:#38BDF8:#818CF8>Lobby Sky</gradient>"
+    color: "<gradient:#7DD3FC:#38BDF8:#818CF8>"
+    price: 150
+    server-id: "lobby"
+
+  hub_horizon:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.hub_horizon"
+    name: "<gradient:#FDE68A:#FDBA74:#F9A8D4>Hub Horizon</gradient>"
+    color: "<gradient:#FDE68A:#FDBA74:#F9A8D4>"
+    price: 175
+    server-id: "lobby"
+
+  portal_glow:
+    subcategory: "gradient"
+    permission: "fstpchat.colour.portal_glow"
+    name: "<gradient:#C084FC:#E879F9:#93C5FD>Portal Glow</gradient>"
+    color: "<gradient:#C084FC:#E879F9:#93C5FD>"
+    price: 175
+    server-id: "lobby"
 
 custom-name-colours:
   default:
@@ -3751,6 +3855,39 @@ custom-name-colours:
     price: 200
     server-id: "housing"
 
+  # ---------- Lobby ----------
+  lobby_breeze:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.lobby_breeze"
+    name: "<gradient:#7DD3FC:#38BDF8:#A5B4FC>Lobby Breeze</gradient>"
+    colour: "<gradient:#7DD3FC:#38BDF8:#A5B4FC>"
+    price: 150
+    server-id: "lobby"
+
+  hub_sunset:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.hub_sunset"
+    name: "<gradient:#FBBF24:#FB7185:#C084FC>Hub Sunset</gradient>"
+    colour: "<gradient:#FBBF24:#FB7185:#C084FC>"
+    price: 200
+    server-id: "lobby"
+
+  portal_prism:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.portal_prism"
+    name: "<gradient:#A855F7:#E879F9:#38BDF8>Portal Prism</gradient>"
+    colour: "<gradient:#A855F7:#E879F9:#38BDF8>"
+    price: 200
+    server-id: "lobby"
+
+  welcome_mat:
+    subcategory: "special"
+    permission: "fstpchat.namecolour.welcome_mat"
+    name: "<gradient:#34D399:#6EE7B7:#FDE68A>Welcome Mat</gradient>"
+    colour: "<gradient:#34D399:#6EE7B7:#FDE68A>"
+    price: 175
+    server-id: "lobby"
+
 custom-arrow-effects:
   default:
     name: "<green>None"
@@ -4202,6 +4339,23 @@ custom-arrow-effects:
     price: 550
     server-id: "housing"
 
+  # ---------- Lobby ----------
+  portal_arrows:
+    permission: "fstpchat.arroweffect.portal_arrows"
+    name: "<gradient:#A855F7:#E879F9:#38BDF8>Portal Arrows</gradient>"
+    icon: "ENDER_EYE"
+    description: "Casts an amethyst hub-portal vortex along every shot."
+    price: 450
+    server-id: "lobby"
+
+  launch_pad_arrows:
+    permission: "fstpchat.arroweffect.launch_pad_arrows"
+    name: "<gradient:#22D3EE:#4ADE80:#A3E635>Launch Pad Arrows</gradient>"
+    icon: "SLIME_BLOCK"
+    description: "Leaves bouncy lime-cyan launch sparks and a spring ring on hit."
+    price: 400
+    server-id: "lobby"
+
 custom-death-effects:
   default:
     name: "<green>None"
@@ -4541,6 +4695,23 @@ custom-death-effects:
     description: "Splashes pastel painter hues in a vibrant artistic ring."
     price: 650
     server-id: "housing"
+
+  # ---------- Lobby ----------
+  portal_warp:
+    permission: "fstpchat.deatheffect.portal_warp"
+    name: "<gradient:#A855F7:#E879F9:#38BDF8>Portal Warp</gradient>"
+    icon: "ENDER_PEARL"
+    description: "Spins into a shimmering server-portal spiral on respawn."
+    price: 550
+    server-id: "lobby"
+
+  hub_bounce:
+    permission: "fstpchat.deatheffect.hub_bounce"
+    name: "<gradient:#22D3EE:#4ADE80:#A3E635>Hub Bounce</gradient>"
+    icon: "SLIME_BLOCK"
+    description: "Pops in a springy lime-cyan launch-pad burst."
+    price: 500
+    server-id: "lobby"
 
 custom-particle-effects:
   default:
@@ -5035,6 +5206,23 @@ custom-particle-effects:
     description: "Floats gentle hearth embers and warm lantern motes skyward."
     price: 950
     server-id: "housing"
+
+  # ---------- Lobby ----------
+  portal_orbit:
+    permission: "fstpchat.particle.portal_orbit"
+    name: "<gradient:#A855F7:#E879F9:#38BDF8>Portal Orbit</gradient>"
+    icon: "ENDER_EYE"
+    description: "Orbits you in twin amethyst-cyan hub portal rings."
+    price: 950
+    server-id: "lobby"
+
+  compass_halo:
+    permission: "fstpchat.particle.compass_halo"
+    name: "<gradient:#38BDF8:#FDE68A:#F59E0B>Compass Halo</gradient>"
+    icon: "COMPASS"
+    description: "Floats a gleaming sky-and-gold navigator halo overhead."
+    price: 900
+    server-id: "lobby"
 
 custom-gadgets:
   default:
